@@ -1,0 +1,23 @@
+name: Check Jobly DZS run
+on:
+  schedule:
+    - cron: '47 16 * * *'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/dzs.yml/runs?event=schedule&per_page=1" |
+            jq -e '.workflow_runs[0] | .conclusion=="success" and (.created_at|fromdateiso8601)>now-18*3600'
+          python _tools/verify.py "$GITHUB_SHA"
