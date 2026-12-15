@@ -2,6 +2,7 @@ name: Jobly DZS
 on:
   schedule:
     - cron: '17 11 * * *'
+    - cron: '24 18 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -27,6 +28,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          echo "Trigger $GITHUB_EVENT_NAME, attempt $GITHUB_RUN_ATTEMPT, runner $RUNNER_ENVIRONMENT"
           cat > "$RUNNER_TEMP/live" <<'SH'
           set -euo pipefail
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$1"
