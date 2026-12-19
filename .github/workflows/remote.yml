@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/remote.yml', '_remote/**']
+    paths: ['_remote/**']
 concurrency:
   group: jobly-remote
   cancel-in-progress: false
@@ -62,7 +62,15 @@ jobs:
           done
           if test -f _remote/degraded; then echo '::error::One feed unavailable, retained last good data'; exit 1; fi
           if test "$GITHUB_EVENT_NAME" = schedule; then
-            gh api "repos/$GITHUB_REPOSITORY/actions/workflows/remote-watch.yml/runs?event=schedule&per_page=3" |
-              jq -e '[.workflow_runs[] | select(.created_at | fromdateiso8601 > now-36*3600)] | length>0' ||
-              { test "$(git log -1 --format=%ct "$GITHUB_SHA")" -gt "$(($(date +%s)-3600))" && test "$GITHUB_RUN_NUMBER" -le 2 || { echo '::error::No monitor heartbeat'; exit 1; }; }
+            monitor="repos/$GITHUB_REPOSITORY/actions/workflows/remote-watch.yml"
+            # Before the first daily watch is due, require a completed event-driven check.
+            event=schedule
+            metadata=$(gh api "$monitor")
+            jq -e '.state=="active"' <<< "$metadata"
+            if jq -e '(.created_at | fromdateiso8601) > now-86400' <<< "$metadata"; then
+              event=workflow_run
+            fi
+            gh api "$monitor/runs?event=$event&per_page=3" |
+              jq -e '[.workflow_runs[] | select(.status=="completed" and (.created_at | fromdateiso8601) > now-36*3600)] | length>0' ||
+              { echo '::error::No monitor heartbeat'; exit 1; }
           fi
