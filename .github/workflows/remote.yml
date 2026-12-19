@@ -1,7 +1,8 @@
 name: Jobly remote daily
 on:
   schedule:
-    - cron: '15 15 * * *'
+    - cron: '15 7,18 * * *'
+      timezone: 'Europe/Zagreb'
   workflow_dispatch:
   push:
     branches: [main]
@@ -22,7 +23,7 @@ jobs:
     env:
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Confirm baseline and run regression tests
         env:
           GH_TOKEN: ${{ github.token }}
@@ -34,26 +35,45 @@ jobs:
             test "$i" -lt 22
             sleep 15
           done
+      - uses: actions/cache/restore@v4
+        with:
+          path: _remote/runtime.json
+          key: jobly-collector-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: jobly-collector-
       - name: Refresh public feeds and validate output
         run: |
           set -euo pipefail
           python _remote/refresh.py | tee -a "$GITHUB_STEP_SUMMARY"
           python _remote/check.py local
           python _tools/verify.py local "$GITHUB_SHA"
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('_remote/runtime.json') != ''
+        with:
+          path: _remote/runtime.json
+          key: jobly-collector-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Publish only tested files and compare with production
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           git add -- _data/remote.json hr/poslovi/index.html hr/poslovi/remote/index.html
+          if git ls-files 'hr/poslovi/remote/batch-*.json' | grep -q . || compgen -G 'hr/poslovi/remote/batch-*.json' >/dev/null; then
+            git add -A -- 'hr/poslovi/remote/batch-*.json'
+          fi
           git diff --cached --check
           git diff --cached --stat
           if ! git diff --cached --quiet; then
-            git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'JOBLY-REMOTE-01 Refresh verified listings'
+            git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'JOBLY-COLLECTOR-01 Refresh verified listings'
             bash _remote/live.sh "$GITHUB_SHA" baseline
             git push origin HEAD:main
             test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
-            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+            sleep 15
+            if ! gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$(git rev-parse HEAD)&per_page=10" |
+                jq -e '.workflow_runs | any(.name=="pages build and deployment" and .conclusion!="cancelled" and .conclusion!="failure")' >/dev/null; then
+              gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+            fi
+          else
+            echo "No public content change. No push or build." | tee -a "$GITHUB_STEP_SUMMARY"
           fi
           for i in {1..24}; do
             if bash _remote/live.sh "$(git rev-parse HEAD)"; then break; fi

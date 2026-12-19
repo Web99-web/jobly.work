@@ -1,7 +1,8 @@
 """Daily import. Only public feed fields are retained. Run from repository root."""
 import copy
 import datetime as dt
-import email.utils
+import time
+from adapters import CONFIG, FEEDS, parse, published as parse_date
 import hashlib
 import html
 import json
@@ -9,12 +10,12 @@ import re
 import sys
 import os
 import urllib.request
-import xml.etree.ElementTree as ET
+
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 WWR, REM = 'We Work Remotely', 'Remotive'
-FEEDS = {WWR:'https://weworkremotely.com/remote-jobs.rss', REM:'https://remotive.com/api/remote-jobs'}
+RUNTIME=Path('_remote/runtime.json')
 STATE = Path('_data/remote.json')
 HR = Path('hr/poslovi/index.html')
 REMOTE = HR.parent / 'remote/index.html'
@@ -49,24 +50,6 @@ def fetch(url):
     return raw
 
 
-def parse(name,raw):
-    if name==WWR:
-        items=ET.fromstring(raw).findall('./channel/item')
-        for el in items:
-            x={c.tag:c.text or '' for c in el}
-            company,_,title=x['title'].partition(': ')
-            yield (x['link'].split('?')[0],company,title,x.get('region',''),x['category'],
-                   x.get('type',''),x['pubDate'],int(email.utils.parsedate_to_datetime(x['expires_at']).timestamp()),x['description'])
-    else:
-        response=json.loads(raw)
-        rows=response['jobs']
-        if int(response.get('job-count',len(rows)))!=len(rows):
-            raise ValueError('incomplete')
-        for x in rows:
-            yield (x['url'],x['company_name'],x['title'],x['candidate_required_location'],
-                   x['category'],x.get('job_type') or '',x['publication_date'],None,x['description'])
-
-
 def geography(geo,title,body):
     """Unknown restrictions stay out of automatic publication."""
     text=title+' '+body
@@ -96,18 +79,19 @@ def update(name,prior,items,now):
     seen=set()
     held=0
     for url,co,title,geo,cat,kind,published,end,description in items:
-        pattern=(r'https://weworkremotely\.com/remote-jobs/[a-zA-Z0-9_-]+' if name==WWR
-                 else r'https://remotive\.com/remote-jobs/[a-zA-Z0-9_-]+/[a-zA-Z0-9_-]+')
+        pattern=r'https://'+re.escape(CONFIG[name]['host'])+r'/remote-jobs/[a-zA-Z0-9_-]+(?:/[a-zA-Z0-9_-]+)?'
         if not re.fullmatch(pattern,url) or not description or not published:
             raise ValueError('invalid record')
         if url in seen:
             continue
         seen.add(url)
         old=prior['jobs'].get(url)
+        if parse_date(published)>now+dt.timedelta(minutes=5):
+            raise ValueError('future date')
         if end and end<=now.timestamp():
             jobs.pop(url,None)
             continue
-        if fingerprint(url)[:20] in prior['excluded']:
+        if fingerprint(url)[:20] in prior.get('excluded',[]):
             continue
         body=clean(description)
         co,title,cat=map(clean,(co,title,cat))
@@ -117,6 +101,9 @@ def update(name,prior,items,now):
         if old and (old['revision'],old['geo'],old['title'],old['employer'])==(rev,geo,title,co):
             oldrow=jobs[url]
             oldrow.pop('missing',None)
+            if oldrow.get('sourceCategory',cat)!=cat:
+                oldrow['category']=CATEGORIES.get(cat,cat)
+            oldrow['sourceCategory']=cat
             oldrow.update(end=end,lastPublished=published)
             if kind:
                 oldrow['type']=TYPES.get(kind.lower().replace('-','_'),oldrow['type'])
@@ -129,7 +116,7 @@ def update(name,prior,items,now):
             continue
         if not old and end and end-now.timestamp()<86400:
             continue
-        jobs[url]=dict(employer=co,title=title,geo=geo,region=region,revision=rev,
+        jobs[url]=dict(sourceCategory=cat,employer=co,title=title,geo=geo,region=region,revision=rev,
                        category=CATEGORIES.get(cat,'Programiranje' if 'Programming' in cat else cat),
                        type=TYPES.get(kind.lower().replace('-','_'),''),
                        note='provjerite uvjete poslodavca',lastPublished=published,
@@ -141,7 +128,7 @@ def update(name,prior,items,now):
         missing=row.setdefault('missing',now.isoformat())
         # WWR is a rolling RSS window. Disappearance is not a closure signal.
         if (row['end'] and row['end']<=now.timestamp()) or (
-                name==REM and now-dt.datetime.fromisoformat(missing)>=dt.timedelta(hours=24)):
+                CONFIG[name]['closure']=='confirmed_absence' and now-dt.datetime.fromisoformat(missing)>=dt.timedelta(hours=24)):
             del jobs[url]
     loss=len(prior['jobs'].keys()-jobs.keys())
     if loss>=3 and loss>=len(prior['jobs'])*.25 and any(
@@ -164,6 +151,7 @@ def visible(state,now):
     result=[]
     keys=set()
     for name in FEEDS:
+        if name not in state: continue
         for url,row in state[name]['jobs'].items():
             pair=(key(row['employer']),key(row['title']))
             if pair in keys or (row['end'] and row['end']<=now.timestamp()):
@@ -195,53 +183,132 @@ def replace(pattern,content,text):
 
 def render(state,now):
     rows=visible(state,now)
+    if len(rows)>1000:
+        raise ValueError('capacity review required')
     if not rows:
         raise ValueError('empty listing')
     checked=min(dt.datetime.fromisoformat(v['checked']) for v in state.values()).astimezone(ZoneInfo('Europe/Zagreb'))
     dates=json.dumps([r['end']*1000 if r['end'] else None for r in rows],separators=(',',':'))
     pages={}
+    fields=('title','employer','category','region','type','note','source','url','end')
+    parts=[]
+    for start in range(40,len(rows),40):
+        body=json.dumps([[x[k] for k in fields] for x in rows[start:start+40]],ensure_ascii=False,separators=(',',':'))
+        filename='batch-'+fingerprint(body)[:20]+'.json'
+        parts.append(filename)
+        pages[REMOTE.parent/filename]=body+'\n'
     for path in (HR,REMOTE):
         text=path.read_text('utf8')
         text=replace(r'(?<=class="job-total">)\d+',str(len(rows)),text)
         text=replace(r'(?<=const dates=)\[[\d,null]*\]',dates,text)
         if path==REMOTE:
-            text=replace(r'<article class="vacancy".*?(?=</section><script>)','\n'.join(map(card,rows)),text)
+            text=replace(r'<article class="vacancy".*?(?=</section><script>)','\n'.join(map(card,rows[:40])),text)
             text=replace(r'(?<=Provjereno )\d+\. \d+\. \d+\.',f'{checked.day}. {checked.month}. {checked.year}.',text)
             for field in ('employer','region','category','type'):
                 values=sorted({x[field] for x in rows if x[field]})
                 text=replace(f'(<select name="{field}"><option value="">[^<]+</option>).*?</select>',
                              re.search(f'<select name="{field}"><option value="">[^<]+</option>',text)[0]+
                              ''.join('<option>'+esc(val)+'</option>' for val in values)+'</select>',text)
+            standard=Path(__file__).with_name('standard.txt').read_text('utf8').strip()
+            script=standard.replace(standard[standard.index('['):standard.index(']')+1],dates,1)
+            if parts:
+                # The initial list remains usable without scripts. Extra cards are built with textContent.
+                extra=Path(__file__).with_name('more.js').read_text('utf8').replace('__PARTS__',json.dumps(parts)).replace('__HOSTS__',json.dumps([v['host'] for v in CONFIG.values()]))
+                script=script.split('if(cards.length)')[0].replace('let count=0;', 'window.joblyTemplate=cards[0].cloneNode(true);let count=0;')+'}</script><script>'+extra+'</script>'
+            text=replace(r'(?<=</section><script>).*?(?=</main>)',script,text)
         pages[path]=text
     return pages
 
 
+def restore(state):
+    if not RUNTIME.exists():
+        return {}
+    saved=json.loads(RUNTIME.read_text('utf8'))
+    if saved.get('base')!=fingerprint(STATE.read_text('utf8')):
+        return {}
+    for name,data in state.items():
+        meta=saved.get('sources',{}).get(name,{})
+        data.update({k:meta[k] for k in ('received','checked') if k in meta})
+        for url,row in data['jobs'].items():
+            row.pop('missing',None)
+            if fingerprint(url) in meta.get('missing',{}):
+                row['missing']=meta['missing'][fingerprint(url)]
+    return saved
+
+
 def main():
     state=json.loads(STATE.read_text('utf8'))
-    before=visible(state,NOW)
+    for name in FEEDS:
+        state.setdefault(name,dict(checked='1970-01-01T00:00:00+00:00',received=0,jobs={},excluded=[]))
+    saved=restore(state)
+    old={url:row for name in FEEDS for url,row in state[name]['jobs'].items()}
+    oldurls=set(re.findall(r'<a lang="en" href="([^"]+)"',REMOTE.read_text('utf8')))
+    for p in REMOTE.parent.glob('batch-*.json'):
+        oldurls.update(x[7] for x in json.loads(p.read_text('utf8')))
+    runtime={'sources':{},'history':saved.get('history',[])[-59:],'closed':saved.get('closed',[])[-500:]}
     failed=[]
+    start=time.monotonic()
     for name,url in FEEDS.items():
-        if (os.getenv('GITHUB_EVENT_NAME')=='schedule' and name==REM and
-                NOW-dt.datetime.fromisoformat(state[name]['checked']) < dt.timedelta(hours=2)):
-            print(name,'recent successful refresh, reusing snapshot')
-            continue
-        try:
-            state[name]=update(name,state[name],list(parse(name,fetch(url))),NOW)
-        except Exception as exc:
-            failed.append(name)
-            print('::warning::',name,'kept previous snapshot',type(exc).__name__,getattr(exc,'code',''),
-                  exc.args[0] if type(exc) is ValueError and exc.args[0] in
-                  ('empty or partial feed','invalid record','unsafe text','abnormal volume','abnormal removal','incomplete','too few distinct URLs') else '')
-    if len(failed)==2:
-        sys.exit('Both feeds unavailable, no publication')
-    pages=render(state,NOW)
-    for path,text in pages.items():
-        path.write_text(text,encoding='utf8',newline='\n')
-    STATE.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
-    line=f'Previous {len(before)}, current {len(visible(state,NOW))}, fallback {failed}, standard public runner, no AI'
-    print(line)
+        cfg=CONFIG[name]
+        data=state[name]
+        age=NOW-dt.datetime.fromisoformat(data['checked'])
+        errors=saved.get('sources',{}).get(name,{}).get('errors',0)
+        status='recent'
+        duration=0
+        if age>=dt.timedelta(hours=cfg['min_hours']):
+            begin=time.monotonic()
+            try:
+                raw=fetch(url)
+                duration=round(time.monotonic()-begin,3)
+                data=state[name]=update(name,data,list(parse(name,raw)),NOW)
+                status='success'
+                errors=0
+            except Exception as exc:
+                duration=round(time.monotonic()-begin,3)
+                failed.append(name)
+                errors+=1
+                code=getattr(exc,'code',0)
+                status='blocked' if code in (403,429) else 'invalid' if isinstance(exc,ValueError) else 'unavailable'
+                print('::warning::',name,status,type(exc).__name__,code,'consecutive failures',errors)
+        missing={fingerprint(u):j['missing'] for u,j in data['jobs'].items() if 'missing' in j}
+        runtime['sources'][name]=dict(id=cfg['id'],checked=data['checked'],received=data['received'],
+            errors=errors,status=status,missing=missing,fetch_s=duration)
+        print(name,status,'last good',data['checked'],'age hours',round((NOW-dt.datetime.fromisoformat(data['checked'])).total_seconds()/3600,2),
+              'unconfirmed absences',len(missing),'fetch seconds',duration)
+    new=visible(state,NOW)
+    urls={x['url'] for x in new}
+    for url in oldurls-urls:
+        prior=old.get(url,{})
+        reason='expired' if (prior.get('end') or 1e15)<=NOW.timestamp() else 'review'
+        if prior.get('missing') and url not in state[REM]['jobs'] and url.startswith('https://remotive.com'):
+            reason='confirmed_absence'
+        runtime['closed'].append([NOW.date().isoformat(),fingerprint(url)[:20],reason])
+    changed=False
+    if len(failed)<len(FEEDS):
+        pages=render(state,NOW)
+        def stable(s):
+            return re.sub(r'Provjereno [0-9. ]+', 'Provjereno ', s)
+        changed=any(not p.exists() or stable(text)!=stable(p.read_text('utf8')) for p,text in pages.items())
+        if changed:
+            for p,text in pages.items():
+                p.write_text(text,encoding='utf8',newline='\n')
+            for p in REMOTE.parent.glob('batch-*.json'):
+                if p not in pages and re.fullmatch(r'batch-[0-9a-f]{20}\.json',p.name):
+                    p.unlink()
+            STATE.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
+    runtime['base']=fingerprint(STATE.read_text('utf8'))
+    report=dict(at=NOW.isoformat(),run=os.getenv('GITHUB_RUN_ID'),event=os.getenv('GITHUB_EVENT_NAME'),
+        before=len(oldurls),active=len(urls),added=len(urls-oldurls),removed=len(oldurls-urls),
+        changed=changed,errors=failed,elapsed_s=round(time.monotonic()-start,3),
+        counts={name:sum(r['source']==name for r in new) for name in FEEDS})
+    report['processing_s']=round(max(0,report['elapsed_s']-sum(v['fetch_s'] for v in runtime['sources'].values())),3)
+    runtime['history'].append(report)
+    RUNTIME.write_text(json.dumps(runtime,separators=(',',':')),encoding='utf8')
+    print(json.dumps(report))
     if failed:
         Path('_remote/degraded').touch()
+    if len(failed)==len(FEEDS):
+        sys.exit('Both feeds unavailable, no publication')
 
 
 if __name__=='__main__':

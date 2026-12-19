@@ -1,0 +1,41 @@
+[
+  {
+    "id": "JOBLY-SOURCE-WWR",
+    "name": "We Work Remotely",
+    "adapter": "wwr",
+    "url": "https://weworkremotely.com/remote-jobs.rss",
+    "active": true,
+    "min_hours": 2,
+    "terms": "https://weworkremotely.com/remote-job-rss-feed",
+    "usage": "Credit publisher and link to original. Bounded feed: absence is not closure.",
+    "owner": "external",
+    "closure": "expiry",
+    "host": "weworkremotely.com"
+  },
+  {
+    "id": "JOBLY-SOURCE-REMOTIVE",
+    "name": "Remotive",
+    "adapter": "remotive",
+    "url": "https://remotive.com/api/remote-jobs",
+    "active": true,
+    "min_hours": 6,
+    "terms": "https://remotive.com/remote-jobs/api",
+    "usage": "Attribute and link to original. No onward distribution, Google Jobs or signup gate. Up to four reads per day.",
+    "owner": "external",
+    "closure": "confirmed_absence",
+    "host": "remotive.com"
+  },
+  {
+    "id": "JOBLY-SOURCE-SUPABASE",
+    "name": "Supabase",
+    "adapter": "ashby",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/supabase?includeCompensation=true",
+    "active": false,
+    "min_hours": null,
+    "terms": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "usage": "No confirmed third-party republication right. Disabled.",
+    "owner": "external",
+    "closure": null,
+    "host": "jobs.ashbyhq.com"
+  }
+]

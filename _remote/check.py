@@ -36,7 +36,7 @@ def verify(sha,changes=False):
             def fixed(s):
                 s=re.sub(r'const dates=\[[^]]+\]|class="job-total">\d+|Provjereno [\d. ]+','',s)
                 s=re.sub(r'<option>.*?</option>','',s)
-                return re.sub(r'<article class="vacancy".*?</section>','',s,flags=re.S)
+                return re.sub(r'<article class="vacancy".*?</main>','',s,flags=re.S)
             check(fixed(previous)==fixed(text),'non-listing change')
     check(len(set(re.findall(r'https://www.facebook.com/groups/[^"]+',hr)))==23,'groups')
     for tag in re.findall(r'<a [^>]+href="https://www.facebook.com/groups/[^>]+>',hr):
@@ -44,6 +44,8 @@ def verify(sha,changes=False):
     check('href="/hr/poslovi/remote/"' in hr and 'href="/hr/poslovi/"' in remote,'links')
     check('jobly.work/hr/poslovi/remote/' in get('sitemap.xml',sha),'sitemap')
     check('ne jamče mogućnost rada iz Hrvatske' in remote and 'JobPosting' not in remote,'warning')
+    catalog=json.loads(Path(__file__).with_name('sources.json').read_text('utf8'))
+    allowed={c['host']:c['name'] for c in catalog if c['active']}
     urls=[]
     keys=set()
     counts={}
@@ -53,8 +55,9 @@ def verify(sha,changes=False):
         check(len(links)==2 and links[0]==links[1],'apply URL')
         check(card.count('target="_blank" rel="noopener"')==2,'protected new tabs')
         url=links[0]
-        check(re.fullmatch(r'https://(weworkremotely\.com|remotive\.com)/remote-jobs/[-a-zA-Z0-9_/]+',url),'host')
-        source='We Work Remotely' if url.startswith('https://weworkremotely.com/') else 'Remotive'
+        match=re.fullmatch(r'https://([a-z0-9.-]+)/remote-jobs/[-a-zA-Z0-9_/]+',url)
+        check(match and match[1] in allowed,'host')
+        source=allowed[match[1]]
         check('Izvor: '+source in card,'attribution')
         check(not re.search(r'<(?!div|strong|h3|a |small|/)',card),'untrusted markup')
         pair=tuple(html.unescape(re.search('data-'+k+'="([^"]+)"',card)[1]).casefold() for k in ('employer','title'))
@@ -62,11 +65,26 @@ def verify(sha,changes=False):
         keys.add(pair)
         urls.append(url)
         counts[source]=counts.get(source,0)+1
-    check(urls and len(urls)==len(re.findall('<article class="vacancy"',remote)),'empty')
+    check(0<len(urls)<=40 and len(urls)==len(re.findall('<article class="vacancy"',remote)),'empty')
+    first=set(urls)
+    for filename in re.findall(r'"(batch-[a-f0-9]{20}\.json)"',remote):
+        content=get('hr/poslovi/remote/'+filename,sha)
+        check(hashlib.sha256(content.rstrip().encode()).hexdigest()[:20]==filename[6:-5],'batch checksum')
+        batch=json.loads(content)
+        check(0<len(batch)<=40,'batch size')
+        for title,company,category,region,kind,note,source,url,end in batch:
+            check(source in allowed.values(),'attribution')
+            domain=next(host for host,name in allowed.items() if name==source)
+            check(url.startswith('https://'+domain+'/remote-jobs/') and url not in urls,'batch URL')
+            pair=(company.casefold(),title.casefold())
+            check(pair not in keys and region and title,'batch duplicate or incomplete')
+            keys.add(pair)
+            urls.append(url)
+            counts[source]=counts.get(source,0)+1
     state=json.loads(Path('_data/remote.json').read_text('utf8'))
     for src,data in state.items():
         check(all('Izvor: '+src in remote.split('href="'+u+'"',1)[1].split('</article>')[0]
-                  for u in urls if u in data['jobs']),'source')
+                  for u in first if u in data['jobs']),'source')
     check(set(urls)<=set().union(*(s['jobs'] for s in state.values())),'unknown vacancy')
     for text in [hr,remote]:
         check(f'class="job-total">{len(urls)}</span>' in text,'badge')

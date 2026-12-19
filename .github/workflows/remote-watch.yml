@@ -1,7 +1,8 @@
 name: Verify public Jobly remote listings
 on:
   schedule:
-    - cron: '37 18 * * *'
+    - cron: '47 10,21 * * *'
+      timezone: 'Europe/Zagreb'
   workflow_dispatch:
   workflow_run:
     workflows: ['Jobly remote daily']
@@ -17,9 +18,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
+      - uses: actions/cache/restore@v4
+        with:
+          path: _remote/runtime.json
+          key: jobly-collector-monitor-${{ github.run_id }}
+          restore-keys: jobly-collector-
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -28,13 +34,21 @@ jobs:
           python - <<'PY'
           from datetime import datetime, timezone, timedelta
           import json
-          for name, source in json.load(open('_data/remote.json')).items():
+          from pathlib import Path
+          import hashlib
+          raw=Path('_data/remote.json').read_text()
+          fresh=json.load(open('_remote/runtime.json'))
+          assert fresh['base']==hashlib.sha256(raw.encode()).hexdigest()
+          print(fresh['history'][-1])
+          for name, source in json.loads(raw).items():
+              source.update(fresh['sources'][name])
+              assert not source['errors']
               print(name,source['checked'],len(source['jobs']))
-              assert datetime.now(timezone.utc)-datetime.fromisoformat(source['checked']) < timedelta(hours=26)
+              assert datetime.now(timezone.utc)-datetime.fromisoformat(source['checked']) < timedelta(hours=18)
           PY
           if test "$GITHUB_EVENT_NAME" = workflow_run; then
             jq -e '.workflow_run.conclusion=="success"' "$GITHUB_EVENT_PATH"
           else
             gh api "repos/$GITHUB_REPOSITORY/actions/workflows/remote.yml/runs?event=schedule&per_page=4" |
-              jq -e '.workflow_runs | map(select(.conclusion=="success" and (.created_at|fromdateiso8601)>now-18*3600)) | first | select(.!=null) | .html_url'
+              jq -e '.workflow_runs | map(select(.conclusion=="success" and (.created_at|fromdateiso8601)>now-8*3600)) | first | select(.!=null) | .html_url'
           fi

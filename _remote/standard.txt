@@ -1,0 +1,23 @@
+{const dates=[1798468861000,1798385189000,1798913332000,1798911051000,1798514070000,1799769088000,1799334262000,1798980587000,1798093620000,null,null,null,null,null,null,null];const cards=document.querySelectorAll(".vacancy");let count=0;dates.forEach((end,i)=>{if(end&&end<=Date.now()){cards[i]?.remove()}else count++});document.querySelector(".job-total").textContent=count;if(cards.length)document.querySelectorAll(".filters select").forEach(s=>{for(const o of [...s.options])if(o.value&&![...document.querySelectorAll(".vacancy")].some(a=>a.dataset[s.name]===o.value))o.remove()})}</script><script>{
+ const toggle=document.querySelector('#toggle')
+ toggle.onclick=()=>toggle.setAttribute('aria-expanded',String(toggle.getAttribute('aria-expanded')!=='true'))
+ const fields=[...document.querySelectorAll('.filters [name]')]
+ const jobs=[...document.querySelectorAll('.vacancy')]
+ const fold=s=>s.trim().toLocaleLowerCase('hr').normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d')
+ function filter(){
+  const n=fields.slice(1).filter(f=>f.value).length
+  toggle.textContent=n?'Filtri ('+n+')':'Filtri'
+  let count=0
+  for(const job of jobs){
+   job.hidden=fields.some(f=>f.value && (f.name==='title' ? !fold(job.dataset.title).includes(fold(f.value)) : job.dataset[f.name]!==f.value))
+   if(!job.hidden)count++
+  }
+  document.querySelector('#count').textContent=count+' od '+jobs.length+' oglasa'
+  document.querySelector('#no-jobs').hidden=count>0
+  document.querySelector('#clear').hidden=!fields.some(f=>f.value)
+ }
+ fields.forEach(f=>f.addEventListener('input',filter))
+ document.querySelector('#clear').onclick=()=>{fields.forEach(f=>f.value='');filter();fields[0].focus()}
+ filter()
+}
+</script>
