@@ -1,0 +1,40 @@
+name: Verify public Jobly remote listings
+on:
+  schedule:
+    - cron: '37 18 * * *'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Jobly remote daily']
+    types: [completed]
+    branches: [main]
+permissions:
+  actions: read
+  contents: read
+  deployments: read
+jobs:
+  verify:
+    if: github.repository == 'Web99-web/jobly.work' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          bash _remote/live.sh "$GITHUB_SHA"
+          python - <<'PY'
+          from datetime import datetime, timezone, timedelta
+          import json
+          for name, source in json.load(open('_data/remote.json')).items():
+              print(name,source['checked'],len(source['jobs']))
+              assert datetime.now(timezone.utc)-datetime.fromisoformat(source['checked']) < timedelta(hours=26)
+          PY
+          if test "$GITHUB_EVENT_NAME" = workflow_run; then
+            jq -e '.workflow_run.conclusion=="success"' "$GITHUB_EVENT_PATH"
+          else
+            gh api "repos/$GITHUB_REPOSITORY/actions/workflows/remote.yml/runs?event=schedule&per_page=4" |
+              jq -e '.workflow_runs | map(select(.conclusion=="success" and (.created_at|fromdateiso8601)>now-18*3600)) | first | select(.!=null) | .html_url'
+          fi

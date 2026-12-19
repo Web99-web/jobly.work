@@ -1,0 +1,68 @@
+name: Jobly remote daily
+on:
+  schedule:
+    - cron: '15 15 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/remote.yml', '_remote/**']
+concurrency:
+  group: jobly-remote
+  cancel-in-progress: false
+permissions:
+  contents: write
+  pages: write
+  deployments: read
+  actions: read
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Web99-web/jobly.work' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Confirm baseline and run regression tests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python _remote/test_refresh.py
+          for i in {1..22}; do
+            if bash _remote/live.sh "$GITHUB_SHA"; then exit 0; fi
+            test "$i" -lt 22
+            sleep 15
+          done
+      - name: Refresh public feeds and validate output
+        run: |
+          set -euo pipefail
+          python _remote/refresh.py | tee -a "$GITHUB_STEP_SUMMARY"
+          python _remote/check.py local
+          python _tools/verify.py local "$GITHUB_SHA"
+      - name: Publish only tested files and compare with production
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add -- _data/remote.json hr/poslovi/index.html hr/poslovi/remote/index.html
+          git diff --cached --check
+          git diff --cached --stat
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'JOBLY-REMOTE-01 Refresh verified listings'
+            bash _remote/live.sh "$GITHUB_SHA" baseline
+            git push origin HEAD:main
+            test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          fi
+          for i in {1..24}; do
+            if bash _remote/live.sh "$(git rev-parse HEAD)"; then break; fi
+            test "$i" -lt 24
+            sleep 15
+          done
+          if test -f _remote/degraded; then echo '::error::One feed unavailable, retained last good data'; exit 1; fi
+          if test "$GITHUB_EVENT_NAME" = schedule; then
+            gh api "repos/$GITHUB_REPOSITORY/actions/workflows/remote-watch.yml/runs?event=schedule&per_page=3" |
+              jq -e '[.workflow_runs[] | select(.created_at | fromdateiso8601 > now-36*3600)] | length>0' ||
+              { test "$(git log -1 --format=%ct "$GITHUB_SHA")" -gt "$(($(date +%s)-3600))" && test "$GITHUB_RUN_NUMBER" -le 2 || { echo '::error::No monitor heartbeat'; exit 1; }; }
+          fi
