@@ -37,7 +37,10 @@ def fingerprint(text):
 
 
 def fetch(url):
-    with urllib.request.urlopen(url,timeout=35) as response:
+    request=urllib.request.Request(url,headers={
+        'User-Agent':'Jobly/1.0 (+https://jobly.work/hr/poslovi/remote/)',
+        'Accept':'application/rss+xml, application/xml, text/xml' if url==FEEDS[WWR] else 'application/json'})
+    with urllib.request.urlopen(request,timeout=35) as response:
         if response.status != 200 or response.url != url:
             raise ValueError('unexpected response')
         raw=response.read(12_000_001)
@@ -179,8 +182,8 @@ def card(row):
     attrs=' '.join(f'data-{k}="{x[k]}"' for k in ('title','region','employer','category','type'))
     details=' · '.join(filter(None,['Remote',x['region'],x['type'],x['note'],'Izvor: '+x['source']]))
     return (f'<article class="vacancy" {attrs}><div><strong>{x["employer"]} · {x["category"]}</strong>'
-            f'<h3><a lang="en" href="{x["url"]}">{x["title"]}&nbsp;↗</a></h3><small>{details}</small></div>'
-            f'<a class="apply" href="{x["url"]}" aria-label="Oglas za {x["title"]} na {x["source"]}">Oglas i prijava ↗</a></article>')
+            f'<h3><a lang="en" href="{x["url"]}" target="_blank" rel="noopener">{x["title"]}&nbsp;↗</a></h3><small>{details}</small></div>'
+            f'<a class="apply" href="{x["url"]}" target="_blank" rel="noopener" aria-label="Oglas za {x["title"]} na {x["source"]}">Oglas i prijava ↗</a></article>')
 
 
 def replace(pattern,content,text):

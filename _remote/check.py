@@ -39,6 +39,8 @@ def verify(sha,changes=False):
                 return re.sub(r'<article class="vacancy".*?</section>','',s,flags=re.S)
             check(fixed(previous)==fixed(text),'non-listing change')
     check(len(set(re.findall(r'https://www.facebook.com/groups/[^"]+',hr)))==23,'groups')
+    for tag in re.findall(r'<a [^>]+href="https://www.facebook.com/groups/[^>]+>',hr):
+        check('target="_blank"' in tag and 'noopener' in tag,'group target')
     check('href="/hr/poslovi/remote/"' in hr and 'href="/hr/poslovi/"' in remote,'links')
     check('jobly.work/hr/poslovi/remote/' in get('sitemap.xml',sha),'sitemap')
     check('ne jamče mogućnost rada iz Hrvatske' in remote and 'JobPosting' not in remote,'warning')
@@ -49,6 +51,7 @@ def verify(sha,changes=False):
         card=segment.split('</article>')[0]
         links=re.findall('href="([^"]+)"',card)
         check(len(links)==2 and links[0]==links[1],'apply URL')
+        check(card.count('target="_blank" rel="noopener"')==2,'protected new tabs')
         url=links[0]
         check(re.fullmatch(r'https://(weworkremotely\.com|remotive\.com)/remote-jobs/[-a-zA-Z0-9_/]+',url),'host')
         source='We Work Remotely' if url.startswith('https://weworkremotely.com/') else 'Remotive'
