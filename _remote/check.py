@@ -83,6 +83,21 @@ def verify(sha,changes=False):
             urls.append(url)
             counts[source]=counts.get(source,0)+1
     state=json.loads(Path('_data/remote.json').read_text('utf8'))
+    from taxonomy import label
+    expected={u:v for data in state.values() for u,v in data['jobs'].items()}
+    for u in urls:
+        row=expected[u]
+        check('sourceCategory' in row and row['category']==label(row['categoryId']),'category metadata')
+        check(row['categoryReview']==(row['categoryId']=='review'),'review flag')
+    options=re.search(r'<select name="category">(.+?)</select>',remote)[1]
+    categories=[html.unescape(v) for v in re.findall('<option>([^<]+)</option>',options)]
+    check(len(categories)==len(set(categories)) and set(categories)=={expected[u]['category'] for u in urls},'category filter')
+    for segment in remote.split('<article class="vacancy"')[1:]:
+        u=re.search('href="([^"]+)"',segment)[1]
+        check(html.unescape(re.search('data-category="([^"]+)"',segment)[1])==expected[u]['category'],'card category')
+    for filename in re.findall(r'"(batch-[a-f0-9]{20}\.json)"',remote):
+        for entry in json.loads((Path(b).parent/filename).read_text('utf8')):
+            check(entry[2]==expected[entry[7]]['category'],'batch category')
     for src,data in state.items():
         check(all('Izvor: '+src in remote.split('href="'+u+'"',1)[1].split('</article>')[0]
                   for u in first if u in data['jobs']),'source')

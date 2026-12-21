@@ -3,6 +3,7 @@ import copy
 import datetime as dt
 import time
 from adapters import CONFIG, FEEDS, parse, published as parse_date
+from taxonomy import classify
 import hashlib
 import html
 import json
@@ -22,10 +23,6 @@ REMOTE = HR.parent / 'remote/index.html'
 TYPES = {'full_time':'Puno radno vrijeme','part_time':'Nepuno radno vrijeme',
          'contract':'Ugovorni rad','freelance':'Honorarni rad','internship':'Praksa',
          'other':'Ostalo','temporary':'Privremeni rad'}
-CATEGORIES = {'Customer Service':'Korisnička podrška','Customer Support':'Korisnička podrška',
-              'Sales':'Prodaja','Management and Finance':'Financije','Writing':'Pisanje',
-              'Information Technology':'IT podrška','Software Development':'Programiranje',
-              'Sales and Marketing':'Prodaja i marketing','Design':'Dizajn','All Other Remote':'Ostalo'}
 NOW = dt.datetime.now(dt.timezone.utc)
 
 
@@ -97,7 +94,7 @@ def update(name,prior,items,now):
             continue
         info=describe(geo,title,body)
         jobs[url]=dict(**info,policy=POLICY,sourceCategory=cat,employer=co,title=title,geo=geo,
-            revision=fingerprint(body),category=CATEGORIES.get(cat,'Programiranje' if 'Programming' in cat else cat or 'Ostalo'),
+            revision=fingerprint(body),**classify(title,body),
             type=TYPES.get(kind.lower().replace('-','_'),''),lastPublished=published,
             firstSeen=old['firstSeen'] if old else now.isoformat(),end=end)
     if len(seen)<max(1,prior['received']*.65) or sum(x[1].startswith('invalid') for x in rejected)==len(items):
@@ -270,6 +267,9 @@ def main():
     urls={x['url'] for x in new}
     for name,data in state.items():
         decisions=data.get('rejected',[])+data.get('duplicates',[])
+        for url,row in data['jobs'].items():
+            if row.get('categoryReview'):
+                print('::warning::Review occupation',name,fingerprint(url)[:20])
         runtime['sources'][name]['rejected']=decisions
         for ident,reason in decisions:
             print(name,ident,reason)

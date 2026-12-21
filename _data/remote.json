@@ -24,7 +24,12 @@
         "languages": [],
         "hours": "",
         "permitCheck": false,
-        "availability": "verify"
+        "availability": "verify",
+        "sourceCategory": "All Other Remote",
+        "categoryId": "education",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3": {
         "region": "Europa",
@@ -51,7 +56,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 28 Oct 2026 15:26:29 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1798385189
+        "end": 1798385189,
+        "categoryId": "support",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect": {
         "region": "Europa / Amerike / Izrael",
@@ -73,11 +82,15 @@
         "title": "Senior Independent AI Engineer / Architect",
         "geo": "Anywhere in the World",
         "revision": "947a1c830f531d8a82088b950c1b7997b4695914fff534c13806ff6763d41932",
-        "category": "Programiranje",
+        "category": "Podaci i umjetna inteligencija",
         "type": "Ugovorni rad",
         "lastPublished": "Sun, 16 Jun 2024 18:08:52 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1798913332
+        "end": 1798913332,
+        "categoryId": "ai",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr": {
         "region": "Svijet",
@@ -101,7 +114,11 @@
         "type": "Ugovorni rad",
         "lastPublished": "Sun, 16 Jun 2024 17:30:51 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1798911051
+        "end": 1798911051,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3": {
         "region": "Svijet",
@@ -125,7 +142,11 @@
         "type": "Ugovorni rad",
         "lastPublished": "Mon, 13 May 2024 03:14:30 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1798514070
+        "end": 1798514070,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager": {
         "region": "Europa",
@@ -147,11 +168,15 @@
         "title": "Junior Client Accounting Manager",
         "geo": "Anywhere in the World",
         "revision": "f30dd43deb9ceb52e086283487387d3e5a61bbd97f8b40e3ca9f8cd634cdd328",
-        "category": "Financije",
+        "category": "Financije i računovodstvo",
         "type": "Puno radno vrijeme",
         "lastPublished": "Sun, 13 Dec 2026 15:51:28 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1799769088
+        "end": 1799769088,
+        "categoryId": "finance",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/cvedia-marketing-manager-remote-full-time": {
         "region": "Europa / SAD",
@@ -172,11 +197,15 @@
         "title": "Marketing Manager - Remote - Full Time",
         "geo": "Anywhere in the World",
         "revision": "f2ad068817486d006423d7d3b6092890d5f85edf4fb318274ed0910f130a6f5e",
-        "category": "Prodaja i marketing",
+        "category": "Marketing i CRM",
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 08 Dec 2026 15:04:22 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1799334262
+        "end": 1799334262,
+        "categoryId": "marketing",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer": {
         "region": "Europa / Latinska Amerika / SAD / Kanada i druge države",
@@ -219,7 +248,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Fri, 04 Dec 2026 12:49:47 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1798980587
+        "end": 1798980587,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6": {
         "region": "Europa",
@@ -245,7 +278,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 19 Nov 2026 10:40:24 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1798093620
+        "end": 1798093620,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/garden3d-motion-designer": {
         "region": "Svijet",
@@ -265,11 +302,15 @@
         "title": "Motion Designer",
         "geo": "Anywhere in the World",
         "revision": "09c01f42252854a47267f02e5f6e5b942ae8103d5818883e4cd88844e1541307",
-        "category": "Dizajn",
+        "category": "Dizajn i kreativni marketing",
         "type": "Ugovorni rad",
         "lastPublished": "Sun, 20 Dec 2026 16:23:58 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800375838
+        "end": 1800375838,
+        "categoryId": "creative",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer": {
         "region": "Kanada / SAD / Ujedinjeno Kraljevstvo / Australija",
@@ -292,11 +333,15 @@
         "title": "Python Coding AI Trainer",
         "geo": "Anywhere in the World",
         "revision": "a1b60ed36b84c71121e95ab8336a6c0233b839f55ae4fe96a740e9963283e312",
-        "category": "Ostalo",
+        "category": "Podaci i umjetna inteligencija",
         "type": "Ugovorni rad",
         "lastPublished": "Sat, 19 Dec 2026 19:09:12 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800299352
+        "end": 1800299352,
+        "categoryId": "ai",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4": {
         "region": "Sjeverna Amerika",
@@ -318,11 +363,15 @@
         "title": "Part Time: Growth & Marketing Manager",
         "geo": "Anywhere in the World",
         "revision": "d4851006c13de6d21a4e5a9f7275560157d72bd01d45fc0316dafae10f177972",
-        "category": "Prodaja i marketing",
+        "category": "Marketing i CRM",
         "type": "Ugovorni rad",
         "lastPublished": "Sat, 19 Dec 2026 01:17:40 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800235060
+        "end": 1800235060,
+        "categoryId": "marketing",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1": {
         "region": "Svijet",
@@ -342,11 +391,15 @@
         "title": "Head of Marketing & Communications",
         "geo": "Anywhere in the World",
         "revision": "971363daefdcd857f7684c9fcf1a7f3edd37b24b4699584ad6ec8cf3a229f4d9",
-        "category": "Prodaja i marketing",
+        "category": "Marketing i CRM",
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 17 Dec 2026 16:06:01 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800115561
+        "end": 1800115561,
+        "categoryId": "marketing",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training": {
         "region": "Svijet",
@@ -368,11 +421,15 @@
         "title": "Remote Market Mentor (Training)",
         "geo": "Anywhere in the World",
         "revision": "48d9ee4574b007f67b58305b4ad792ba40242e3755c7b63da9a289bcdf90ff7f",
-        "category": "Financije",
+        "category": "Obrazovanje",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 16 Dec 2026 09:40:00 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800006000
+        "end": 1800006000,
+        "categoryId": "education",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist": {
         "region": "Svijet",
@@ -392,11 +449,15 @@
         "title": "Healthcare Sales Specialist",
         "geo": "Anywhere in the World",
         "revision": "f348b95f360eb28439591d4acf7deb884929d189ae276dd2b7a5f5fc5c9a032c",
-        "category": "Ostalo",
+        "category": "Prodaja i poslovni razvoj",
         "type": "Ugovorni rad",
         "lastPublished": "Tue, 15 Dec 2026 16:00:29 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799942429
+        "end": 1799942429,
+        "categoryId": "sales",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/acera-defi-trader": {
         "region": "Svijet",
@@ -418,11 +479,15 @@
         "title": "DeFi Trader",
         "geo": "Anywhere in the World",
         "revision": "4b012141b53094bef43af0c035c8c9c85f76bdca208370ee7a881530ccfbd8ce",
-        "category": "Ostalo",
+        "category": "Financije i računovodstvo",
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 08 Dec 2026 14:22:08 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799331728
+        "end": 1799331728,
+        "categoryId": "finance",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager": {
         "region": "Svijet",
@@ -446,7 +511,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 18 Nov 2026 21:56:22 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800222982
+        "end": 1800222982,
+        "categoryId": "support",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1": {
         "region": "Svijet",
@@ -466,11 +535,15 @@
         "title": "Head of Technology",
         "geo": "Anywhere in the World",
         "revision": "c9ecc34131f9cceb99de67a716d7a8a00eaa2187bf406c5fd8bc96e6bc1b5819",
-        "category": "Programiranje",
+        "category": "Vođenje IT timova",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 16 Nov 2026 15:09:29 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800025769
+        "end": 1800025769,
+        "categoryId": "tech_lead",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/tailscale-head-of-communications": {
         "region": "Svijet",
@@ -490,11 +563,15 @@
         "title": "Head of Communications",
         "geo": "Anywhere in the World",
         "revision": "f1e107d20b0749eef6daed26d6b01ecf8ae183075b41efa2d929a6572d20184d",
-        "category": "Prodaja i marketing",
+        "category": "Marketing i CRM",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 26 Oct 2026 20:09:42 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798229382
+        "end": 1798229382,
+        "categoryId": "marketing",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/trm-labs-senior-staff-threat-intelligence-analyst-hacks": {
         "region": "Svijet",
@@ -514,11 +591,15 @@
         "title": "Senior / Staff Threat Intelligence Analyst, Hacks",
         "geo": "Anywhere in the World",
         "revision": "ed6ccf35e2af059c1943cf46cf7717de78002b56221359acd5ca358f28a1dd35",
-        "category": "Ostalo",
+        "category": "Sigurnost i zaštita",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 21 Oct 2026 18:51:52 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800384712
+        "end": 1800384712,
+        "categoryId": "security",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/podcasthub-podcast-distribution-growth-manager": {
         "region": "SAD / Ujedinjeno Kraljevstvo",
@@ -539,11 +620,15 @@
         "title": "Podcast Distribution & Growth Manager",
         "geo": "Anywhere in the World",
         "revision": "5f4d209836e081502c3df6b5f8361d9f93e365ede6b83fafc3bb3e562d834595",
-        "category": "Ostalo",
+        "category": "Marketing i CRM",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 19 Oct 2026 14:45:59 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800197159
+        "end": 1800197159,
+        "categoryId": "marketing",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/toptal-enterprise-sales-development-representative": {
         "region": "Svijet",
@@ -563,11 +648,15 @@
         "title": "Enterprise Sales Development Representative",
         "geo": "Anywhere in the World",
         "revision": "ac3ead43c8aca9f1e9dba496db8fc4258a260146f4a23899b637a9c943ee7bcd",
-        "category": "Ostalo",
+        "category": "Prodaja i poslovni razvoj",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 30 Sep 2026 15:20:47 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798557647
+        "end": 1798557647,
+        "categoryId": "sales",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4": {
         "region": "Svijet",
@@ -591,7 +680,11 @@
         "type": "Ugovorni rad",
         "lastPublished": "Wed, 20 May 2026 10:55:57 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800010557
+        "end": 1800010557,
+        "categoryId": "support",
+        "categoryReview": false,
+        "categoryBasis": "duties",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/your-resource-group-llc-remote-inside-sales-1": {
         "region": "Svijet",
@@ -613,11 +706,15 @@
         "title": "Remote Inside Sales",
         "geo": "Anywhere in the World",
         "revision": "3ea4b189ea63ba77864211439eef82642a7320010eebe59d20588a5decb58b31",
-        "category": "Prodaja i marketing",
+        "category": "Prodaja i poslovni razvoj",
         "type": "Ugovorni rad",
         "lastPublished": "Wed, 06 May 2026 18:04:24 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798826664
+        "end": 1798826664,
+        "categoryId": "sales",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/credit-wellness-llc-inside-sales-account-executive": {
         "region": "Svijet",
@@ -639,11 +736,15 @@
         "title": "Inside Sales - Account Executive",
         "geo": "Anywhere in the World",
         "revision": "59ce31bd256a50b3166d02aecfd060a3b4701c0950c90586c92413d0ed96694e",
-        "category": "Prodaja i marketing",
+        "category": "Prodaja i poslovni razvoj",
         "type": "Ugovorni rad",
         "lastPublished": "Mon, 13 Apr 2026 14:03:37 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799417017
+        "end": 1799417017,
+        "categoryId": "sales",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7": {
         "region": "Svijet",
@@ -663,11 +764,15 @@
         "title": "Remote Data Entry Clerk",
         "geo": "Anywhere in the World",
         "revision": "7ff120d222fb5b84249d6154c5c7c64f1b2d00e11d1414861e875a3a11a9e4e1",
-        "category": "Ostalo",
+        "category": "Administracija",
         "type": "Ugovorni rad",
         "lastPublished": "Tue, 11 Nov 2025 00:58:24 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799110704
+        "end": 1799110704,
+        "categoryId": "admin",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/dataannotation-tech-ft-pt-remote-ai-prompt-engineering-evaluation-will-train": {
         "region": "SAD",
@@ -687,11 +792,15 @@
         "title": "FT/PT Remote AI Prompt Engineering & Evaluation - Will Train",
         "geo": "USA Only",
         "revision": "8771475d1622845f7bb0b09edff41beb5d63de7959a8680653e29fe9d8e4b8f2",
-        "category": "Ostalo",
+        "category": "Podaci i umjetna inteligencija",
         "type": "Ugovorni rad",
         "lastPublished": "Wed, 21 Jun 2023 14:22:59 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798813379
+        "end": 1798813379,
+        "categoryId": "ai",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped": {
         "region": "Svijet",
@@ -711,11 +820,15 @@
         "title": "AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses",
         "geo": "Anywhere in the World",
         "revision": "912b1876d21e12653e6ad43ae862783f86deb78f4dcf8d7ae6400a242b396d9b",
-        "category": "Prodaja i marketing",
+        "category": "Marketing i CRM",
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 17 Dec 2026 14:02:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800108133
+        "end": 1800108133,
+        "categoryId": "marketing",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote": {
         "region": "SAD",
@@ -739,7 +852,11 @@
         "type": "Ugovorni rad",
         "lastPublished": "Thu, 17 Dec 2026 00:32:23 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800059540
+        "end": 1800059540,
+        "categoryId": "support",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1": {
         "region": "Sjeverna Amerika",
@@ -763,7 +880,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 16 Dec 2026 18:35:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800038156
+        "end": 1800038156,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/c4media-inc-enterprise-account-executive-1": {
         "region": "Svijet",
@@ -783,11 +904,15 @@
         "title": "Enterprise Account Executive",
         "geo": "Anywhere in the World",
         "revision": "406e800cc491d5c39fa6542be2e7a048e639edc655b313d25c70b90b395dbae4",
-        "category": "Prodaja i marketing",
+        "category": "Prodaja i poslovni razvoj",
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 15 Dec 2026 18:56:41 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799953001
+        "end": 1799953001,
+        "categoryId": "sales",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php": {
         "region": "Europa / Amerike",
@@ -810,11 +935,15 @@
         "title": "Technical Support Engineer (Laravel/PHP)",
         "geo": "Anywhere in the World",
         "revision": "dba4aed8d30784b84497a868b5366d2aee535634f568472ed00691c46680acbc",
-        "category": "Korisnička podrška",
+        "category": "IT podrška",
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 15 Dec 2026 12:16:51 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799929011
+        "end": 1799929011,
+        "categoryId": "it_support",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/cosella-sales-closer": {
         "region": "Svijet",
@@ -834,11 +963,15 @@
         "title": "Sales Closer",
         "geo": "Anywhere in the World",
         "revision": "78567a04732afaddaa97b2b275a1c5afff5cb07aa8102c6ac5699b031f1dd638",
-        "category": "Prodaja i marketing",
+        "category": "Prodaja i poslovni razvoj",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 12:04:06 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799409843
+        "end": 1799409843,
+        "categoryId": "sales",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/maverick-trading-remote-stock-options-trader-firm-funded-account-coaching-profit-share": {
         "region": "Svijet",
@@ -860,11 +993,15 @@
         "title": "Remote Stock & Options Trader: Firm-Funded Account + Coaching (Profit Share)",
         "geo": "Anywhere in the World",
         "revision": "6709846bf37ecef8c53d8f192e77eba5abad6a48688012aa87b93dd3a98ccb6b",
-        "category": "Financije",
+        "category": "Financije i računovodstvo",
         "type": "Ugovorni rad",
         "lastPublished": "Tue, 08 Dec 2026 21:12:32 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799356352
+        "end": 1799356352,
+        "categoryId": "finance",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/maverick-currencies-remote-forex-crypto-trader-firm-capital-1-1-coaching-profit-share": {
         "region": "Svijet",
@@ -886,11 +1023,15 @@
         "title": "Remote Forex & Crypto Trader: Firm Capital + 1:1 Coaching (Profit Share)",
         "geo": "Anywhere in the World",
         "revision": "34f51a81af2232b771a86ace0289f3586d2c0a5e2fccf4d919972da20a0efa3a",
-        "category": "Financije",
+        "category": "Financije i računovodstvo",
         "type": "Ugovorni rad",
         "lastPublished": "Tue, 08 Dec 2026 21:09:52 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799356192
+        "end": 1799356192,
+        "categoryId": "finance",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote": {
         "region": "Latinska Amerika / Filipini",
@@ -915,7 +1056,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 01 Dec 2026 19:47:17 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799005020
+        "end": 1799005020,
+        "categoryId": "support",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/turtles-customer-happiness-advocate-remote-canada": {
         "region": "Kanada",
@@ -939,7 +1084,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 03 Nov 2026 18:34:08 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798914848
+        "end": 1798914848,
+        "categoryId": "support",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home": {
         "region": "Svijet",
@@ -959,11 +1108,15 @@
         "title": "MSP Mac Help Desk Guru (work from home)",
         "geo": "Anywhere in the World",
         "revision": "8673a58b98a039a1967df8ab906ede794a9c59da29fce6217302e979e0734b26",
-        "category": "DevOps and Sysadmin",
+        "category": "IT podrška",
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 27 Oct 2026 03:42:29 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798256549
+        "end": 1798256549,
+        "categoryId": "it_support",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer": {
         "region": "SAD",
@@ -983,11 +1136,15 @@
         "title": "Graphic Designer",
         "geo": "Anywhere in the World",
         "revision": "b4bd403069bf3be4059afb69b5f2da665fb4bf165ad015c65c39e1e1b32ff512",
-        "category": "Dizajn",
+        "category": "Dizajn i kreativni marketing",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 21 Oct 2026 12:51:00 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800363060
+        "end": 1800363060,
+        "categoryId": "creative",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer": {
         "region": "Svijet",
@@ -1007,11 +1164,15 @@
         "title": "Senior UX Designer",
         "geo": "Anywhere in the World",
         "revision": "a1006ce989eb100d7fc585aa9d6f8c36ade4b30b8b328cabbc69f41685d9b0e2",
-        "category": "Dizajn",
+        "category": "Dizajn i kreativni marketing",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 30 Sep 2026 15:13:43 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798557223
+        "end": 1798557223,
+        "categoryId": "creative",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1": {
         "region": "Svijet",
@@ -1035,7 +1196,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 05 Aug 2026 05:52:46 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798869166
+        "end": 1798869166,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote": {
         "region": "SAD",
@@ -1055,11 +1220,15 @@
         "title": "Mortgage Originator - Team Leader - Remote",
         "geo": "USA Only",
         "revision": "7b25a466674e031d5425ecf359ca0a6315056e818b06868d8fcf3f8a929db522",
-        "category": "Financije",
+        "category": "Financije i računovodstvo",
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 17 Dec 2026 08:01:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800435662
+        "end": 1800435662,
+        "categoryId": "finance",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer": {
         "region": "SAD",
@@ -1083,7 +1252,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 15 Dec 2026 14:02:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799935333
+        "end": 1799935333,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter": {
         "region": "SAD",
@@ -1103,11 +1276,15 @@
         "title": "Non-QM Underwriter",
         "geo": "USA Only",
         "revision": "bd1ed36794fe501011f2cbe18f0c9ba12039f56c1996f817db60897f51a417d3",
-        "category": "Financije",
+        "category": "Financije i računovodstvo",
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800464451
+        "end": 1800464451,
+        "categoryId": "finance",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -1127,11 +1304,15 @@
         "title": "Mortgage Originator NO EXPERIENCE REQUIRED",
         "geo": "USA Only",
         "revision": "872df7d87d41ac9704c0ff8958d303583296f601946fff12c88c6e448e8d21e0",
-        "category": "Financije",
+        "category": "Financije i računovodstvo",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:48 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800428450
+        "end": 1800428450,
+        "categoryId": "finance",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators": {
         "region": "SAD",
@@ -1151,11 +1332,15 @@
         "title": "Mortgage Loan Originators",
         "geo": "USA Only",
         "revision": "5d18d8b8e4f490c2255e78a58ca15963128cc8f7e27b1fb337a52eca96a46fa6",
-        "category": "Financije",
+        "category": "Financije i računovodstvo",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:02 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800428450
+        "end": 1800428450,
+        "categoryId": "finance",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote": {
         "region": "SAD",
@@ -1175,11 +1360,15 @@
         "title": "Senior Title Processor - Remote",
         "geo": "USA Only",
         "revision": "5fbce906a7c9defa6b3ca1b8b9538a9f201c89f5beae54f71431ee16aba55f48",
-        "category": "Financije",
+        "category": "Nekretnine",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:54 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800428450
+        "end": 1800428450,
+        "categoryId": "real_estate",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation": {
         "region": "SAD",
@@ -1199,11 +1388,15 @@
         "title": "Tax Preparation",
         "geo": "USA Only",
         "revision": "617b7aaa6a61772e66a7f36b447979af7efc4fc54d305cd34721e41136cfa319",
-        "category": "Financije",
+        "category": "Financije i računovodstvo",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:46 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800428450
+        "end": 1800428450,
+        "categoryId": "finance",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -1227,7 +1420,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 20:20:07 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800476405
+        "end": 1800476405,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/agiloft-staff-devops-engineer": {
         "region": "SAD",
@@ -1247,11 +1444,15 @@
         "title": "Staff DevOps Engineer",
         "geo": "USA Only",
         "revision": "440e48d940b6084774b479b31e485cfb885dd0e48b4d1847c5b5ae0f0b93142e",
-        "category": "Product",
+        "category": "IT infrastruktura i DevOps",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 17:20:08 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800465605
+        "end": 1800465605,
+        "categoryId": "infra",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/highlevel-sr-litigation-ip-counsel": {
         "region": "SAD",
@@ -1271,11 +1472,15 @@
         "title": "Sr. Litigation & IP Counsel",
         "geo": "USA Only",
         "revision": "60e411f4618f7b1dd6e63eba9bc100f7b31fd7c5991fa8d8aea09c48fc306947",
-        "category": "Programiranje",
+        "category": "Pravo i usklađenost",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 16:20:06 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800462005
+        "end": 1800462005,
+        "categoryId": "legal",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/rackspace-network-security-architect-in": {
         "region": "Indija",
@@ -1295,11 +1500,15 @@
         "title": "Network Security Architect - IN",
         "geo": "Asia Only",
         "revision": "8b6fb7c1057f8ba04e088f7e0741bf9c0493e0e53c447b3196d13432db5c4fcd",
-        "category": "Korisnička podrška",
+        "category": "Sigurnost i zaštita",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 14:20:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800454805
+        "end": 1800454805,
+        "categoryId": "security",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer": {
         "region": "SAD",
@@ -1319,11 +1528,15 @@
         "title": "Site Reliability Engineer",
         "geo": "USA Only",
         "revision": "1f3d7925cfc3380870c609626b9e8fdea7004093c7b21251793dc781c6edc9c6",
-        "category": "DevOps and Sysadmin",
+        "category": "IT infrastruktura i DevOps",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 12:07:41 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800446860
+        "end": 1800446860,
+        "categoryId": "infra",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/zoom-staff-product-security-engineer": {
         "region": "SAD",
@@ -1343,11 +1556,15 @@
         "title": "Staff Product Security Engineer",
         "geo": "USA Only",
         "revision": "2d0d0236eaeff25be9f8ccdaa9d1e76a0dd43c4f0de75569586d915396c0eaeb",
-        "category": "DevOps and Sysadmin",
+        "category": "Sigurnost i zaštita",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:58:15 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800446295
+        "end": 1800446295,
+        "categoryId": "security",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/unisys-senior-delivery-manager-cloud-and-infra-managed-services-operations": {
         "region": "SAD",
@@ -1367,11 +1584,15 @@
         "title": "Senior Delivery Manager - Cloud and Infra Managed Services Operations",
         "geo": "USA Only",
         "revision": "127ba94e7b32d43178785a2ee3e8b36ca6ee08c71b4566feb95af7757f280ff1",
-        "category": "DevOps and Sysadmin",
+        "category": "Projekti i operacije",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:53:41 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800446020
+        "end": 1800446020,
+        "categoryId": "operations",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/thomson-reuters-director-technology-partner-architecture-solutions-legal": {
         "region": "SAD",
@@ -1391,11 +1612,15 @@
         "title": "Director, Technology Partner Architecture Solutions – Legal",
         "geo": "USA Only",
         "revision": "7659d06969259a707330578b7e922fe9e369ead5ace2f4dc2444fca31f997e17",
-        "category": "Product",
+        "category": "IT infrastruktura i DevOps",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:46:37 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800445596
+        "end": 1800445596,
+        "categoryId": "infra",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/crowdstrike-global-security-intelligence-analyst-remote": {
         "region": "SAD",
@@ -1415,11 +1640,15 @@
         "title": "Global Security Intelligence Analyst (Remote)",
         "geo": "USA Only",
         "revision": "54e70f518bab8e122f209d4d56811f9ba1aea97a830a59ed826faa71c85d2afe",
-        "category": "DevOps and Sysadmin",
+        "category": "Sigurnost i zaštita",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:30:28 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800444627
+        "end": 1800444627,
+        "categoryId": "security",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/crowdstrike-principal-security-researcher-agentic-red-teaming-remote": {
         "region": "SAD",
@@ -1439,11 +1668,15 @@
         "title": "Principal Security Researcher, Agentic Red Teaming (Remote)",
         "geo": "USA Only",
         "revision": "d1435b0251871371967bf26b51c4550e7b1bcd54900d94644199eec8f408266d",
-        "category": "DevOps and Sysadmin",
+        "category": "Sigurnost i zaštita",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:25:24 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800444323
+        "end": 1800444323,
+        "categoryId": "security",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-agent-infrastructure": {
         "region": "SAD",
@@ -1463,11 +1696,15 @@
         "title": "Senior Software Engineer, Agent Infrastructure",
         "geo": "USA Only",
         "revision": "a4dccea18dd642a02458a4a18e25070dbff0739c196838a95f6d6e24d2334ad2",
-        "category": "DevOps and Sysadmin",
+        "category": "Programiranje",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:24:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800444253
+        "end": 1800444253,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/unisys-assoc-eng-syst-admin-incident-response-support-team": {
         "region": "SAD",
@@ -1487,11 +1724,15 @@
         "title": "Assoc Eng Syst Admin - Incident Response Support Team",
         "geo": "USA Only",
         "revision": "a5eb7561030b34f36d1549eea61c3f1f76494cdcc5eb07cee4e6eac621818cd4",
-        "category": "DevOps and Sysadmin",
+        "category": "IT infrastruktura i DevOps",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:14:19 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800443657
+        "end": 1800443657,
+        "categoryId": "infra",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/syneos-health-regulatory-labelling-product-lead-regulatory-consultant-in-argentina": {
         "region": "Argentina",
@@ -1511,11 +1752,15 @@
         "title": "Regulatory Labelling Product Lead (Regulatory Consultant in Argentina)",
         "geo": "Latin America Only",
         "revision": "a04f2edebda428d1a56860ed35efd7e948bd6d249b3a4e28936af7c8160d5636",
-        "category": "Product",
+        "category": "Pravo i usklađenost",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:12:34 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800443553
+        "end": 1800443553,
+        "categoryId": "legal",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/unisys-cloud-architect": {
         "region": "SAD",
@@ -1535,11 +1780,15 @@
         "title": "Cloud Architect",
         "geo": "USA Only",
         "revision": "0ab4dbc8e7c41cc4cec9c79faa76ec2f571c41f770f7b68b8ae350c9e226eb35",
-        "category": "DevOps and Sysadmin",
+        "category": "IT infrastruktura i DevOps",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:11:59 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800443518
+        "end": 1800443518,
+        "categoryId": "infra",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/cloudera-identity-and-access-analyst-iam": {
         "region": "Irska",
@@ -1559,11 +1808,15 @@
         "title": "Identity and Access Analyst (IAM)",
         "geo": "Europe Only",
         "revision": "4778324835f63e053e58629e88e483013f3c8103e60497011ed910bf938965e2",
-        "category": "DevOps and Sysadmin",
+        "category": "Sigurnost i zaštita",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:08:23 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800443302
+        "end": 1800443302,
+        "categoryId": "security",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/norbeck-technologies-inc-auto-transport-dispatcher-operations-coordinator-remote": {
         "region": "SAD",
@@ -1585,11 +1838,15 @@
         "title": "Auto Transport Dispatcher & Operations Coordinator (Remote)",
         "geo": "USA Only",
         "revision": "6337f833148f91c52de60e634abda3e1133b83745febf401ecf0e4457c227ed2",
-        "category": "Korisnička podrška",
+        "category": "Projekti i operacije",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:05:28 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800443126
+        "end": 1800443126,
+        "categoryId": "operations",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/worldvia-customer-support-representative": {
         "region": "SAD",
@@ -1613,7 +1870,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 21 Dec 2026 11:04:36 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800443075
+        "end": 1800443075,
+        "categoryId": "support",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/hi-rasmus-senior-product-manager-integrations": {
         "region": "SAD",
@@ -1633,11 +1894,15 @@
         "title": "Senior Product Manager, Integrations",
         "geo": "USA Only",
         "revision": "7982312c0c6bc82c75bf15b823e01a95f919dbc93a2f32316e8b1fe05a2fda1e",
-        "category": "Product",
+        "category": "Upravljanje proizvodima",
         "type": "Puno radno vrijeme",
         "lastPublished": "Fri, 18 Dec 2026 18:20:08 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800210005
+        "end": 1800210005,
+        "categoryId": "product",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/vetsez-software-product-engineer-remote-opportunity": {
         "region": "SAD",
@@ -1657,11 +1922,15 @@
         "title": "Software Product Engineer (Remote Opportunity)",
         "geo": "USA Only",
         "revision": "1ea04f40f7863656835cc47c738436de8230b4b409debf1c5ce65a2ff3195009",
-        "category": "Product",
+        "category": "Programiranje",
         "type": "Puno radno vrijeme",
         "lastPublished": "Fri, 18 Dec 2026 17:00:07 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800205205
+        "end": 1800205205,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/the-nielsen-company-senior-product-manager-gracenote-sports": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -1681,11 +1950,15 @@
         "title": "Senior Product Manager, Gracenote Sports",
         "geo": "UK Only",
         "revision": "0c9546edfdf3dde02f3788f8b974cbbf9ce8eecac909dbc45f87a22eed578dc4",
-        "category": "Product",
+        "category": "Upravljanje proizvodima",
         "type": "Puno radno vrijeme",
         "lastPublished": "Fri, 18 Dec 2026 16:20:07 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800202805
+        "end": 1800202805,
+        "categoryId": "product",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/crossfit-director-product-design": {
         "region": "SAD",
@@ -1705,11 +1978,15 @@
         "title": "Director, Product & Design",
         "geo": "USA Only",
         "revision": "21a24ed41a2b3481a3363a1bb8373dcc29b6d679f021d1da32853c38acc878e1",
-        "category": "Product",
+        "category": "Upravljanje proizvodima",
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 15 Dec 2026 13:20:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799932805
+        "end": 1799932805,
+        "categoryId": "product",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal": {
         "region": "SAD",
@@ -1729,11 +2006,15 @@
         "title": "Product Designer, Terminal",
         "geo": "Anywhere in the World",
         "revision": "9bb1e1a7d10308e550f4930b97e4426749bed5dd221d49778c3c4a88dec5df4d",
-        "category": "Dizajn",
+        "category": "Dizajn i kreativni marketing",
         "type": "Puno radno vrijeme",
         "lastPublished": "Sun, 13 Dec 2026 18:33:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799778793
+        "end": 1799778793,
+        "categoryId": "creative",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring": {
         "region": "Poljska",
@@ -1757,7 +2038,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sun, 13 Dec 2026 18:30:48 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799778648
+        "end": 1799778648,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering": {
         "region": "Kanada",
@@ -1781,7 +2066,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sun, 13 Dec 2026 18:30:48 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799778648
+        "end": 1799778648,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking": {
         "region": "Kanada / SAD",
@@ -1802,11 +2091,15 @@
         "title": "Senior Product Designer - Personal Banking",
         "geo": "Anywhere in the World",
         "revision": "2dc6b5b33523593d7e21c67868cb945aa4eeba4f1991ed33e6921490b6ad8140",
-        "category": "Dizajn",
+        "category": "Dizajn i kreativni marketing",
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 18:32:55 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799692375
+        "end": 1799692375,
+        "categoryId": "creative",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer": {
         "region": "Poljska / Kanada / SAD",
@@ -1832,7 +2125,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 18:32:08 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799692328
+        "end": 1799692328,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-public-sector": {
         "region": "SAD",
@@ -1852,11 +2149,15 @@
         "title": "Lakebase Associate Director, Public Sector",
         "geo": "Anywhere in the World",
         "revision": "49acfcc794ddd943b8c6cb0ef16ef50b119ede27c279a0a711916d930a07999a",
-        "category": "Programiranje",
+        "category": "Prodaja i poslovni razvoj",
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 18:31:09 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799692269
+        "end": 1799692269,
+        "categoryId": "sales",
+        "categoryReview": false,
+        "categoryBasis": "duties",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/cortex-senior-product-designer": {
         "region": "SAD",
@@ -1876,11 +2177,15 @@
         "title": "Senior Product Designer",
         "geo": "USA Only",
         "revision": "6661cde06d34c448062682ed59c37f159baf069ad91abaccc6c00977b66a2ebd",
-        "category": "Dizajn",
+        "category": "Dizajn i kreativni marketing",
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 08:40:09 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799656806
+        "end": 1799656806,
+        "categoryId": "creative",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/bybit-lifecycle-crm-lead-eu": {
         "region": "Europa",
@@ -1902,11 +2207,15 @@
         "title": "Lifecycle CRM Lead EU",
         "geo": "Anywhere in the World",
         "revision": "cefd462156b862d9310cbb09459d295af71baa5f9807af047d6939d408cd5132",
-        "category": "Programiranje",
+        "category": "Marketing i CRM",
         "type": "Puno radno vrijeme",
         "lastPublished": "Fri, 11 Dec 2026 18:34:12 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799606052
+        "end": 1799606052,
+        "categoryId": "marketing",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer": {
         "region": "SAD",
@@ -1926,11 +2235,15 @@
         "title": "Senior Product Designer",
         "geo": "USA Only",
         "revision": "61f9a33d1aa3dd7ff60d1126b0d50db41948c54bf4c488ef5e683e38a927983f",
-        "category": "Dizajn",
+        "category": "Dizajn i kreativni marketing",
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 10 Dec 2026 20:20:23 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799526018
+        "end": 1799526018,
+        "categoryId": "creative",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/bybit-senior-creative-specialist": {
         "region": "Europa",
@@ -1950,11 +2263,15 @@
         "title": "Senior Creative Specialist",
         "geo": "Anywhere in the World",
         "revision": "b41f0d4f6e138618035860da0091bbf81f9123bbede210b89ece7169144c9794",
-        "category": "Programiranje",
+        "category": "Dizajn i kreativni marketing",
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 10 Dec 2026 18:33:42 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799519622
+        "end": 1799519622,
+        "categoryId": "creative",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer": {
         "region": "Poljska",
@@ -1978,7 +2295,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 10 Dec 2026 18:32:28 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799519548
+        "end": 1799519548,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia": {
         "region": "Sjeveroistočna Azija",
@@ -1998,11 +2319,15 @@
         "title": "VIP Lead, Northeast Asia",
         "geo": "Anywhere in the World",
         "revision": "4ebcb337ab5c890ada100cf4e1968a7f082000438ffd676027811dbf9e77fe9f",
-        "category": "Programiranje",
+        "category": "Prodaja i poslovni razvoj",
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 10 Dec 2026 18:31:24 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799519484
+        "end": 1799519484,
+        "categoryId": "sales",
+        "categoryReview": false,
+        "categoryBasis": "duties",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-switchboard": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -2022,11 +2347,15 @@
         "title": "Engineering Manager, Switchboard",
         "geo": "Anywhere in the World",
         "revision": "b5ad33341e9d12eae83e34cc219c8dc3f16eeddf3924cc94ed9e5a22f8f9c007",
-        "category": "Programiranje",
+        "category": "Vođenje IT timova",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 18:32:18 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799433138
+        "end": 1799433138,
+        "categoryId": "tech_lead",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing": {
         "region": "Kanada / SAD",
@@ -2047,11 +2376,15 @@
         "title": "Senior Product Designer - Invoicing",
         "geo": "Anywhere in the World",
         "revision": "b42f4b6a1f563b42464976e6f6a37703c7c89c9f80ba9f45b74298a0f3b2d7c7",
-        "category": "Dizajn",
+        "category": "Dizajn i kreativni marketing",
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 06:02:01 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799388121
+        "end": 1799388121,
+        "categoryId": "creative",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist": {
         "region": "Kanada / SAD",
@@ -2072,11 +2405,15 @@
         "title": "People Process Optimization Specialist",
         "geo": "Anywhere in the World",
         "revision": "5b0fe488e422b35c1b201ef56e2ff208492ac7c06a77d9fcc8c2860550b74042",
-        "category": "Dizajn",
+        "category": "Ljudski resursi",
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 08 Dec 2026 18:31:14 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799346674
+        "end": 1799346674,
+        "categoryId": "people",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia": {
         "region": "Sjeveroistočna Azija",
@@ -2096,11 +2433,15 @@
         "title": "VIP Relationship Manager, Northeast Asia",
         "geo": "Anywhere in the World",
         "revision": "e39ce68947d1b5fb9dcbec381052fa05da8fbf4f753280c8fe5fefc5f559ee97",
-        "category": "Programiranje",
+        "category": "Prodaja i poslovni razvoj",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 07 Dec 2026 18:34:31 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799260471
+        "end": 1799260471,
+        "categoryId": "sales",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/okx-institution-growth-business-management-manager": {
         "region": "Azija i Pacifik",
@@ -2120,11 +2461,15 @@
         "title": "Institution Growth & Business Management Manager",
         "geo": "Anywhere in the World",
         "revision": "48348ba3354e282a386ea94ba14528e05b75d981294628fb870a28332d5f03bf",
-        "category": "Programiranje",
+        "category": "Projekti i operacije",
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 07 Dec 2026 18:34:26 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799260466
+        "end": 1799260466,
+        "categoryId": "operations",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering": {
         "region": "SAD",
@@ -2148,7 +2493,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 07 Dec 2026 06:03:41 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799215421
+        "end": 1799215421,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       }
     },
     "raw": 100,
@@ -2235,11 +2584,15 @@
         "title": "Remote Office Assistant",
         "geo": "Worldwide",
         "revision": "baa6805c0ef3b7296ee0cbb277aceb228f890cd860947c5c9a5e50ebd7a94301",
-        "category": "Marketing",
+        "category": "Administracija",
         "type": "Puno radno vrijeme",
         "lastPublished": "2026-12-11T20:18:13",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": null
+        "end": null,
+        "categoryId": "admin",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540": {
         "region": "Svijet",
@@ -2261,11 +2614,15 @@
         "title": "Inside Sales Contractor",
         "geo": "Worldwide",
         "revision": "2b82af547e84df43ad74dca49fd76b686af12c0bfe1f13024d214db7c93209cf",
-        "category": "Prodaja",
+        "category": "Prodaja i poslovni razvoj",
         "type": "Puno radno vrijeme",
         "lastPublished": "2026-12-08T21:48:02",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": null
+        "end": null,
+        "categoryId": "sales",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306": {
         "region": "Svijet",
@@ -2287,11 +2644,15 @@
         "title": "Freelance Copywriter",
         "geo": "Worldwide",
         "revision": "2c14c8cf959994195ea9b001cb2cfa6152fdefb3363800fcffaf997244a55382",
-        "category": "Pisanje",
+        "category": "Pisanje i prevođenje",
         "type": "Honorarni rad",
         "lastPublished": "2026-12-02T20:02:27",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": null
+        "end": null,
+        "categoryId": "writing",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165": {
         "region": "Svijet",
@@ -2315,7 +2676,11 @@
         "type": "Ugovorni rad",
         "lastPublished": "2026-11-29T18:56:57",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": null
+        "end": null,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212": {
         "region": "EMEA",
@@ -2344,7 +2709,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "2026-11-25T11:26:35",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": null
+        "end": null,
+        "categoryId": "support",
+        "categoryReview": false,
+        "categoryBasis": "duties",
+        "taxonomyVersion": 1
       },
       "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138": {
         "region": "Europa / Latinska Amerika / SAD / Kanada i druge države",
@@ -2387,7 +2756,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "2026-12-18T17:17:18",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": null
+        "end": null,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220": {
         "region": "SAD",
@@ -2407,11 +2780,15 @@
         "title": "Relentlessly Curious Payments Operations Specialist",
         "geo": "USA",
         "revision": "64683f305d838555f07691e098050df74f7c2e9daf572290ca9ba8594d382387",
-        "category": "Finance",
+        "category": "Financije i računovodstvo",
         "type": "Puno radno vrijeme",
         "lastPublished": "2026-12-17T08:53:56",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": null
+        "end": null,
+        "categoryId": "finance",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171": {
         "region": "SAD",
@@ -2435,7 +2812,11 @@
         "type": "Ugovorni rad",
         "lastPublished": "2026-12-11T00:45:48",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": null
+        "end": null,
+        "categoryId": "support",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168": {
         "region": "SAD",
@@ -2459,7 +2840,11 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "2026-12-05T15:00:35",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": null
+        "end": null,
+        "categoryId": "support",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       },
       "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179": {
         "region": "Amerike / Latinska Amerika / Kanada",
@@ -2489,7 +2874,11 @@
         "type": "Ugovorni rad",
         "lastPublished": "2026-11-24T10:31:32",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": null
+        "end": null,
+        "categoryId": "software",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1
       }
     },
     "raw": 13,

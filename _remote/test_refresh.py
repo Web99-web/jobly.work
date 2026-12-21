@@ -1,8 +1,45 @@
 import unittest
+from taxonomy import classify, label, LABELS, FIELDS, project
 from refresh import NOW, dt, update, visible, REM, WWR, parse, card, fingerprint
 from policy import describe, rejection, regions
 
 class Tests(unittest.TestCase):
+    def test_occupation(self):
+        examples=[
+            ('Lifecycle CRM Lead EU','Build email campaigns','marketing'),
+            ('Senior Creative Specialist','Design visual assets','creative'),
+            ('Product Counsel','We develop software','legal'),
+            ('Network Security Architect','Customer Support','security'),
+            ('Product Designer - Personal Banking','Finance','creative'),
+            ('Staff DevOps Engineer','Our product','infra'),
+            ('Marketing Automation Developer','Advertising','software'),
+            ('Account Manager','Ensure client onboarding','support'),
+            ('Associate Director','Drive revenue by identifying new customers','sales'),
+            ('Unspecified role','A software company in banking and sales','review'),
+            ('Grafički dizajner','IT','creative'),
+            ('Podpora strankam','IT','support')]
+        for title,body,code in examples:
+            row=classify(title,body)
+            self.assertEqual(row['categoryId'],code)
+            self.assertEqual(row['categoryReview'],code=='review')
+        for locale in ['hr-HR','sl-SI','en-GB']:
+            self.assertEqual(len({label(key,locale).casefold() for key in LABELS}),len(LABELS))
+        for name,(field,desc,sources) in FIELDS.items():
+            record={field:'Senior Creative Specialist',desc:'Build brand visuals',sources[0]:['Programming']}
+            result=project(name,record)
+            self.assertEqual(result['categoryId'],'creative')
+            self.assertEqual(result['sourceCategory'][sources[0]],['Programming'])
+        for source in [WWR, REM]:
+            item=self.item(source=source)
+            item[2]='Lifecycle CRM Lead EU'
+            item[4]='Front-End Programming'
+            data=update(source,dict(received=1,jobs={}),[item],NOW)
+            self.assertEqual(data['jobs'][item[0]]['sourceCategory'],item[4])
+            self.assertEqual(data['jobs'][item[0]]['categoryId'],'marketing')
+            item[2]='Unknown'
+            changed=update(source,data,[item],NOW)
+            self.assertTrue(changed['jobs'][item[0]]['categoryReview'])
+
     def item(self,n=1,source=REM):
         base='remotive.com/remote-jobs/it/' if source==REM else 'weworkremotely.com/remote-jobs/'
         return ['https://'+base+'role-'+str(n),'Company LLC','Role '+str(n),'Worldwide','Sales','full_time','2026-12-19',None,'Fully remote worldwide']
