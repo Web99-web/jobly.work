@@ -1,5 +1,6 @@
 import unittest
-from refresh import NOW, dt, update, visible, REM, WWR, geography, parse, card
+from refresh import NOW, dt, update, visible, REM, WWR, parse, card, fingerprint
+from policy import describe, rejection, regions
 
 class Tests(unittest.TestCase):
     def item(self,n=1,source=REM):
@@ -7,12 +8,31 @@ class Tests(unittest.TestCase):
         return ['https://'+base+'role-'+str(n),'Company LLC','Role '+str(n),'Worldwide','Sales','full_time','2026-12-19',None,'Fully remote worldwide']
 
     def test_geo(self):
-        for geo,title,body in [('USA','Engineer','Fully remote'),('Europe Only','Sales - France','Fully remote'),
-                               ('EMEA Only','Engineer - Turkey','Remote first'),('Worldwide','Clerk','Fully remote. Must live in Canada.'),
-                               ('Worldwide','US ONLY!','Fully remote'),('Worldwide','Hybrid role','Remote first')]:
-            self.assertIsNone(geography(geo,title,body))
-        self.assertEqual(geography('Croatia','Developer','Remote'),'Hrvatska')
-        self.assertEqual(geography('Europe Only','Engineer','Fully remote'),'Europa')
+        self.assertEqual(describe('USA Only','Sales','Remote')['places'],['US'])
+        self.assertEqual(describe('Europe Only','Sales - France','Fully remote')['places'],['FR'])
+        self.assertEqual(describe('Worldwide','Clerk','Must reside in Canada.')['places'],['CA'])
+        self.assertEqual(describe('Croatia','Developer','Remote')['places'],['HR'])
+        self.assertIn('HR',regions['Europe'])
+        self.assertIn('SI',regions['EU'])
+        self.assertNotIn('US',regions['Europe'])
+        self.assertEqual(describe('Worldwide','Developer','Established in Estonia')['zones'],[])
+        self.assertEqual(describe('Europe','QA','CET hours overlap UTC+1')['zones'],['CET','UTC+1'])
+        self.assertFalse(rejection('Engineer','Hybrid cloud infrastructure must work with Linux.'))
+        self.assertTrue(rejection('Hybrid role','Remote first'))
+        self.assertTrue(rejection('Developer','This position is closed'))
+        self.assertTrue(rejection('Developer','Must be on-site'))
+        self.assertTrue(rejection('Writer','You must pay a fee'))
+        self.assertTrue(rejection('Sales','Remote-first hybrid environment'))
+        self.assertTrue(rejection('Travel','Willingness to travel to customer sites'))
+        a=self.item()
+        old=dict(received=1,jobs={},excluded=[fingerprint(a[0])[:20]])
+        a[-1]='Hybrid role'
+        held=update(REM,old,[a],NOW)
+        self.assertEqual(held['rejected'][0][1],'hybrid')
+        a[-1]='Work 9-17 CET. Established in Estonia.'
+        self.assertIn(a[0],update(REM,held,[a],NOW)['jobs'])
+        a[7]=NOW.timestamp()+60
+        self.assertIn(a[0],update(REM,held,[a],NOW)['jobs'])
 
     def test_changes(self):
         def seed():return dict(received=1,jobs={},excluded=[])

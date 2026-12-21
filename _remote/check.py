@@ -34,7 +34,7 @@ def verify(sha,changes=False):
         if changes:
             previous=subprocess.check_output(['git','show','HEAD:'+path]).decode().replace('\r\n','\n')
             def fixed(s):
-                s=re.sub(r'const dates=\[[^]]+\]|class="job-total">\d+|Provjereno [\d. ]+','',s)
+                s=re.sub(r'const dates=\[[^]]+\]|class="job-total">\d+|data-offers="[^"]+">Provjereno [^<]+','',s)
                 s=re.sub(r'<option>.*?</option>','',s)
                 return re.sub(r'<article class="vacancy".*?</main>','',s,flags=re.S)
             check(fixed(previous)==fixed(text),'non-listing change')
@@ -72,7 +72,8 @@ def verify(sha,changes=False):
         check(hashlib.sha256(content.rstrip().encode()).hexdigest()[:20]==filename[6:-5],'batch checksum')
         batch=json.loads(content)
         check(0<len(batch)<=40,'batch size')
-        for title,company,category,region,kind,note,source,url,end in batch:
+        for title,company,category,region,kind,note,source,url,end,places in batch:
+            check(isinstance(places,list) and all(re.fullmatch('[a-zA-Z]+',k) for k in places),'invalid location')
             check(source in allowed.values(),'attribution')
             domain=next(host for host,name in allowed.items() if name==source)
             check(url.startswith('https://'+domain+'/remote-jobs/') and url not in urls,'batch URL')
@@ -85,6 +86,9 @@ def verify(sha,changes=False):
     for src,data in state.items():
         check(all('Izvor: '+src in remote.split('href="'+u+'"',1)[1].split('</article>')[0]
                   for u in first if u in data['jobs']),'source')
+    check('SVE DRŽAVE' in remote and 'aktualnih oglasa' in remote,'filters')
+    expected_urls={u for d in state.values() for u in d['jobs'] if hashlib.sha256(u.encode()).hexdigest()[:20] not in {x[0] for x in d.get('duplicates',[])}}
+    if changes:check(set(urls)==expected_urls,'dropped listings')
     check(set(urls)<=set().union(*(s['jobs'] for s in state.values())),'unknown vacancy')
     for text in [hr,remote]:
         check(f'class="job-total">{len(urls)}</span>' in text,'badge')

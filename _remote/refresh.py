@@ -50,95 +50,76 @@ def fetch(url):
     return raw
 
 
-def geography(geo,title,body):
-    """Unknown restrictions stay out of automatic publication."""
-    text=title+' '+body
-    if re.search(r'\b(hybrid|on[- ]?site|in[- ]office|office.based|no longer accepting|closed position|application deadline|US.only|UK.only|U\.?S\.? citizen|clearance|relocation|work permit|right to work|work authori[sz]ation|not eligible|excluding|except for|restricted to|residen(?:cy|ts?)|country restrictions)\b',text,re.I):
-        return None
-    if re.search(r'\b(?:USA?|UK|Canada|Australia|France|Germany|India|Turkey|LATAM|APAC|Americas|United States|United Kingdom|North America|London|New York|Singapore|Brazil|DACH|Japan|Poland|Spain|Netherlands|Italy|Portugal|Philippines)\b',title):
-        return None
-    if re.search(r'\b(must (?:be|live|work|reside)|based in|located in|available (?:only )?in|only (?:hiring|open|applicants)|applicants (?:from|in)|time ?zones?|hours? overlap|UTC|GMT|PST|EST|CET|eligible countries|live in|reside in|country list|[a-z]+ only\b|US-based|US remote|remote within|remote from|remote in|remote[- ,]+(?:US|UK|Canada|India))',text,re.I):
-        return None
-    regions=[v.lower().removesuffix(' only').strip() for v in geo.split(',')]
-    if 'croatia' in regions:
-        return 'Hrvatska'
-    labels={'worldwide':'Worldwide','anywhere in the world':'Worldwide','global':'Worldwide',
-            'europe':'Europa','eu':'EU','european union':'EU','emea':'EMEA'}
-    if not regions or any(v not in labels for v in regions):
-        return None
-    if not re.search(r'\b(fully remote|100% remote|remote.first|work from anywhere|worldwide|anywhere in the world|across europe|remote across|globally distributed)\b',text,re.I):
-        return None
-    return ' / '.join(dict.fromkeys(labels[v] for v in regions))
+from policy import describe, rejection, regions, areas
+POLICY=2
 
 
 def update(name,prior,items,now):
     if not items or len(items)<prior['received']*.65:
         raise ValueError('empty or partial feed')
     out=copy.deepcopy(prior)
+    out.pop('excluded',None)
     jobs=out['jobs']
     seen=set()
-    held=0
+    rejected=[]
+    def reject(url,reason):
+        rejected.append([fingerprint(url)[:20],reason])
     for url,co,title,geo,cat,kind,published,end,description in items:
         pattern=r'https://'+re.escape(CONFIG[name]['host'])+r'/remote-jobs/[a-zA-Z0-9_-]+(?:/[a-zA-Z0-9_-]+)?'
-        if not re.fullmatch(pattern,url) or not description or not published:
-            raise ValueError('invalid record')
+        if not re.fullmatch(pattern,url):
+            reject(url,'invalid_url')
+            continue
         if url in seen:
+            reject(url,'duplicate_url')
+            if url in jobs and rejection(clean(title),clean(description)) is None:
+                # The same permalink may be syndicated with multiple local variants.
+                other=describe(clean(geo),clean(title),clean(description))
+                places=list(dict.fromkeys(jobs[url]['places']+other['places']))
+                if places!=jobs[url]['places']:
+                    from policy import labels
+                    jobs[url].update(places=places,region=' / '.join(labels[k] for k in places),availability='verify')
             continue
         seen.add(url)
         old=prior['jobs'].get(url)
-        if parse_date(published)>now+dt.timedelta(minutes=5):
-            raise ValueError('future date')
-        if end and end<=now.timestamp():
+        try:
+            valid=parse_date(published)<=now+dt.timedelta(minutes=5)
+        except (ValueError,TypeError,OverflowError,AttributeError):
+            valid=False
+        body=clean(description)
+        co,title,cat,geo=map(clean,(co,title,cat,geo))
+        if not valid or not all([body,co,title]) or any(len(v)>210 or re.search(r'[{}<>]|https?://|[\x00-\x1f]',v) for v in (co,title,cat,geo)):
+            reject(url,'invalid_fields')
+            continue
+        reason='expired' if end and end<=now.timestamp() else rejection(title,body)
+        if reason:
+            reject(url,reason)
             jobs.pop(url,None)
             continue
-        if fingerprint(url)[:20] in prior.get('excluded',[]):
-            continue
-        body=clean(description)
-        co,title,cat=map(clean,(co,title,cat))
-        if not all([body,co,title,cat,geo]) or any(len(v)>210 or re.search(r'[{}<>]|https?://',v) for v in (co,title,cat,geo)):
-            raise ValueError('unsafe text')
-        rev=fingerprint(body)
-        if old and (old['revision'],old['geo'],old['title'],old['employer'])==(rev,geo,title,co):
-            oldrow=jobs[url]
-            oldrow.pop('missing',None)
-            if oldrow.get('sourceCategory',cat)!=cat:
-                oldrow['category']=CATEGORIES.get(cat,cat)
-            oldrow['sourceCategory']=cat
-            oldrow.update(end=end,lastPublished=published)
-            if kind:
-                oldrow['type']=TYPES.get(kind.lower().replace('-','_'),oldrow['type'])
-            continue
-        region=geography(geo,title,body)
-        if not region:
-            held+=1
-            if old:
-                jobs.pop(url)
-            continue
-        if not old and end and end-now.timestamp()<86400:
-            continue
-        jobs[url]=dict(sourceCategory=cat,employer=co,title=title,geo=geo,region=region,revision=rev,
-                       category=CATEGORIES.get(cat,'Programiranje' if 'Programming' in cat else cat),
-                       type=TYPES.get(kind.lower().replace('-','_'),''),
-                       note='provjerite uvjete poslodavca',lastPublished=published,
-                       firstSeen=old['firstSeen'] if old else now.isoformat(),end=end)
-    if len(seen)<prior['received']*.65:
-        raise ValueError('too few distinct URLs')
+        info=describe(geo,title,body)
+        jobs[url]=dict(**info,policy=POLICY,sourceCategory=cat,employer=co,title=title,geo=geo,
+            revision=fingerprint(body),category=CATEGORIES.get(cat,'Programiranje' if 'Programming' in cat else cat or 'Ostalo'),
+            type=TYPES.get(kind.lower().replace('-','_'),''),lastPublished=published,
+            firstSeen=old['firstSeen'] if old else now.isoformat(),end=end)
+    if len(seen)<max(1,prior['received']*.65) or sum(x[1].startswith('invalid') for x in rejected)==len(items):
+        raise ValueError('too few distinct or valid URLs')
     for url in list(jobs.keys()-seen):
         row=jobs[url]
         missing=row.setdefault('missing',now.isoformat())
-        # WWR is a rolling RSS window. Disappearance is not a closure signal.
-        if (row['end'] and row['end']<=now.timestamp()) or (
-                CONFIG[name]['closure']=='confirmed_absence' and now-dt.datetime.fromisoformat(missing)>=dt.timedelta(hours=24)):
+        expired=row['end'] and row['end']<=now.timestamp()
+        if expired or (CONFIG[name]['closure']=='confirmed_absence' and now-dt.datetime.fromisoformat(missing)>=dt.timedelta(hours=24)):
+            reject(url,'expired' if expired else 'confirmed_absence')
             del jobs[url]
+        elif 'places' not in row:
+            row.update(describe(row['geo'],row['title'],''))
     loss=len(prior['jobs'].keys()-jobs.keys())
     if loss>=3 and loss>=len(prior['jobs'])*.25 and any(
             not prior['jobs'][u]['end'] or prior['jobs'][u]['end']>now.timestamp()
             for u in prior['jobs'].keys()-jobs.keys()):
         raise ValueError('abnormal removal')
-    if len(jobs)>len(prior['jobs'])+30:
+    if prior.get('policy')==POLICY and len(jobs)>len(prior['jobs'])+max(30,len(items)*.65):
         raise ValueError('abnormal volume')
-    out.update(checked=now.isoformat(),received=len(seen))
-    print(name,'feed',len(seen),'previous',len(prior['jobs']),'eligible',len(jobs),'held',held,
+    out.update(checked=now.isoformat(),received=len(seen),raw=len(items),policy=POLICY,rejected=rejected)
+    print(name,'feed',len(seen),'previous',len(prior['jobs']),'eligible',len(jobs),'rejected',len(rejected),
           'added',len(jobs.keys()-prior['jobs'].keys()),'removed',loss)
     return out
 
@@ -152,9 +133,13 @@ def visible(state,now):
     keys=set()
     for name in FEEDS:
         if name not in state: continue
+        state[name]['duplicates']=[]
         for url,row in state[name]['jobs'].items():
             pair=(key(row['employer']),key(row['title']))
-            if pair in keys or (row['end'] and row['end']<=now.timestamp()):
+            if pair in keys:
+                state[name]['duplicates'].append([fingerprint(url)[:20],'duplicate_job'])
+                continue
+            if (row['end'] and row['end']<=now.timestamp()):
                 continue
             keys.add(pair)
             result.append(dict(row,source=name,url=url))
@@ -169,6 +154,7 @@ def card(row):
     x={k:esc(row[k]) for k in ('title','region','employer','category','type','note','source','url')}
     attrs=' '.join(f'data-{k}="{x[k]}"' for k in ('title','region','employer','category','type'))
     details=' · '.join(filter(None,['Remote',x['region'],x['type'],x['note'],'Izvor: '+x['source']]))
+    attrs+=' data-places="'+','.join(row.get('places',[]))+'"'
     return (f'<article class="vacancy" {attrs}><div><strong>{x["employer"]} · {x["category"]}</strong>'
             f'<h3><a lang="en" href="{x["url"]}" target="_blank" rel="noopener">{x["title"]}&nbsp;↗</a></h3><small>{details}</small></div>'
             f'<a class="apply" href="{x["url"]}" target="_blank" rel="noopener" aria-label="Oglas za {x["title"]} na {x["source"]}">Oglas i prijava ↗</a></article>')
@@ -183,39 +169,44 @@ def replace(pattern,content,text):
 
 def render(state,now):
     rows=visible(state,now)
-    if len(rows)>1000:
-        raise ValueError('capacity review required')
-    if not rows:
-        raise ValueError('empty listing')
-    checked=min(dt.datetime.fromisoformat(v['checked']) for v in state.values()).astimezone(ZoneInfo('Europe/Zagreb'))
+    if len(rows)>10000 or not rows:
+        raise ValueError('capacity review or empty listing')
+    checked=min(dt.datetime.fromisoformat(v['checked']) for v in state.values())
     dates=json.dumps([r['end']*1000 if r['end'] else None for r in rows],separators=(',',':'))
     pages={}
-    fields=('title','employer','category','region','type','note','source','url','end')
+    fields=('title','employer','category','region','type','note','source','url','end','places')
     parts=[]
-    for start in range(40,len(rows),40):
+    size=16
+    for start in range(size,len(rows),40):
         body=json.dumps([[x[k] for k in fields] for x in rows[start:start+40]],ensure_ascii=False,separators=(',',':'))
         filename='batch-'+fingerprint(body)[:20]+'.json'
         parts.append(filename)
         pages[REMOTE.parent/filename]=body+'\n'
+    signature=fingerprint(json.dumps([[v[k] for k in fields] for v in rows]))[:20]
+    def localdate(value):
+        d=value.astimezone(ZoneInfo('Europe/Zagreb'))
+        return f'{d.day}. {d.month}. {d.year}.'
     for path in (HR,REMOTE):
         text=path.read_text('utf8')
         text=replace(r'(?<=class="job-total">)\d+',str(len(rows)),text)
         text=replace(r'(?<=const dates=)\[[\d,null]*\]',dates,text)
         if path==REMOTE:
-            text=replace(r'<article class="vacancy".*?(?=</section><script>)','\n'.join(map(card,rows[:40])),text)
-            text=replace(r'(?<=Provjereno )\d+\. \d+\. \d+\.',f'{checked.day}. {checked.month}. {checked.year}.',text)
-            for field in ('employer','region','category','type'):
+            text=replace(r'<article class="vacancy".*?(?=</section><script>)','\n'.join(map(card,rows[:size])),text)
+            prev=re.search(r'data-offers="([a-f0-9]+)"[^>]*>Provjereno [\d. ]+ · Promjena ponude [^<]+',text)
+            changed=prev[0].split(' · Promjena ponude ')[1] if prev and prev[1]==signature else localdate(now)
+            text=replace(r'<span(?: data-offers="[^"]+")?>Provjereno [^<]+</span>',
+                f'<span data-offers="{signature}">Provjereno {localdate(checked)} · Promjena ponude {changed}</span>',text)
+            for field in ('employer','category','type'):
                 values=sorted({x[field] for x in rows if x[field]})
                 text=replace(f'(<select name="{field}"><option value="">[^<]+</option>).*?</select>',
                              re.search(f'<select name="{field}"><option value="">[^<]+</option>',text)[0]+
                              ''.join('<option>'+esc(val)+'</option>' for val in values)+'</select>',text)
-            standard=Path(__file__).with_name('standard.txt').read_text('utf8').strip()
-            script=standard.replace(standard[standard.index('['):standard.index(']')+1],dates,1)
-            if parts:
-                # The initial list remains usable without scripts. Extra cards are built with textContent.
-                extra=Path(__file__).with_name('more.js').read_text('utf8').replace('__PARTS__',json.dumps(parts)).replace('__HOSTS__',json.dumps([v['host'] for v in CONFIG.values()]))
-                script=script.split('if(cards.length)')[0].replace('let count=0;', 'window.joblyTemplate=cards[0].cloneNode(true);let count=0;')+'}</script><script>'+extra+'</script>'
-            text=replace(r'(?<=</section><script>).*?(?=</main>)',script,text)
+            text=replace(r'<select name="region">.*?</select>','<select name="region"><option value="">SVE DRŽAVE</option></select>',text)
+            scope=sorted({k for row in rows for k in row['places']})
+            geo={k:regions.get(k,[k]) for k in scope}
+            cfg=json.dumps([geo,{k:areas[k] for k in scope if k in areas}],separators=(',',':'),ensure_ascii=False)
+            script=Path(__file__).with_name('more.js').read_text('utf8').replace('__PARTS__',json.dumps(parts)).replace('__HOSTS__',json.dumps([v['host'] for v in CONFIG.values()])).replace('__GEO__',cfg).replace('__DATES__',dates)
+            text=replace(r'(?<=</section><script>).*?(?=</main>)',script.strip()+'</script>',text)
         pages[path]=text
     return pages
 
@@ -277,6 +268,13 @@ def main():
               'unconfirmed absences',len(missing),'fetch seconds',duration)
     new=visible(state,NOW)
     urls={x['url'] for x in new}
+    for name,data in state.items():
+        decisions=data.get('rejected',[])+data.get('duplicates',[])
+        runtime['sources'][name]['rejected']=decisions
+        for ident,reason in decisions:
+            print(name,ident,reason)
+        if runtime['sources'][name]['status']=='success' and data.get('raw',0) and len(decisions)>=data['raw']:
+            print('::warning::All incoming records rejected',name)
     for url in oldurls-urls:
         prior=old.get(url,{})
         reason='expired' if (prior.get('end') or 1e15)<=NOW.timestamp() else 'review'

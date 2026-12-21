@@ -80,6 +80,7 @@ jobs:
             test "$i" -lt 24
             sleep 15
           done
+          python _remote/status.py
           if test -f _remote/degraded; then echo '::error::One feed unavailable, retained last good data'; exit 1; fi
           if test "$GITHUB_EVENT_NAME" = schedule; then
             monitor="repos/$GITHUB_REPOSITORY/actions/workflows/remote-watch.yml"
