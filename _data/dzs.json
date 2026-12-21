@@ -334,5 +334,21 @@
     "gap": 197,
     "monthlyPct": 0.7,
     "annualPct": 6.8
+  },
+  {
+    "month": "2026-10",
+    "code": "RAD-2026-1-1/10",
+    "planned": "2026-12-21",
+    "published": "2026-12-21",
+    "url": "https://podaci.dzs.hr/2026/hr/121179",
+    "checked": "2026-12-21",
+    "sha256": "855fab0e9baef8a2c25b20ddd9b845500837e225e14f25f7a84f22b3d19c174c",
+    "medianNet": 1357,
+    "medianGross": 1879,
+    "averageNet": 1555,
+    "averageGross": 2195,
+    "gap": 198,
+    "monthlyPct": 0.8,
+    "annualPct": 5.9
   }
 ]
