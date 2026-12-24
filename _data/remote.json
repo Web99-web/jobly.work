@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-24T13:55:55.316024+00:00",
+    "checked": "2026-12-24T21:59:53.639158+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -205,7 +205,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 08 Dec 2026 15:04:22 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1799334262
+        "end": 1799334262,
+        "missing": "2026-12-24T21:59:53.639158+00:00"
       },
       "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer": {
         "region": "Europa / Latinska Amerika / SAD / Kanada i druge države",
@@ -1255,8 +1256,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800640847,
-        "missing": "2026-12-24T13:55:55.316024+00:00"
+        "end": 1800727258
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -2782,8 +2782,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 12:00:09 +0000",
         "firstSeen": "2026-12-22T14:05:20.868039+00:00",
-        "end": 1800532805,
-        "missing": "2026-12-24T13:55:55.316024+00:00"
+        "end": 1800532805
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -3121,7 +3120,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 21:40:30 +0000",
         "firstSeen": "2026-12-22T21:59:23.706768+00:00",
-        "end": 1800567619
+        "end": 1800567619,
+        "missing": "2026-12-24T21:59:53.639158+00:00"
       },
       "https://weworkremotely.com/remote-jobs/unisys-system-engineer-incident-response-support-team": {
         "region": "SAD",
@@ -3149,7 +3149,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 21:20:21 +0000",
         "firstSeen": "2026-12-22T21:59:23.706768+00:00",
-        "end": 1800566419
+        "end": 1800566419,
+        "missing": "2026-12-24T21:59:53.639158+00:00"
       },
       "https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager": {
         "region": "SAD",
@@ -3206,8 +3207,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 20:00:21 +0000",
         "firstSeen": "2026-12-22T21:59:23.706768+00:00",
-        "end": 1800561619,
-        "missing": "2026-12-24T13:55:55.316024+00:00"
+        "end": 1800561619
       },
       "https://weworkremotely.com/remote-jobs/think-ahead-security-analyst-vulnerability-management": {
         "region": "SAD",
@@ -3697,7 +3697,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 12:40:20 +0000",
         "firstSeen": "2026-12-23T13:52:02.742044+00:00",
-        "end": 1800621619
+        "end": 1800621619,
+        "missing": "2026-12-24T21:59:53.639158+00:00"
       },
       "https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance": {
         "region": "SAD",
@@ -3837,7 +3838,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 23:00:21 +0000",
         "firstSeen": "2026-12-23T13:52:02.742044+00:00",
-        "end": 1800572419
+        "end": 1800572419,
+        "missing": "2026-12-24T21:59:53.639158+00:00"
       },
       "https://weworkremotely.com/remote-jobs/cdw-cisco-renewal-support-specialist": {
         "region": "SAD",
@@ -4122,7 +4124,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 19 Dec 2026 04:00:57 +0000",
         "firstSeen": "2026-12-24T13:55:55.316024+00:00",
-        "end": 1800687672
+        "end": 1800687672,
+        "missing": "2026-12-24T21:59:53.639158+00:00"
       },
       "https://weworkremotely.com/remote-jobs/clickhouse-senior-manager-solution-architecture-semea-and-israel": {
         "region": "Europa",
@@ -4150,7 +4153,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 13:40:21 +0000",
         "firstSeen": "2026-12-24T13:55:55.316024+00:00",
-        "end": 1800711619
+        "end": 1800711619,
+        "missing": "2026-12-24T21:59:53.639158+00:00"
       },
       "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-3rd-shift": {
         "region": "SAD",
@@ -4234,7 +4238,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 12:20:21 +0000",
         "firstSeen": "2026-12-24T13:55:55.316024+00:00",
-        "end": 1800706819
+        "end": 1800706819,
+        "missing": "2026-12-24T21:59:53.639158+00:00"
       },
       "https://weworkremotely.com/remote-jobs/docker-contract-finance-systems-specialist-lead-pigment": {
         "region": "SAD",
@@ -4290,7 +4295,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 11:00:22 +0000",
         "firstSeen": "2026-12-24T13:55:55.316024+00:00",
-        "end": 1800702019
+        "end": 1800702019,
+        "missing": "2026-12-24T21:59:53.639158+00:00"
       },
       "https://weworkremotely.com/remote-jobs/greater-oregon-behavioral-health-inc-brokerage-intake-specialist-call-taker-remote": {
         "region": "SAD",
@@ -4374,7 +4380,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 01:00:20 +0000",
         "firstSeen": "2026-12-24T13:55:55.316024+00:00",
-        "end": 1800666019
+        "end": 1800666019,
+        "missing": "2026-12-24T21:59:53.639158+00:00"
       },
       "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az": {
         "region": "SAD",
@@ -4459,6 +4466,202 @@
         "lastPublished": "Fri, 04 Dec 2026 18:31:55 +0000",
         "firstSeen": "2026-12-24T13:55:55.316024+00:00",
         "end": 1799001115
+      },
+      "https://weworkremotely.com/remote-jobs/chief-rebel-sales-development-representative-sdr-fintech": {
+        "region": "Svijet",
+        "places": [
+          "Worldwide"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "preklapanje sati",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "preklapanje sati · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Sales and Marketing",
+        "employer": "Chief Rebel",
+        "title": "Sales Development Representative (SDR) – Fintech",
+        "geo": "Anywhere in the World",
+        "revision": "94b87a1248ecb0789288796dc22e3b8a26bfbe1f118f503b8933fbdccc8aa898",
+        "categoryId": "sales",
+        "category": "Prodaja i poslovni razvoj",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 14:00:16 +0000",
+        "firstSeen": "2026-12-24T21:59:53.639158+00:00",
+        "end": 1800712816
+      },
+      "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "NVIDIA",
+        "title": "Senior Production Engineer, Object Store - DGX Cloud",
+        "geo": "USA Only",
+        "revision": "8ab85dca4fac0b06256816709ecec33d9a57ffabe410fa0d95c632e6101a7c38",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 17:20:21 +0000",
+        "firstSeen": "2026-12-24T21:59:53.639158+00:00",
+        "end": 1800724819
+      },
+      "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "NVIDIA",
+        "title": "Senior Distributed Software Engineer, Golang - DGX Cloud",
+        "geo": "USA Only",
+        "revision": "473fdbcb8344947fb6e7d46aa50c155c1dd33172ee4a5c7efa15eb3240aa9c51",
+        "categoryId": "software",
+        "category": "Programiranje",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 17:00:22 +0000",
+        "firstSeen": "2026-12-24T21:59:53.639158+00:00",
+        "end": 1800723619
+      },
+      "https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "NVIDIA",
+        "title": "Senior Systems Engineer -- Agentic AI",
+        "geo": "USA Only",
+        "revision": "51a7da1e46558346df1ef91669d3f7a269d63d3885e9d97b5d00659ea2ff31be",
+        "categoryId": "infra",
+        "category": "IT infrastruktura i DevOps",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 16:40:22 +0000",
+        "firstSeen": "2026-12-24T21:59:53.639158+00:00",
+        "end": 1800722419
+      },
+      "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant": {
+        "region": "Azija",
+        "places": [
+          "Asia"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "CrowdStrike",
+        "title": "Incident Response Senior Consultant",
+        "geo": "Asia Only",
+        "revision": "f9aefd5da40df97b93d3b069a07a620bcc5f4edc7b668ecdbf73ada3b9fabd9f",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 16:20:22 +0000",
+        "firstSeen": "2026-12-24T21:59:53.639158+00:00",
+        "end": 1800721219
+      },
+      "https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": true,
+        "availability": "source",
+        "note": "provjerite radnu dozvolu · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "CrowdStrike",
+        "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
+        "geo": "USA Only",
+        "revision": "720cc893e23acbbd4180410fedcfed72ec17e56025850cd207dccf66d1dd60d3",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 16:00:23 +0000",
+        "firstSeen": "2026-12-24T21:59:53.639158+00:00",
+        "end": 1800720019
+      },
+      "https://weworkremotely.com/remote-jobs/syneos-health-sr-regulatory-associate": {
+        "region": "Azija",
+        "places": [
+          "Asia"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Customer Support",
+        "employer": "Syneos Health",
+        "title": "Sr Regulatory Associate",
+        "geo": "Asia Only",
+        "revision": "81918a128d741d7696b909dab48b41d38014c9f30eee426138e4ab3acce546a3",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 14:40:22 +0000",
+        "firstSeen": "2026-12-24T21:59:53.639158+00:00",
+        "end": 1800715219
       }
     },
     "raw": 100,
@@ -4499,16 +4702,12 @@
       [
         "4de26a9b63558db30ee5",
         "presence"
-      ],
-      [
-        "e8072abcb0dff2a746f2",
-        "expired"
       ]
     ],
     "duplicates": []
   },
   "Remotive": {
-    "checked": "2026-12-24T13:55:55.316024+00:00",
+    "checked": "2026-12-24T21:59:53.639158+00:00",
     "received": 12,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
@@ -4807,10 +5006,6 @@
       [
         "987e0637599d42aae5ba",
         "payment"
-      ],
-      [
-        "df4098830538e051bfc3",
-        "confirmed_absence"
       ]
     ],
     "duplicates": [
