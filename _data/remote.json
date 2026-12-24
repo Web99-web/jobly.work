@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-23T21:56:57.795008+00:00",
+    "checked": "2026-12-24T13:55:55.316024+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -253,36 +253,6 @@
         "lastPublished": "Fri, 04 Dec 2026 12:49:47 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
         "end": 1798980587
-      },
-      "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6": {
-        "region": "Europa",
-        "places": [
-          "Europe"
-        ],
-        "employerCountry": "SE",
-        "zones": [
-          "CET"
-        ],
-        "languages": [],
-        "hours": "",
-        "permitCheck": false,
-        "availability": "verify",
-        "note": "CET · provjerite uvjete poslodavca",
-        "policy": 2,
-        "sourceCategory": "Full-Stack Programming",
-        "employer": "Proxify AB",
-        "title": "Senior Fullstack Developer (React.js / Node.js)",
-        "geo": "Anywhere in the World",
-        "revision": "65a2447b8f89a1adbacad845ad025bf7b1ae82578906f5ba415a814403e2fceb",
-        "categoryId": "software",
-        "category": "Programiranje",
-        "categoryReview": false,
-        "categoryBasis": "title",
-        "taxonomyVersion": 1,
-        "type": "Puno radno vrijeme",
-        "lastPublished": "Thu, 19 Nov 2026 10:40:24 +0000",
-        "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1798093620
       },
       "https://weworkremotely.com/remote-jobs/garden3d-motion-designer": {
         "region": "Svijet",
@@ -1229,8 +1199,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 17 Dec 2026 08:01:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800525650,
-        "missing": "2026-12-23T13:52:02.742044+00:00"
+        "end": 1800702051
       },
       "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer": {
         "region": "SAD",
@@ -1258,8 +1227,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 15 Dec 2026 14:02:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799935333,
-        "missing": "2026-12-23T13:52:02.742044+00:00"
+        "end": 1799935333
       },
       "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter": {
         "region": "SAD",
@@ -1287,7 +1255,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800640847
+        "end": 1800640847,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -1315,8 +1284,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:48 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800518464,
-        "missing": "2026-12-23T13:52:02.742044+00:00"
+        "end": 1800698439
       },
       "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators": {
         "region": "SAD",
@@ -1344,8 +1312,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:02 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800518464,
-        "missing": "2026-12-23T13:52:02.742044+00:00"
+        "end": 1800698439
       },
       "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote": {
         "region": "SAD",
@@ -1373,8 +1340,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:54 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800518464,
-        "missing": "2026-12-23T13:52:02.742044+00:00"
+        "end": 1800698439
       },
       "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation": {
         "region": "SAD",
@@ -1402,8 +1368,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:46 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800518464,
-        "missing": "2026-12-23T13:52:02.742044+00:00"
+        "end": 1800698439
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -2759,7 +2724,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 13:20:08 +0000",
         "firstSeen": "2026-12-22T14:05:20.868039+00:00",
-        "end": 1800537605
+        "end": 1800537605,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/oura-staff-solutions-architect": {
         "region": "SAD",
@@ -2787,7 +2753,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 13:07:01 +0000",
         "firstSeen": "2026-12-22T14:05:20.868039+00:00",
-        "end": 1800536820
+        "end": 1800536820,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/reddit-staff-machine-learning-engineer-ads": {
         "region": "SAD",
@@ -2815,7 +2782,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 12:00:09 +0000",
         "firstSeen": "2026-12-22T14:05:20.868039+00:00",
-        "end": 1800532805
+        "end": 1800532805,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -3209,7 +3177,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 20:20:21 +0000",
         "firstSeen": "2026-12-22T21:59:23.706768+00:00",
-        "end": 1800562819
+        "end": 1800562819,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable": {
         "region": "SAD",
@@ -3237,7 +3206,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 20:00:21 +0000",
         "firstSeen": "2026-12-22T21:59:23.706768+00:00",
-        "end": 1800561619
+        "end": 1800561619,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/think-ahead-security-analyst-vulnerability-management": {
         "region": "SAD",
@@ -3265,7 +3235,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 19:40:26 +0000",
         "firstSeen": "2026-12-22T21:59:23.706768+00:00",
-        "end": 1800560419
+        "end": 1800560419,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote": {
         "region": "SAD",
@@ -3464,7 +3435,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 13:04:57 +0000",
         "firstSeen": "2026-12-23T13:52:02.742044+00:00",
-        "end": 1800623097
+        "end": 1800623097,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/symmetry-financial-group-loan-officers-create-income-beyond-the-loan-closing": {
         "region": "SAD",
@@ -3492,7 +3464,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 13:03:45 +0000",
         "firstSeen": "2026-12-23T13:52:02.742044+00:00",
-        "end": 1800623025
+        "end": 1800623025,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent": {
         "region": "SAD",
@@ -3520,7 +3493,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 13:02:49 +0000",
         "firstSeen": "2026-12-23T13:52:02.742044+00:00",
-        "end": 1800622969
+        "end": 1800622969,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/ssi-fire-safety-holdings-llc-cash-application-specialist-contract-to-perm": {
         "region": "SAD",
@@ -3548,7 +3522,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 13:02:37 +0000",
         "firstSeen": "2026-12-23T13:52:02.742044+00:00",
-        "end": 1800622957
+        "end": 1800622957,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/gia-legacy-planning-mortgage-protection-resolution-specialist-career-development-leadership-growth": {
         "region": "SAD",
@@ -3576,7 +3551,8 @@
         "type": "Nepuno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 13:02:11 +0000",
         "firstSeen": "2026-12-23T13:52:02.742044+00:00",
-        "end": 1800622931
+        "end": 1800622931,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/mutual-of-omaha-mortgage-mortgage-underwriter-reverse": {
         "region": "SAD",
@@ -3889,7 +3865,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 21:40:21 +0000",
         "firstSeen": "2026-12-23T21:56:57.795008+00:00",
-        "end": 1800654019
+        "end": 1800654019,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/fiserv-cashflow-central-program-manager": {
         "region": "SAD",
@@ -3973,7 +3950,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 20:20:21 +0000",
         "firstSeen": "2026-12-23T21:56:57.795008+00:00",
-        "end": 1800649219
+        "end": 1800649219,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/veeva-systems-content-partner-manager": {
         "region": "SAD",
@@ -4001,7 +3979,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 20:00:21 +0000",
         "firstSeen": "2026-12-23T21:56:57.795008+00:00",
-        "end": 1800648019
+        "end": 1800648019,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content": {
         "region": "SAD",
@@ -4057,7 +4036,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 19:20:20 +0000",
         "firstSeen": "2026-12-23T21:56:57.795008+00:00",
-        "end": 1800645619
+        "end": 1800645619,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
       },
       "https://weworkremotely.com/remote-jobs/fiserv-technical-consultant": {
         "region": "Azija",
@@ -4113,7 +4093,372 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 14:40:22 +0000",
         "firstSeen": "2026-12-23T21:56:57.795008+00:00",
-        "end": 1800628819
+        "end": 1800628819,
+        "missing": "2026-12-24T13:55:55.316024+00:00"
+      },
+      "https://weworkremotely.com/remote-jobs/naztec-staffing-payroll-administrator": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Management and Finance",
+        "employer": "Naztec Staffing",
+        "title": "Payroll Administrator",
+        "geo": "USA Only",
+        "revision": "aabe8515a6414b981cf7fa02c57ad61e087ae2148c85227f319e506b6e520901",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Sat, 19 Dec 2026 04:00:57 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800687672
+      },
+      "https://weworkremotely.com/remote-jobs/clickhouse-senior-manager-solution-architecture-semea-and-israel": {
+        "region": "Europa",
+        "places": [
+          "Europe"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Product",
+        "employer": "ClickHouse",
+        "title": "Senior Manager, Solution Architecture - SEMEA and Israel",
+        "geo": "Europe Only",
+        "revision": "e2f1ce4e96beba3c45d04f68fb7b00428d9651c9cd34bb62181e6a7b3ba5a333",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 13:40:21 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800711619
+      },
+      "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-3rd-shift": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "Vultr",
+        "title": "Senior Network Engineer - 3rd Shift",
+        "geo": "USA Only",
+        "revision": "c91026c082085fdc65bd39aa5518eeb83fb4642171df40266e52a9fa3f2ea933",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 13:00:21 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800709219
+      },
+      "https://weworkremotely.com/remote-jobs/trm-labs-software-engineer-marketing-ai-automation": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "TRM Labs",
+        "title": "Software Engineer, Marketing AI & Automation",
+        "geo": "USA Only",
+        "revision": "96bb224c9cae9a76e25d9cbb7d1b5d37f941d908192f03f4755c058354e0a3e1",
+        "categoryId": "software",
+        "category": "Programiranje",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 12:40:20 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800708019
+      },
+      "https://weworkremotely.com/remote-jobs/tilt-agentic-training-engineer": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite susrete uživo · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Product",
+        "employer": "Tilt",
+        "title": "Agentic Training Engineer",
+        "geo": "USA Only",
+        "revision": "6e603a1836e586e6b665f90f2f8da8825166feaa8c05c6bf720d43f748c73b27",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 12:20:21 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800706819
+      },
+      "https://weworkremotely.com/remote-jobs/docker-contract-finance-systems-specialist-lead-pigment": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "preklapanje sati",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "preklapanje sati · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "Docker",
+        "title": "[CONTRACT] Finance Systems Specialist/Lead (Pigment)",
+        "geo": "USA Only",
+        "revision": "6d44c1006cebcf91e49f9f6482925fe1a1be6171384f4ec59df8235a68809b67",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 12:00:22 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800705619
+      },
+      "https://weworkremotely.com/remote-jobs/beyondtrust-cyber-defense-engineer-1": {
+        "region": "Sjeverna Amerika",
+        "places": [
+          "NAmerica"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "BeyondTrust",
+        "title": "Cyber Defense Engineer",
+        "geo": "North America Only",
+        "revision": "7fb9b4f1d5a9de2a6039e0412e083fb33811fc22db8bbc350067ee09d2b05954",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 11:00:22 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800702019
+      },
+      "https://weworkremotely.com/remote-jobs/greater-oregon-behavioral-health-inc-brokerage-intake-specialist-call-taker-remote": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": "US",
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Customer Support",
+        "employer": "Greater Oregon Behavioral Health, Inc",
+        "title": "Brokerage Intake Specialist (call taker, remote)",
+        "geo": "USA Only",
+        "revision": "7f3bd3acde9a5b117b9a3a2727b44fba7e42b2848b807647ace2dece76e4e4df",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 08:00:33 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800691219
+      },
+      "https://weworkremotely.com/remote-jobs/fortuity-bilingual-customer-service-representative-english-spanish-remote": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": "US",
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": true,
+        "availability": "source",
+        "note": "provjerite radnu dozvolu · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Customer Support",
+        "employer": "Fortuity",
+        "title": "Bilingual Customer Service Representative – English/Spanish (Remote)",
+        "geo": "USA Only",
+        "revision": "bcdfccf5be38149457a33e9bc93f6416d2e6f4fbeaf67ce949cc2ad1da7926a8",
+        "categoryId": "support",
+        "category": "Korisnička podrška",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 01:20:23 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800667219
+      },
+      "https://weworkremotely.com/remote-jobs/blue-lake-government-services-llc-certification-tracking-specialist-ves": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": "US",
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Customer Support",
+        "employer": "Blue Lake Government Services LLC",
+        "title": "Certification Tracking Specialist, VES",
+        "geo": "USA Only",
+        "revision": "8f9f67178fe60047ca620e2251d3478736d463266050b22196b2d45432705172",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 01:00:20 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800666019
+      },
+      "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Product",
+        "employer": "CDW",
+        "title": "Client Executive - Phoenix, AZ",
+        "geo": "USA Only",
+        "revision": "a72858ba84b857d5bd2d6ecfd924afcd7a43f6c861c9aa35561143bd50fd2268",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 23 Dec 2026 22:20:21 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800656419
+      },
+      "https://weworkremotely.com/remote-jobs/model-n-sr-product-manager": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Product",
+        "employer": "Model N",
+        "title": "Sr. Product Manager",
+        "geo": "USA Only",
+        "revision": "40db99655fce1f4439157120e9350a7e6681ebf57318a6f84b09c87550a50f05",
+        "categoryId": "product",
+        "category": "Upravljanje proizvodima",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 23 Dec 2026 22:00:30 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1800655219
+      },
+      "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Front-End Programming",
+        "employer": "Reddit",
+        "title": "Front End Software Engineer, Consumer Engineering",
+        "geo": "Anywhere in the World",
+        "revision": "6e297849fc3ccdced9c539d76936c338606671ad8f4cb2860a0404b83d9b3df5",
+        "categoryId": "software",
+        "category": "Programiranje",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Fri, 04 Dec 2026 18:31:55 +0000",
+        "firstSeen": "2026-12-24T13:55:55.316024+00:00",
+        "end": 1799001115
       }
     },
     "raw": 100,
@@ -4126,10 +4471,6 @@
       [
         "2cadd88dbd766c61fe7c",
         "pool"
-      ],
-      [
-        "b4f15bad376f4d1d0d5d",
-        "presence"
       ],
       [
         "0aec90aad463764f520a",
@@ -4158,12 +4499,16 @@
       [
         "4de26a9b63558db30ee5",
         "presence"
+      ],
+      [
+        "e8072abcb0dff2a746f2",
+        "expired"
       ]
     ],
     "duplicates": []
   },
   "Remotive": {
-    "checked": "2026-12-23T21:56:57.795008+00:00",
+    "checked": "2026-12-24T13:55:55.316024+00:00",
     "received": 12,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
@@ -4281,40 +4626,6 @@
         "lastPublished": "2026-11-29T18:56:57",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
         "end": null
-      },
-      "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212": {
-        "region": "EMEA",
-        "places": [
-          "EMEA"
-        ],
-        "employerCountry": null,
-        "zones": [
-          "UTC+1/+2"
-        ],
-        "languages": [
-          "engleski",
-          "njemački"
-        ],
-        "hours": "preklapanje sati",
-        "permitCheck": false,
-        "availability": "verify",
-        "note": "preklapanje sati · UTC+1/+2 · engleski, njemački · provjerite uvjete poslodavca",
-        "policy": 2,
-        "sourceCategory": "Customer Service",
-        "employer": "Creative Force",
-        "title": "Produktspezialist:in (German-speaking)",
-        "geo": "Europe, EMEA, Germany, European timezones",
-        "revision": "e1a1265b51d0d45938978c9d75243ea27e51ddfba06c5d8efeef8e15ddbee337",
-        "categoryId": "support",
-        "category": "Korisnička podrška",
-        "categoryReview": false,
-        "categoryBasis": "duties",
-        "taxonomyVersion": 1,
-        "type": "Puno radno vrijeme",
-        "lastPublished": "2026-11-25T11:26:35",
-        "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": null,
-        "missing": "2026-12-23T13:52:02.742044+00:00"
       },
       "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138": {
         "region": "Europa / Latinska Amerika / SAD / Kanada i druge države",
@@ -4496,6 +4807,10 @@
       [
         "987e0637599d42aae5ba",
         "payment"
+      ],
+      [
+        "df4098830538e051bfc3",
+        "confirmed_absence"
       ]
     ],
     "duplicates": [
