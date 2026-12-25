@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-25T13:50:57.971645+00:00",
+    "checked": "2026-12-25T21:57:53.004177+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -543,7 +543,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 26 Oct 2026 20:09:42 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798229382
+        "end": 1800821382
       },
       "https://weworkremotely.com/remote-jobs/trm-labs-senior-staff-threat-intelligence-analyst-hacks": {
         "region": "Svijet",
@@ -600,7 +600,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 19 Oct 2026 14:45:59 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800197159
+        "end": 1800197159,
+        "missing": "2026-12-25T21:57:53.004177+00:00"
       },
       "https://weworkremotely.com/remote-jobs/toptal-enterprise-sales-development-representative": {
         "region": "Svijet",
@@ -1257,8 +1258,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800727258,
-        "missing": "2026-12-25T13:50:57.971645+00:00"
+        "end": 1800817251
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -4128,7 +4128,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 19 Dec 2026 04:00:57 +0000",
         "firstSeen": "2026-12-24T13:55:55.316024+00:00",
-        "end": 1800777633
+        "end": 1800777633,
+        "missing": "2026-12-25T21:57:53.004177+00:00"
       },
       "https://weworkremotely.com/remote-jobs/clickhouse-senior-manager-solution-architecture-semea-and-israel": {
         "region": "Europa",
@@ -4865,6 +4866,36 @@
         "lastPublished": "Fri, 25 Dec 2026 00:40:20 +0000",
         "firstSeen": "2026-12-25T13:50:57.971645+00:00",
         "end": 1800751219
+      },
+      "https://weworkremotely.com/remote-jobs/mailerlite-senior-technical-recruiter": {
+        "region": "Svijet",
+        "places": [
+          "Worldwide"
+        ],
+        "employerCountry": "LT",
+        "zones": [
+          "CET"
+        ],
+        "languages": [],
+        "hours": "preklapanje sati",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "preklapanje sati · CET · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "All Other Remote",
+        "employer": "MailerLite",
+        "title": "Senior Technical Recruiter",
+        "geo": "Anywhere in the World",
+        "revision": "ef52d974cdfc399639789d9191c866dd61a610f44d317c3313483bb26fc74396",
+        "categoryId": "people",
+        "category": "Ljudski resursi",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Mon, 21 Dec 2026 19:44:37 +0000",
+        "firstSeen": "2026-12-25T21:57:53.004177+00:00",
+        "end": 1800474277
       }
     },
     "raw": 100,
@@ -4910,7 +4941,7 @@
     "duplicates": []
   },
   "Remotive": {
-    "checked": "2026-12-25T13:50:57.971645+00:00",
+    "checked": "2026-12-25T21:57:53.004177+00:00",
     "received": 12,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
