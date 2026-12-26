@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-25T21:57:53.004177+00:00",
+    "checked": "2026-12-26T13:07:59.753214+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -1090,7 +1090,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 27 Oct 2026 03:42:29 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798256549
+        "end": 1800848549
       },
       "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer": {
         "region": "SAD",
@@ -1202,7 +1202,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 17 Dec 2026 08:01:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800792066
+        "end": 1800882036
       },
       "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer": {
         "region": "SAD",
@@ -1230,7 +1230,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 15 Dec 2026 14:02:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799935333
+        "end": 1799935333,
+        "missing": "2026-12-26T13:07:59.753214+00:00"
       },
       "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter": {
         "region": "SAD",
@@ -1258,7 +1259,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800817251
+        "end": 1800817251,
+        "missing": "2026-12-26T13:07:59.753214+00:00"
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -1286,7 +1288,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:48 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800784857
+        "end": 1800874855
       },
       "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators": {
         "region": "SAD",
@@ -1314,7 +1316,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:02 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800784857
+        "end": 1800874855
       },
       "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote": {
         "region": "SAD",
@@ -1342,7 +1344,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:54 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800784857
+        "end": 1800874855
       },
       "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation": {
         "region": "SAD",
@@ -1370,7 +1372,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:46 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800784857
+        "end": 1800874855
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -4331,7 +4333,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 08:00:33 +0000",
         "firstSeen": "2026-12-24T13:55:55.316024+00:00",
-        "end": 1800691219
+        "end": 1800691219,
+        "missing": "2026-12-26T13:07:59.753214+00:00"
       },
       "https://weworkremotely.com/remote-jobs/fortuity-bilingual-customer-service-representative-english-spanish-remote": {
         "region": "SAD",
@@ -4896,6 +4899,90 @@
         "lastPublished": "Mon, 21 Dec 2026 19:44:37 +0000",
         "firstSeen": "2026-12-25T21:57:53.004177+00:00",
         "end": 1800474277
+      },
+      "https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-net-developer": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Full-Stack Programming",
+        "employer": "Focused HR Solutions",
+        "title": "8-11-.NET Developer",
+        "geo": "USA Only",
+        "revision": "9c8815751fa7907ea56aa5cba7749ff11dd3bcbb63edce640d91df688911acbe",
+        "categoryId": "software",
+        "category": "Programiranje",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Sat, 26 Dec 2026 13:00:53 +0000",
+        "firstSeen": "2026-12-26T13:07:59.753214+00:00",
+        "end": 1800882053
+      },
+      "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-mortgage-underwriter-future-opportunities": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Management and Finance",
+        "employer": "Acrisure Mortgage LLC",
+        "title": "Mortgage Underwriter - Future Opportunities",
+        "geo": "USA Only",
+        "revision": "93ddaeb61abed470a86d5966cacae263e38e5d4bfd482b07379929158d283352",
+        "categoryId": "finance",
+        "category": "Financije i računovodstvo",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Sat, 26 Dec 2026 13:00:37 +0000",
+        "firstSeen": "2026-12-26T13:07:59.753214+00:00",
+        "end": 1800882037
+      },
+      "https://weworkremotely.com/remote-jobs/stellar-remote-customer-success-manager": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": "US",
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Customer Support",
+        "employer": "Stellar",
+        "title": "Remote - Customer Success Manager",
+        "geo": "USA Only",
+        "revision": "0407b26082c7f1b05287becc4f20b8f005ab1023124248fe16886fdb440ec6b8",
+        "categoryId": "support",
+        "category": "Korisnička podrška",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Sat, 26 Dec 2026 01:20:21 +0000",
+        "firstSeen": "2026-12-26T13:07:59.753214+00:00",
+        "end": 1800840019
       }
     },
     "raw": 100,
@@ -4941,8 +5028,8 @@
     "duplicates": []
   },
   "Remotive": {
-    "checked": "2026-12-25T21:57:53.004177+00:00",
-    "received": 12,
+    "checked": "2026-12-26T13:07:59.753214+00:00",
+    "received": 11,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
         "region": "Svijet",
@@ -5223,10 +5310,11 @@
         "type": "Ugovorni rad",
         "lastPublished": "2026-11-24T10:31:32",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": null
+        "end": null,
+        "missing": "2026-12-26T13:07:59.753214+00:00"
       }
     },
-    "raw": 12,
+    "raw": 11,
     "policy": 2,
     "rejected": [
       [
