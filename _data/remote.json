@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-26T13:07:59.753214+00:00",
+    "checked": "2026-12-26T20:55:42.123922+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -1259,8 +1259,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800817251,
-        "missing": "2026-12-26T13:07:59.753214+00:00"
+        "end": 1800903654
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -1288,7 +1287,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:48 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800874855
+        "end": 1800874855,
+        "missing": "2026-12-26T20:55:42.123922+00:00"
       },
       "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators": {
         "region": "SAD",
@@ -1316,7 +1316,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:02 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800874855
+        "end": 1800874855,
+        "missing": "2026-12-26T20:55:42.123922+00:00"
       },
       "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote": {
         "region": "SAD",
@@ -1344,7 +1345,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:54 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800874855
+        "end": 1800874855,
+        "missing": "2026-12-26T20:55:42.123922+00:00"
       },
       "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation": {
         "region": "SAD",
@@ -1372,7 +1374,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:46 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800874855
+        "end": 1800874855,
+        "missing": "2026-12-26T20:55:42.123922+00:00"
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -3412,7 +3415,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 13:05:23 +0000",
         "firstSeen": "2026-12-23T13:52:02.742044+00:00",
-        "end": 1800623123
+        "end": 1800623123,
+        "missing": "2026-12-26T20:55:42.123922+00:00"
       },
       "https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent-wv": {
         "region": "SAD",
@@ -4644,7 +4648,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 16:00:23 +0000",
         "firstSeen": "2026-12-24T21:59:53.639158+00:00",
-        "end": 1800720019
+        "end": 1800720019,
+        "missing": "2026-12-26T20:55:42.123922+00:00"
       },
       "https://weworkremotely.com/remote-jobs/syneos-health-sr-regulatory-associate": {
         "region": "Azija",
@@ -4983,6 +4988,120 @@
         "lastPublished": "Sat, 26 Dec 2026 01:20:21 +0000",
         "firstSeen": "2026-12-26T13:07:59.753214+00:00",
         "end": 1800840019
+      },
+      "https://weworkremotely.com/remote-jobs/heritage-behavioral-health-center-rcm-specialist-i": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Management and Finance",
+        "employer": "Heritage Behavioral Health Center",
+        "title": "RCM Specialist I",
+        "geo": "USA Only",
+        "revision": "1195582b24b2626f654c0362199e119b15259152e75b7993d9611a26305af453",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Sat, 26 Dec 2026 13:06:36 +0000",
+        "firstSeen": "2026-12-26T20:55:42.123922+00:00",
+        "end": 1800882396
+      },
+      "https://weworkremotely.com/remote-jobs/priority-technology-holdings-llc-sr-underwriter": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Management and Finance",
+        "employer": "Priority Technology Holdings, LLC",
+        "title": "Sr Underwriter",
+        "geo": "USA Only",
+        "revision": "42050221ea9b3a160807a08b2dfd367b04984fb0a99b847ff2bf1bf133fd0527",
+        "categoryId": "finance",
+        "category": "Financije i računovodstvo",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Sat, 26 Dec 2026 13:03:51 +0000",
+        "firstSeen": "2026-12-26T20:55:42.123922+00:00",
+        "end": 1800882231
+      },
+      "https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [
+          "EST"
+        ],
+        "languages": [],
+        "hours": "smjene prema EST",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "smjene prema EST · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Full-Stack Programming",
+        "employer": "Focused HR Solutions",
+        "title": "A725-PeopleSoft Developer (100% Remote, EST Hours) - Job ID: 7588",
+        "geo": "USA Only",
+        "revision": "0e03fc83dd5b7c8918abf68138cdb88586c1b220dcf346c9e7c3f92d336747be",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Sat, 26 Dec 2026 13:01:49 +0000",
+        "firstSeen": "2026-12-26T20:55:42.123922+00:00",
+        "end": 1800882109
+      },
+      "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "Red Hat",
+        "title": "Sales Account Manager 2",
+        "geo": "USA Only",
+        "revision": "71f488815920013113783db65e298e688b4385f5901186777d01f1fb0a5edc12",
+        "categoryId": "sales",
+        "category": "Prodaja i poslovni razvoj",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Sat, 26 Dec 2026 14:20:22 +0000",
+        "firstSeen": "2026-12-26T20:55:42.123922+00:00",
+        "end": 1800886819
       }
     },
     "raw": 100,
@@ -4998,6 +5117,10 @@
       ],
       [
         "0aec90aad463764f520a",
+        "presence"
+      ],
+      [
+        "8c962a73fa2ad98afcfa",
         "presence"
       ],
       [
@@ -5028,7 +5151,7 @@
     "duplicates": []
   },
   "Remotive": {
-    "checked": "2026-12-26T13:07:59.753214+00:00",
+    "checked": "2026-12-26T20:55:42.123922+00:00",
     "received": 11,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
