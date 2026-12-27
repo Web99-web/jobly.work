@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-27T13:21:40.500928+00:00",
+    "checked": "2026-12-27T21:27:23.616033+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -30,37 +30,6 @@
         "lastPublished": "Thu, 29 Oct 2026 14:41:01 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
         "end": 1798468861
-      },
-      "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3": {
-        "region": "Europa",
-        "places": [
-          "Europe"
-        ],
-        "employerCountry": null,
-        "zones": [
-          "UTC",
-          "UTC+3"
-        ],
-        "languages": [],
-        "hours": "",
-        "permitCheck": false,
-        "availability": "verify",
-        "note": "UTC, UTC+3 · provjerite uvjete poslodavca",
-        "policy": 2,
-        "sourceCategory": "Customer Support",
-        "employer": "Flag Theory",
-        "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
-        "geo": "Anywhere in the World",
-        "revision": "713bf2690fd35f1a5750720c76dc3542b43c1dd390396e2be40616fcf00dac5e",
-        "categoryId": "support",
-        "category": "Korisnička podrška",
-        "categoryReview": false,
-        "categoryBasis": "title",
-        "taxonomyVersion": 1,
-        "type": "Puno radno vrijeme",
-        "lastPublished": "Wed, 28 Oct 2026 15:26:29 +0000",
-        "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1798385189
       },
       "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect": {
         "region": "Europa / Amerike / Izrael",
@@ -1259,8 +1228,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800903654,
-        "missing": "2026-12-27T13:21:40.500928+00:00"
+        "end": 1800993647
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -4335,8 +4303,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 08:00:33 +0000",
         "firstSeen": "2026-12-24T13:55:55.316024+00:00",
-        "end": 1800691219,
-        "missing": "2026-12-26T13:07:59.753214+00:00"
+        "end": 1800691219
       },
       "https://weworkremotely.com/remote-jobs/fortuity-bilingual-customer-service-representative-english-spanish-remote": {
         "region": "SAD",
@@ -5130,7 +5097,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 02:00:49 +0000",
         "firstSeen": "2026-12-27T13:21:40.500928+00:00",
-        "end": 1800932451
+        "end": 1800932451,
+        "missing": "2026-12-27T21:27:23.616033+00:00"
       },
       "https://weworkremotely.com/remote-jobs/teamcivx-design-coordinator-temporary-seasonal-remote": {
         "region": "SAD",
@@ -5199,12 +5167,16 @@
       [
         "4de26a9b63558db30ee5",
         "presence"
+      ],
+      [
+        "b0e9bf3ad1f1bc909833",
+        "expired"
       ]
     ],
     "duplicates": []
   },
   "Remotive": {
-    "checked": "2026-12-27T13:21:40.500928+00:00",
+    "checked": "2026-12-27T21:27:23.616033+00:00",
     "received": 11,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
@@ -5469,10 +5441,6 @@
       [
         "987e0637599d42aae5ba",
         "payment"
-      ],
-      [
-        "33dd81d608641a6732a2",
-        "confirmed_absence"
       ]
     ],
     "duplicates": [
