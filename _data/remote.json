@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-26T20:55:42.123922+00:00",
+    "checked": "2026-12-27T13:21:40.500928+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -1202,7 +1202,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 17 Dec 2026 08:01:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800882036
+        "end": 1800968460
       },
       "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer": {
         "region": "SAD",
@@ -1259,7 +1259,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800903654
+        "end": 1800903654,
+        "missing": "2026-12-27T13:21:40.500928+00:00"
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -1287,8 +1288,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:48 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800874855,
-        "missing": "2026-12-26T20:55:42.123922+00:00"
+        "end": 1800964855
       },
       "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators": {
         "region": "SAD",
@@ -1316,8 +1316,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:02 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800874855,
-        "missing": "2026-12-26T20:55:42.123922+00:00"
+        "end": 1800964855
       },
       "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote": {
         "region": "SAD",
@@ -1345,8 +1344,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:54 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800874855,
-        "missing": "2026-12-26T20:55:42.123922+00:00"
+        "end": 1800964855
       },
       "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation": {
         "region": "SAD",
@@ -1374,8 +1372,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:46 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800874855,
-        "missing": "2026-12-26T20:55:42.123922+00:00"
+        "end": 1800964855
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -2014,7 +2011,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sun, 13 Dec 2026 18:33:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799778793
+        "end": 1799778793,
+        "missing": "2026-12-27T13:21:40.500928+00:00"
       },
       "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring": {
         "region": "Poljska",
@@ -4959,7 +4957,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 26 Dec 2026 13:00:37 +0000",
         "firstSeen": "2026-12-26T13:07:59.753214+00:00",
-        "end": 1800882037
+        "end": 1800882037,
+        "missing": "2026-12-27T13:21:40.500928+00:00"
       },
       "https://weworkremotely.com/remote-jobs/stellar-remote-customer-success-manager": {
         "region": "SAD",
@@ -5015,7 +5014,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 26 Dec 2026 13:06:36 +0000",
         "firstSeen": "2026-12-26T20:55:42.123922+00:00",
-        "end": 1800882396
+        "end": 1800882396,
+        "missing": "2026-12-27T13:21:40.500928+00:00"
       },
       "https://weworkremotely.com/remote-jobs/priority-technology-holdings-llc-sr-underwriter": {
         "region": "SAD",
@@ -5043,7 +5043,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 26 Dec 2026 13:03:51 +0000",
         "firstSeen": "2026-12-26T20:55:42.123922+00:00",
-        "end": 1800882231
+        "end": 1800882231,
+        "missing": "2026-12-27T13:21:40.500928+00:00"
       },
       "https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588": {
         "region": "SAD",
@@ -5102,6 +5103,62 @@
         "lastPublished": "Sat, 26 Dec 2026 14:20:22 +0000",
         "firstSeen": "2026-12-26T20:55:42.123922+00:00",
         "end": 1800886819
+      },
+      "https://weworkremotely.com/remote-jobs/accounting-advisory-services-pa-seasonal-tax-preparer-prior-experience-required": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Management and Finance",
+        "employer": "ACCOUNTING & ADVISORY SERVICES PA",
+        "title": "SEASONAL TAX PREPARER (PRIOR EXPERIENCE REQUIRED)",
+        "geo": "USA Only",
+        "revision": "94e1c79e4a310b1e7a15727ef4a2db66f596eb0da2ea66669ef2cd55c1ff2cf8",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 24 Dec 2026 02:00:49 +0000",
+        "firstSeen": "2026-12-27T13:21:40.500928+00:00",
+        "end": 1800932451
+      },
+      "https://weworkremotely.com/remote-jobs/teamcivx-design-coordinator-temporary-seasonal-remote": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": "US",
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Design",
+        "employer": "TeamCivX",
+        "title": "Design Coordinator (Temporary / Seasonal - Remote)",
+        "geo": "USA Only",
+        "revision": "d4933f6999a8386032b3c5249c84bdc1721226a0a1a33e25645daa9d8d02683a",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Ugovorni rad",
+        "lastPublished": "Sun, 27 Dec 2026 09:00:29 +0000",
+        "firstSeen": "2026-12-27T13:21:40.500928+00:00",
+        "end": 1800954019
       }
     },
     "raw": 100,
@@ -5117,10 +5174,6 @@
       ],
       [
         "0aec90aad463764f520a",
-        "presence"
-      ],
-      [
-        "8c962a73fa2ad98afcfa",
         "presence"
       ],
       [
@@ -5151,7 +5204,7 @@
     "duplicates": []
   },
   "Remotive": {
-    "checked": "2026-12-26T20:55:42.123922+00:00",
+    "checked": "2026-12-27T13:21:40.500928+00:00",
     "received": 11,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
@@ -5400,41 +5453,6 @@
         "lastPublished": "2026-12-05T15:00:35",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
         "end": null
-      },
-      "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179": {
-        "region": "Amerike / Latinska Amerika / Kanada",
-        "places": [
-          "Americas",
-          "LATAM",
-          "CA"
-        ],
-        "employerCountry": null,
-        "zones": [
-          "UTC-8"
-        ],
-        "languages": [
-          "engleski"
-        ],
-        "hours": "",
-        "permitCheck": false,
-        "availability": "verify",
-        "note": "UTC-8 · engleski · provjerite uvjete poslodavca",
-        "policy": 2,
-        "sourceCategory": "Software Development",
-        "employer": "Steward Web Development",
-        "title": "WordPress Theme & Plugin Developer",
-        "geo": "Americas, LATAM, Canada, USA timezones",
-        "revision": "d176d4560819c90c8314b00feb8b0da288a2e5f993fe5a507f4043ff42268115",
-        "categoryId": "software",
-        "category": "Programiranje",
-        "categoryReview": false,
-        "categoryBasis": "title",
-        "taxonomyVersion": 1,
-        "type": "Ugovorni rad",
-        "lastPublished": "2026-11-24T10:31:32",
-        "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": null,
-        "missing": "2026-12-26T13:07:59.753214+00:00"
       }
     },
     "raw": 11,
@@ -5451,6 +5469,10 @@
       [
         "987e0637599d42aae5ba",
         "payment"
+      ],
+      [
+        "33dd81d608641a6732a2",
+        "confirmed_absence"
       ]
     ],
     "duplicates": [
