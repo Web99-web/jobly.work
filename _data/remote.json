@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-29T01:06:39.350600+00:00",
+    "checked": "2026-12-29T15:03:35.493136+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -115,7 +115,7 @@
         "type": "Ugovorni rad",
         "lastPublished": "Mon, 13 May 2024 03:14:30 +0000",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": 1798514070
+        "end": 1801106070
       },
       "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager": {
         "region": "Europa",
@@ -339,7 +339,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 17 Dec 2026 16:06:01 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800115561
+        "end": 1800115561,
+        "missing": "2026-12-29T15:03:35.493136+00:00"
       },
       "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training": {
         "region": "Svijet",
@@ -598,7 +599,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 30 Sep 2026 15:20:47 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798557647
+        "end": 1801149647
       },
       "https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4": {
         "region": "Svijet",
@@ -996,7 +997,7 @@
         "employer": "Meowtel",
         "title": "Community Specialist (Support & Social Media) - Remote",
         "geo": "Anywhere in the World",
-        "revision": "c99436b8e889b26ac536a84d098f0dae5e42980f8b328a83378ef26f281bef27",
+        "revision": "f4b5b8a86e27eea806fbae5f01034db1218293354ea01a084fbdc98f55ba04eb",
         "categoryId": "support",
         "category": "Korisnička podrška",
         "categoryReview": false,
@@ -1117,7 +1118,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 30 Sep 2026 15:13:43 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798557223
+        "end": 1801149223
       },
       "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1": {
         "region": "Svijet",
@@ -1231,7 +1232,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801083651
+        "end": 1801083651,
+        "missing": "2026-12-29T15:03:35.493136+00:00"
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -1259,8 +1261,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:48 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800964855,
-        "missing": "2026-12-28T16:43:11.298640+00:00"
+        "end": 1801144856
       },
       "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators": {
         "region": "SAD",
@@ -1288,8 +1289,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:02 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800964855,
-        "missing": "2026-12-28T16:43:11.298640+00:00"
+        "end": 1801144856
       },
       "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote": {
         "region": "SAD",
@@ -1317,8 +1317,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:54 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800964855,
-        "missing": "2026-12-28T16:43:11.298640+00:00"
+        "end": 1801144856
       },
       "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation": {
         "region": "SAD",
@@ -1346,8 +1345,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:46 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800964855,
-        "missing": "2026-12-28T16:43:11.298640+00:00"
+        "end": 1801144856
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -2762,8 +2760,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 12:00:09 +0000",
         "firstSeen": "2026-12-22T14:05:20.868039+00:00",
-        "end": 1800532805,
-        "missing": "2026-12-29T01:06:39.350600+00:00"
+        "end": 1800532805
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -3879,7 +3876,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 21:20:21 +0000",
         "firstSeen": "2026-12-23T21:56:57.795008+00:00",
-        "end": 1800652819
+        "end": 1800652819,
+        "missing": "2026-12-29T15:03:35.493136+00:00"
       },
       "https://weworkremotely.com/remote-jobs/nvidia-senior-solutions-architect-deployment-readiness-engineering-dsx-os": {
         "region": "SAD",
@@ -5200,7 +5198,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 28 Dec 2026 09:37:31 +0000",
         "firstSeen": "2026-12-28T16:43:11.298640+00:00",
-        "end": 1801042651
+        "end": 1801042651,
+        "missing": "2026-12-29T15:03:35.493136+00:00"
       },
       "https://weworkremotely.com/remote-jobs/system-one-practice-group-administrator-hr-payroll-specialist-remote": {
         "region": "SAD",
@@ -5228,7 +5227,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 28 Dec 2026 16:08:31 +0000",
         "firstSeen": "2026-12-28T16:43:11.298640+00:00",
-        "end": 1801066111
+        "end": 1801066111,
+        "missing": "2026-12-29T15:03:35.493136+00:00"
       },
       "https://weworkremotely.com/remote-jobs/tax-staffing-solutions-director-of-tax-provisions-fully-remote": {
         "region": "SAD",
@@ -5256,7 +5256,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 28 Dec 2026 16:08:31 +0000",
         "firstSeen": "2026-12-28T16:43:11.298640+00:00",
-        "end": 1801066111
+        "end": 1801066111,
+        "missing": "2026-12-29T15:03:35.493136+00:00"
       },
       "https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote": {
         "region": "SAD",
@@ -5312,7 +5313,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 28 Dec 2026 16:07:41 +0000",
         "firstSeen": "2026-12-28T16:43:11.298640+00:00",
-        "end": 1801066061
+        "end": 1801066061,
+        "missing": "2026-12-29T15:03:35.493136+00:00"
       },
       "https://weworkremotely.com/remote-jobs/tax-staffing-solutions-tax-seniors-reit-remote": {
         "region": "SAD",
@@ -5340,7 +5342,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 28 Dec 2026 16:07:38 +0000",
         "firstSeen": "2026-12-28T16:43:11.298640+00:00",
-        "end": 1801066058
+        "end": 1801066058,
+        "missing": "2026-12-29T15:03:35.493136+00:00"
       },
       "https://weworkremotely.com/remote-jobs/tax-staffing-solutions-corporate-tax-specialists-remote": {
         "region": "SAD",
@@ -5368,7 +5371,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 28 Dec 2026 16:07:32 +0000",
         "firstSeen": "2026-12-28T16:43:11.298640+00:00",
-        "end": 1801066052
+        "end": 1801066052,
+        "missing": "2026-12-29T15:03:35.493136+00:00"
       },
       "https://weworkremotely.com/remote-jobs/angela-smith-farmers-insurance-insurance-lead-specialist": {
         "region": "SAD",
@@ -5622,6 +5626,118 @@
         "lastPublished": "Mon, 28 Dec 2026 18:20:16 +0000",
         "firstSeen": "2026-12-29T01:06:39.350600+00:00",
         "end": 1801074013
+      },
+      "https://weworkremotely.com/remote-jobs/turtles-live-show-producer-remote-canada": {
+        "region": "Kanada",
+        "places": [
+          "CA"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": true,
+        "availability": "verify",
+        "note": "provjerite radnu dozvolu · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "All Other Remote",
+        "employer": "Turtles",
+        "title": "Live Show Producer (Remote - Canada)",
+        "geo": "Anywhere in the World",
+        "revision": "ba5a9374b94af3eb8a2595867e81759f0013b676698f08de31505e7f5d9f4557",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Tue, 29 Dec 2026 13:46:06 +0000",
+        "firstSeen": "2026-12-29T15:03:35.493136+00:00",
+        "end": 1801143966
+      },
+      "https://weworkremotely.com/remote-jobs/bright-tax-client-engagement-specialist-expat-tax": {
+        "region": "Svijet",
+        "places": [
+          "Worldwide"
+        ],
+        "employerCountry": "US",
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Sales and Marketing",
+        "employer": "Bright!Tax",
+        "title": "Client Engagement Specialist, Expat Tax",
+        "geo": "Anywhere in the World",
+        "revision": "a8f6fcf3cdccbb3ba33abb673adcba359341ae3cc35055ad4fdde75d17a6480d",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Ugovorni rad",
+        "lastPublished": "Sun, 29 Nov 2026 01:28:13 +0000",
+        "firstSeen": "2026-12-29T15:03:35.493136+00:00",
+        "end": 1801099691
+      },
+      "https://weworkremotely.com/remote-jobs/tax-alchemy-tax-pro": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Management and Finance",
+        "employer": "Tax Alchemy",
+        "title": "Tax Pro",
+        "geo": "USA Only",
+        "revision": "6ec626e2d5f61ba234a280ef7d877ec28a9e11b9f8d62b559dad19d2d73b9203",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Tue, 29 Dec 2026 14:01:02 +0000",
+        "firstSeen": "2026-12-29T15:03:35.493136+00:00",
+        "end": 1801144862
+      },
+      "https://weworkremotely.com/remote-jobs/elite-tax-solutions-tax-preparer": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Management and Finance",
+        "employer": "Elite Tax Solutions",
+        "title": "Tax Preparer",
+        "geo": "USA Only",
+        "revision": "8b74ec534fbb117b7816562a6836f316e74997434c2cef4cf38e9e02e4be0288",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Tue, 29 Dec 2026 07:00:58 +0000",
+        "firstSeen": "2026-12-29T15:03:35.493136+00:00",
+        "end": 1801119658
       }
     },
     "raw": 100,
@@ -5672,7 +5788,7 @@
     ]
   },
   "Remotive": {
-    "checked": "2026-12-29T01:06:39.350600+00:00",
+    "checked": "2026-12-29T15:03:35.493136+00:00",
     "received": 10,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
