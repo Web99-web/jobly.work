@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-29T15:03:35.493136+00:00",
+    "checked": "2026-12-29T22:43:04.536546+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -1174,8 +1174,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 17 Dec 2026 08:01:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800968460,
-        "missing": "2026-12-28T16:43:11.298640+00:00"
+        "end": 1801148437
       },
       "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer": {
         "region": "SAD",
@@ -1232,8 +1231,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801083651,
-        "missing": "2026-12-29T15:03:35.493136+00:00"
+        "end": 1801170065
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -1345,7 +1343,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:46 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801144856
+        "end": 1801144856,
+        "missing": "2026-12-29T22:43:04.536546+00:00"
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -2760,7 +2759,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 12:00:09 +0000",
         "firstSeen": "2026-12-22T14:05:20.868039+00:00",
-        "end": 1800532805
+        "end": 1800532805,
+        "missing": "2026-12-29T22:43:04.536546+00:00"
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -4536,7 +4536,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 17:00:22 +0000",
         "firstSeen": "2026-12-24T21:59:53.639158+00:00",
-        "end": 1800723619
+        "end": 1800723619,
+        "missing": "2026-12-29T22:43:04.536546+00:00"
       },
       "https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai": {
         "region": "SAD",
@@ -4966,7 +4967,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 26 Dec 2026 01:20:21 +0000",
         "firstSeen": "2026-12-26T13:07:59.753214+00:00",
-        "end": 1800840019
+        "end": 1800840019,
+        "missing": "2026-12-29T22:43:04.536546+00:00"
       },
       "https://weworkremotely.com/remote-jobs/heritage-behavioral-health-center-rcm-specialist-i": {
         "region": "SAD",
@@ -5737,7 +5739,92 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 29 Dec 2026 07:00:58 +0000",
         "firstSeen": "2026-12-29T15:03:35.493136+00:00",
-        "end": 1801119658
+        "end": 1801119658,
+        "missing": "2026-12-29T22:43:04.536546+00:00"
+      },
+      "https://weworkremotely.com/remote-jobs/nielseniq-associate-client-manager-retail": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Customer Support",
+        "employer": "NielsenIQ",
+        "title": "Associate Client Manager - Retail",
+        "geo": "USA Only",
+        "revision": "505a1ffb0790a63d8c131dc37e601714874a2be81b7adcb9f2592778d9ebcd4e",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Tue, 29 Dec 2026 19:45:02 +0000",
+        "firstSeen": "2026-12-29T22:43:04.536546+00:00",
+        "end": 1801165501
+      },
+      "https://weworkremotely.com/remote-jobs/uv-cyber-splunk-engineer": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "UV Cyber",
+        "title": "Splunk Engineer",
+        "geo": "USA Only",
+        "revision": "ca590c7bd289a216b298a03e2e471b764fb79ec295c71b2cd768816ed233fdc2",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Tue, 29 Dec 2026 18:15:06 +0000",
+        "firstSeen": "2026-12-29T22:43:04.536546+00:00",
+        "end": 1801160101
+      },
+      "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Product",
+        "employer": "NVIDIA",
+        "title": "Senior System Software Engineer",
+        "geo": "USA Only",
+        "revision": "1d8eb2398d78719a2bfae457598eaec6e4d1ac76d6b562fb3726608b38ce70ce",
+        "categoryId": "software",
+        "category": "Programiranje",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Tue, 29 Dec 2026 16:00:04 +0000",
+        "firstSeen": "2026-12-29T22:43:04.536546+00:00",
+        "end": 1801152001
       }
     },
     "raw": 100,
@@ -5788,7 +5875,7 @@
     ]
   },
   "Remotive": {
-    "checked": "2026-12-29T15:03:35.493136+00:00",
+    "checked": "2026-12-29T22:43:04.536546+00:00",
     "received": 10,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
@@ -5907,54 +5994,6 @@
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
         "end": null
       },
-      "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138": {
-        "region": "Europa / Latinska Amerika / SAD / Kanada i druge države",
-        "places": [
-          "Europe",
-          "LATAM",
-          "US",
-          "CA",
-          "JP",
-          "SG",
-          "KR",
-          "PH",
-          "ID",
-          "MY",
-          "VN",
-          "TH",
-          "SA",
-          "AE",
-          "IL",
-          "AU",
-          "NZ",
-          "PG",
-          "MA",
-          "ZA"
-        ],
-        "employerCountry": null,
-        "zones": [],
-        "languages": [],
-        "hours": "preklapanje sati",
-        "permitCheck": false,
-        "availability": "verify",
-        "note": "preklapanje sati · provjerite uvjete poslodavca",
-        "policy": 2,
-        "sourceCategory": "Software Development",
-        "employer": "Lemon.io",
-        "title": "Senior React Full-stack Developer",
-        "geo": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-        "revision": "5da3b8ac82458fef33352b8389d3f04426b22c4a1c9c037244ed1cdb349059df",
-        "categoryId": "software",
-        "category": "Programiranje",
-        "categoryReview": false,
-        "categoryBasis": "title",
-        "taxonomyVersion": 1,
-        "type": "Puno radno vrijeme",
-        "lastPublished": "2026-12-18T17:17:18",
-        "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": null,
-        "missing": "2026-12-28T16:43:11.298640+00:00"
-      },
       "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220": {
         "region": "SAD",
         "places": [
@@ -6054,13 +6093,12 @@
       [
         "987e0637599d42aae5ba",
         "payment"
-      ]
-    ],
-    "duplicates": [
+      ],
       [
         "c49c64587e33aebba67d",
-        "duplicate_job"
+        "confirmed_absence"
       ]
-    ]
+    ],
+    "duplicates": []
   }
 }
