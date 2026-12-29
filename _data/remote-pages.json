@@ -1,0 +1,3624 @@
+{
+  "version": 1,
+  "jobs": {
+    "42935dd3b58d0f0ac09f": {
+      "id": "42935dd3b58d0f0ac09f",
+      "source_url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
+      "published": "Sun, 16 Jun 2024 18:08:52 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1798913332,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/a-team-senior-independent-ai-engineer-architect-42935dd3b5/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "0803c353b86c2a7af0f3": {
+      "id": "0803c353b86c2a7af0f3",
+      "source_url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr",
+      "published": "Sun, 16 Jun 2024 17:30:51 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1798911051,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/a-team-senior-independent-software-developer-90-170-0803c353b8/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "41587240367dfed01c21": {
+      "id": "41587240367dfed01c21",
+      "source_url": "https://weworkremotely.com/remote-jobs/accounting-advisory-services-pa-seasonal-tax-preparer-prior-experience-required",
+      "published": "Thu, 24 Dec 2026 02:00:49 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800932451,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/accounting-advisory-services-pa-seasonal-tax-prepare-4158724036/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "e512883813b235c50cc3": {
+      "id": "e512883813b235c50cc3",
+      "source_url": "https://weworkremotely.com/remote-jobs/acera-defi-trader",
+      "published": "Tue, 08 Dec 2026 14:22:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799331728,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/acera-defi-trader-e512883813/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "560db5af17612fb5394d": {
+      "id": "560db5af17612fb5394d",
+      "source_url": "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training",
+      "published": "Wed, 16 Dec 2026 09:40:00 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800006000,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/acera-remote-market-mentor-training-560db5af17/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "307d8be27108ff3626fc": {
+      "id": "307d8be27108ff3626fc",
+      "source_url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-mortgage-underwriter-future-opportunities",
+      "published": "Sat, 26 Dec 2026 13:00:37 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800882037,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/acrisure-mortgage-llc-mortgage-underwriter-future-op-307d8be271/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "82c46b4020cf3c36d377": {
+      "id": "82c46b4020cf3c36d377",
+      "source_url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter",
+      "published": "Sat, 12 Dec 2026 10:00:56 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801170065,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/acrisure-mortgage-llc-non-qm-underwriter-82c46b4020/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "491024856e73b302f4a6": {
+      "id": "491024856e73b302f4a6",
+      "source_url": "https://weworkremotely.com/remote-jobs/agiloft-staff-devops-engineer",
+      "published": "Mon, 21 Dec 2026 17:20:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800465605,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/agiloft-staff-devops-engineer-491024856e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "04b647686eec1ff87a2d": {
+      "id": "04b647686eec1ff87a2d",
+      "source_url": "https://weworkremotely.com/remote-jobs/angela-smith-farmers-insurance-insurance-lead-specialist",
+      "published": "Mon, 28 Dec 2026 16:07:12 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801066032,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/angela-smith-farmers-insurance-insurance-lead-specia-04b647686e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "68e1948b3eac2e832987": {
+      "id": "68e1948b3eac2e832987",
+      "source_url": "https://weworkremotely.com/remote-jobs/appleseed-senior-behavioral-researcher-strategist",
+      "published": "Wed, 25 Nov 2026 14:17:29 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800800249,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/appleseed-senior-behavioral-researcher-strategist-68e1948b3e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "bfb7a8b3cb69f5aff581": {
+      "id": "bfb7a8b3cb69f5aff581",
+      "source_url": "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas",
+      "published": "Tue, 22 Dec 2026 22:59:13 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800572353,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/awe-inspired-full-time-video-editor-remote-overseas-bfb7a8b3cb/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "cb3d0052920920be0d24": {
+      "id": "cb3d0052920920be0d24",
+      "source_url": "https://weworkremotely.com/remote-jobs/beyondtrust-cyber-defense-engineer-1",
+      "published": "Thu, 24 Dec 2026 11:00:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800702019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/beyondtrust-cyber-defense-engineer-cb3d005292/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "9e8e532a5aba190c5043": {
+      "id": "9e8e532a5aba190c5043",
+      "source_url": "https://weworkremotely.com/remote-jobs/blue-lake-government-services-llc-certification-tracking-specialist-ves",
+      "published": "Thu, 24 Dec 2026 01:00:20 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800666019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/blue-lake-government-services-llc-certification-trac-9e8e532a5a/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d9812a805a8567d6bdc7": {
+      "id": "d9812a805a8567d6bdc7",
+      "source_url": "https://weworkremotely.com/remote-jobs/bright-tax-client-engagement-specialist-expat-tax",
+      "published": "Sun, 29 Nov 2026 01:28:13 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801099691,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/bright-tax-client-engagement-specialist-expat-tax-d9812a805a/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "230778539cf0217ceb70": {
+      "id": "230778539cf0217ceb70",
+      "source_url": "https://weworkremotely.com/remote-jobs/bybit-lifecycle-crm-lead-eu",
+      "published": "Fri, 11 Dec 2026 18:34:12 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799606052,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/bybit-lifecycle-crm-lead-eu-230778539c/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d616434f59b59b0cbd29": {
+      "id": "d616434f59b59b0cbd29",
+      "source_url": "https://weworkremotely.com/remote-jobs/bybit-senior-creative-specialist",
+      "published": "Thu, 10 Dec 2026 18:33:42 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799519622,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/bybit-senior-creative-specialist-d616434f59/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "f75617a9de583c2fc1ca": {
+      "id": "f75617a9de583c2fc1ca",
+      "source_url": "https://weworkremotely.com/remote-jobs/c4media-inc-enterprise-account-executive-1",
+      "published": "Tue, 15 Dec 2026 18:56:41 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799953001,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/c4media-inc-enterprise-account-executive-f75617a9de/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "117026a1755da7ee05d8": {
+      "id": "117026a1755da7ee05d8",
+      "source_url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer",
+      "published": "Wed, 21 Oct 2026 12:51:00 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800363060,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/cata-kor-graphic-designer-117026a175/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "5666094afce46da4c23d": {
+      "id": "5666094afce46da4c23d",
+      "source_url": "https://weworkremotely.com/remote-jobs/cdw-cisco-renewal-support-specialist",
+      "published": "Wed, 23 Dec 2026 21:40:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800654019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/cdw-cisco-renewal-support-specialist-5666094afc/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "c350e4d8721d6a2480a3": {
+      "id": "c350e4d8721d6a2480a3",
+      "source_url": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az",
+      "published": "Wed, 23 Dec 2026 22:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800656419,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/cdw-client-executive-phoenix-az-c350e4d872/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "56861099d0bb3dda58a3": {
+      "id": "56861099d0bb3dda58a3",
+      "source_url": "https://weworkremotely.com/remote-jobs/chief-rebel-sales-development-representative-sdr-fintech",
+      "published": "Thu, 24 Dec 2026 14:00:16 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800712816,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/chief-rebel-sales-development-representative-sdr-fin-56861099d0/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "391c8c806eebeac1c92a": {
+      "id": "391c8c806eebeac1c92a",
+      "source_url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-manager-solution-architecture-semea-and-israel",
+      "published": "Thu, 24 Dec 2026 13:40:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800711619,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/clickhouse-senior-manager-solution-architecture-seme-391c8c806e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "4697eaceeaaa68f4963d": {
+      "id": "4697eaceeaaa68f4963d",
+      "source_url": "https://weworkremotely.com/remote-jobs/clickhouse-solutions-architect-spain",
+      "published": "Tue, 22 Dec 2026 15:40:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800546019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/clickhouse-solutions-architect-spain-4697eaceea/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "86bc5ae99717829226b1": {
+      "id": "86bc5ae99717829226b1",
+      "source_url": "https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance",
+      "published": "Wed, 23 Dec 2026 12:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800620419,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/clickhouse-staff-product-manager-compliance-86bc5ae997/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "83780057766dd6068146": {
+      "id": "83780057766dd6068146",
+      "source_url": "https://weworkremotely.com/remote-jobs/cloudera-identity-and-access-analyst-iam",
+      "published": "Mon, 21 Dec 2026 11:08:23 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800443302,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/cloudera-identity-and-access-analyst-iam-8378005776/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "626b5c126a679efb617c": {
+      "id": "626b5c126a679efb617c",
+      "source_url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer",
+      "published": "Sat, 19 Dec 2026 19:09:12 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800299352,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/code4ai-python-coding-ai-trainer-626b5c126a/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "c8e0560910e65c77f5be": {
+      "id": "c8e0560910e65c77f5be",
+      "source_url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1",
+      "published": "Wed, 16 Dec 2026 18:35:56 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800038156,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/collaboration-ai-senior-software-engineer-c8e0560910/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "bd841ad7c70084193924": {
+      "id": "bd841ad7c70084193924",
+      "source_url": "https://weworkremotely.com/remote-jobs/comfrt-senior-designer-denim",
+      "published": "Fri, 25 Dec 2026 00:40:20 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800751219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/comfrt-senior-designer-denim-bd841ad7c7/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "89bc2c11d48067488145": {
+      "id": "89bc2c11d48067488145",
+      "source_url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required",
+      "published": "Wed, 09 Dec 2026 21:41:48 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801144856,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/commercial-realty-mortgage-originator-no-experience-89bc2c11d4/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "f47c273300f21a264507": {
+      "id": "f47c273300f21a264507",
+      "source_url": "https://weworkremotely.com/remote-jobs/cortex-senior-product-designer",
+      "published": "Sat, 12 Dec 2026 08:40:09 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799656806,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/cortex-senior-product-designer-f47c273300/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "dca399ae8f6cb67e3b5a": {
+      "id": "dca399ae8f6cb67e3b5a",
+      "source_url": "https://weworkremotely.com/remote-jobs/cosella-sales-closer",
+      "published": "Wed, 09 Dec 2026 12:04:06 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799409843,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/cosella-sales-closer-dca399ae8f/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "13e3de6f2a4310108700": {
+      "id": "13e3de6f2a4310108700",
+      "source_url": "https://weworkremotely.com/remote-jobs/credit-wellness-llc-inside-sales-account-executive",
+      "published": "Mon, 13 Apr 2026 14:03:37 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799417017,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/credit-wellness-llc-inside-sales-account-executive-13e3de6f2a/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "bcf1de72f7ce09ac5abe": {
+      "id": "bcf1de72f7ce09ac5abe",
+      "source_url": "https://weworkremotely.com/remote-jobs/crossfit-director-product-design",
+      "published": "Tue, 15 Dec 2026 13:20:13 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799932805,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/crossfit-director-product-design-bcf1de72f7/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "13d4527581f86398f4d9": {
+      "id": "13d4527581f86398f4d9",
+      "source_url": "https://weworkremotely.com/remote-jobs/crowdstrike-associate-analyst-falcon-complete-remote-gbr",
+      "published": "Wed, 23 Dec 2026 13:40:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800625219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/crowdstrike-associate-analyst-falcon-complete-remote-13d4527581/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "be0cf918fcd678772a04": {
+      "id": "be0cf918fcd678772a04",
+      "source_url": "https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote",
+      "published": "Fri, 25 Dec 2026 11:00:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800788419,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/crowdstrike-crowdstrike-next-gen-siem-associate-cons-be0cf918fc/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "cb4580b09777a5273a40": {
+      "id": "cb4580b09777a5273a40",
+      "source_url": "https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote",
+      "published": "Tue, 22 Dec 2026 19:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800559219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/crowdstrike-digital-product-manager-site-ux-remote-cb4580b097/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "eda2bf9d4ddc831a6f16": {
+      "id": "eda2bf9d4ddc831a6f16",
+      "source_url": "https://weworkremotely.com/remote-jobs/crowdstrike-global-security-intelligence-analyst-remote",
+      "published": "Mon, 21 Dec 2026 11:30:28 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800444627,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/crowdstrike-global-security-intelligence-analyst-rem-eda2bf9d4d/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "6c545b9b3e724d5f83ea": {
+      "id": "6c545b9b3e724d5f83ea",
+      "source_url": "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant",
+      "published": "Thu, 24 Dec 2026 16:20:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800721219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/crowdstrike-incident-response-senior-consultant-6c545b9b3e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "756fa704a0977295dac7": {
+      "id": "756fa704a0977295dac7",
+      "source_url": "https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote",
+      "published": "Thu, 24 Dec 2026 16:00:23 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800720019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/crowdstrike-network-development-engineer-it-cloud-in-756fa704a0/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "afdb4dc757d09e9fa1d1": {
+      "id": "afdb4dc757d09e9fa1d1",
+      "source_url": "https://weworkremotely.com/remote-jobs/crowdstrike-principal-security-researcher-agentic-red-teaming-remote",
+      "published": "Mon, 21 Dec 2026 11:25:24 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800444323,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/crowdstrike-principal-security-researcher-agentic-re-afdb4dc757/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "28fcb5477621dd4bbbc8": {
+      "id": "28fcb5477621dd4bbbc8",
+      "source_url": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote",
+      "published": "Mon, 28 Dec 2026 18:40:15 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801075213,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/crowdstrike-sr-data-governance-product-manager-remot-28fcb54776/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "ed0f443e772b42572a37": {
+      "id": "ed0f443e772b42572a37",
+      "source_url": "https://weworkremotely.com/remote-jobs/cvedia-marketing-manager-remote-full-time",
+      "published": "Tue, 08 Dec 2026 15:04:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799334262,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/cvedia-marketing-manager-remote-full-time-ed0f443e77/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "06f2dfa7d491ddf953c7": {
+      "id": "06f2dfa7d491ddf953c7",
+      "source_url": "https://weworkremotely.com/remote-jobs/dataannotation-tech-ft-pt-remote-ai-prompt-engineering-evaluation-will-train",
+      "published": "Wed, 21 Jun 2023 14:22:59 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1798813379,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/dataannotation-tech-ft-pt-remote-ai-prompt-engineeri-06f2dfa7d4/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "39db2f54f79da0041a79": {
+      "id": "39db2f54f79da0041a79",
+      "source_url": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-public-sector",
+      "published": "Sat, 12 Dec 2026 18:31:09 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799692269,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/databricks-lakebase-associate-director-public-sector-39db2f54f7/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "e998282371aa26f62ac5": {
+      "id": "e998282371aa26f62ac5",
+      "source_url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-tola",
+      "published": "Mon, 21 Dec 2026 21:00:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800478805,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/datadog-enterprise-sales-engineer-tola-e998282371/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d69d09d4291bb3822e65": {
+      "id": "d69d09d4291bb3822e65",
+      "source_url": "https://weworkremotely.com/remote-jobs/diaconia-llc-help-desk-analyst",
+      "published": "Tue, 29 Dec 2026 00:20:15 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801095613,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/diaconia-llc-help-desk-analyst-d69d09d429/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "76ed6bbb4ec7fc8bb7e0": {
+      "id": "76ed6bbb4ec7fc8bb7e0",
+      "source_url": "https://weworkremotely.com/remote-jobs/docker-contract-finance-systems-specialist-lead-pigment",
+      "published": "Thu, 24 Dec 2026 12:00:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800705619,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/docker-contract-finance-systems-specialist-lead-pigm-76ed6bbb4e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "173396ec1b92b2ec03f7": {
+      "id": "173396ec1b92b2ec03f7",
+      "source_url": "https://weworkremotely.com/remote-jobs/doximity-director-campaign-management-auction",
+      "published": "Tue, 22 Dec 2026 01:40:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800495605,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/doximity-director-campaign-management-auction-173396ec1b/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "3b8cbac2e2d7620df5d9": {
+      "id": "3b8cbac2e2d7620df5d9",
+      "source_url": "https://weworkremotely.com/remote-jobs/driversnote-customer-success-manager-apac",
+      "published": "Mon, 28 Dec 2026 09:37:31 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801042651,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/driversnote-customer-success-manager-apac-3b8cbac2e2/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "c35358dc7a96897e98b1": {
+      "id": "c35358dc7a96897e98b1",
+      "source_url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
+      "published": "Thu, 10 Dec 2026 18:32:28 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799519548,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/dropbox-senior-backend-product-software-engineer-c35358dc7a/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "9d564814e6a7d774ffc2": {
+      "id": "9d564814e6a7d774ffc2",
+      "source_url": "https://weworkremotely.com/remote-jobs/elite-tax-solutions-tax-preparer",
+      "published": "Tue, 29 Dec 2026 07:00:58 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801119658,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/elite-tax-solutions-tax-preparer-9d564814e6/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "ab9a45f6976bab5ae633": {
+      "id": "ab9a45f6976bab5ae633",
+      "source_url": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager",
+      "published": "Wed, 18 Nov 2026 21:56:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800222982,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/expensify-customer-success-manager-ab9a45f697/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "1313b12464f97ce2261b": {
+      "id": "1313b12464f97ce2261b",
+      "source_url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php",
+      "published": "Tue, 15 Dec 2026 12:16:51 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799929011,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/fansapi-technical-support-engineer-laravel-php-1313b12464/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d173e231010c5b55adfd": {
+      "id": "d173e231010c5b55adfd",
+      "source_url": "https://weworkremotely.com/remote-jobs/fiserv-cashflow-central-program-manager",
+      "published": "Wed, 23 Dec 2026 21:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800652819,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/fiserv-cashflow-central-program-manager-d173e23101/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "819266b09533dd188a27": {
+      "id": "819266b09533dd188a27",
+      "source_url": "https://weworkremotely.com/remote-jobs/fiserv-technical-consultant",
+      "published": "Wed, 23 Dec 2026 18:40:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800643219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/fiserv-technical-consultant-819266b095/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "6ff41ebb18c85b17d6f9": {
+      "id": "6ff41ebb18c85b17d6f9",
+      "source_url": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager",
+      "published": "Sun, 13 Dec 2026 15:51:28 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799769088,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/flag-theory-junior-client-accounting-manager-6ff41ebb18/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "10245e2cc4f2f6351a9e": {
+      "id": "10245e2cc4f2f6351a9e",
+      "source_url": "https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-net-developer",
+      "published": "Sat, 26 Dec 2026 13:00:53 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800882053,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/focused-hr-solutions-8-11-net-developer-10245e2cc4/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "5624bee514552bc52afb": {
+      "id": "5624bee514552bc52afb",
+      "source_url": "https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588",
+      "published": "Sat, 26 Dec 2026 13:01:49 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800882109,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/focused-hr-solutions-a725-peoplesoft-developer-100-r-5624bee514/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "94b561e16ae1e76e36dc": {
+      "id": "94b561e16ae1e76e36dc",
+      "source_url": "https://weworkremotely.com/remote-jobs/fortuity-bilingual-customer-service-representative-english-spanish-remote",
+      "published": "Thu, 24 Dec 2026 01:20:23 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800667219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/fortuity-bilingual-customer-service-representative-e-94b561e16a/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "c21c6c5185d21615cf43": {
+      "id": "c21c6c5185d21615cf43",
+      "source_url": "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1",
+      "published": "Thu, 17 Dec 2026 16:06:01 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800115561,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/garden3d-head-of-marketing-communications-c21c6c5185/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "e608e4f28ef0135e4346": {
+      "id": "e608e4f28ef0135e4346",
+      "source_url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer",
+      "published": "Sun, 20 Dec 2026 16:23:58 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800375838,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/garden3d-motion-designer-e608e4f28e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "81afd66b1b5e85d16eae": {
+      "id": "81afd66b1b5e85d16eae",
+      "source_url": "https://weworkremotely.com/remote-jobs/gia-legacy-planning-mortgage-protection-resolution-specialist-career-development-leadership-growth",
+      "published": "Wed, 23 Dec 2026 13:02:11 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800622931,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gia-legacy-planning-mortgage-protection-resolution-s-81afd66b1b/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "0764e4189be5595ee4f6": {
+      "id": "0764e4189be5595ee4f6",
+      "source_url": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-switchboard",
+      "published": "Wed, 09 Dec 2026 18:32:18 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799433138,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gitlab-engineering-manager-switchboard-0764e4189b/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "8c7c49087de3765c1a78": {
+      "id": "8c7c49087de3765c1a78",
+      "source_url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer",
+      "published": "Sat, 12 Dec 2026 18:32:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799692328,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gitlab-intermediate-backend-engineer-8c7c49087d/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "1901c8d925b8f888c110": {
+      "id": "1901c8d925b8f888c110",
+      "source_url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering",
+      "published": "Sun, 13 Dec 2026 18:30:48 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799778648,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gitlab-intermediate-backend-engineer-abuse-engineeri-1901c8d925/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "3a5b7846030d35480897": {
+      "id": "3a5b7846030d35480897",
+      "source_url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring",
+      "published": "Sun, 13 Dec 2026 18:30:48 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799778648,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gitlab-intermediate-backend-engineer-pipeline-author-3a5b784603/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "cfe2d998957abbe2b12b": {
+      "id": "cfe2d998957abbe2b12b",
+      "source_url": "https://weworkremotely.com/remote-jobs/gitlab-principal-product-manager-ai-software-factory",
+      "published": "Mon, 21 Dec 2026 23:20:07 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800487205,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gitlab-principal-product-manager-ai-software-factory-cfe2d99895/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "2ab7d23fcbe7d958c983": {
+      "id": "2ab7d23fcbe7d958c983",
+      "source_url": "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle",
+      "published": "Mon, 21 Dec 2026 20:20:07 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800476405,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gitlab-staff-backend-engineer-go-application-lifesty-2ab7d23fcb/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "9620e8fce416188f8e53": {
+      "id": "9620e8fce416188f8e53",
+      "source_url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events",
+      "published": "Wed, 23 Dec 2026 10:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800613219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gitlab-staff-product-designer-ai-automations-and-eve-9620e8fce4/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "2443f15b0a58b687ec14": {
+      "id": "2443f15b0a58b687ec14",
+      "source_url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models",
+      "published": "Wed, 23 Dec 2026 10:00:23 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800612019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gitlab-staff-product-designer-ai-models-2443f15b0a/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "c5dd239da32bbddda90a": {
+      "id": "c5dd239da32bbddda90a",
+      "source_url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication",
+      "published": "Tue, 22 Dec 2026 11:20:07 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800530405,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gitlab-staff-product-manager-authentication-c5dd239da3/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "35a03cc3f935f844ae0e": {
+      "id": "35a03cc3f935f844ae0e",
+      "source_url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-secrets-manager",
+      "published": "Tue, 22 Dec 2026 00:00:07 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800489605,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gitlab-staff-product-manager-secrets-manager-35a03cc3f9/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "115a0d805e36ba25ac01": {
+      "id": "115a0d805e36ba25ac01",
+      "source_url": "https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer",
+      "published": "Wed, 23 Dec 2026 13:05:23 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800623123,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/gliacell-technologies-junior-java-software-engineer-115a0d805e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "611db6f97b7796e47e2b": {
+      "id": "611db6f97b7796e47e2b",
+      "source_url": "https://weworkremotely.com/remote-jobs/greater-oregon-behavioral-health-inc-brokerage-intake-specialist-call-taker-remote",
+      "published": "Thu, 24 Dec 2026 08:00:33 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800691219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/greater-oregon-behavioral-health-inc-brokerage-intak-611db6f97b/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "52a5b8bf7933881cb0de": {
+      "id": "52a5b8bf7933881cb0de",
+      "source_url": "https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer",
+      "published": "Thu, 10 Dec 2026 20:20:23 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799526018,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/greenlight-senior-product-designer-52a5b8bf79/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "515b64a4229f9296b9e7": {
+      "id": "515b64a4229f9296b9e7",
+      "source_url": "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4",
+      "published": "Sat, 19 Dec 2026 01:17:40 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800235060,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/grouse-software-labs-inc-part-time-growth-marketing-515b64a422/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "b1fb8646408c806c4e40": {
+      "id": "b1fb8646408c806c4e40",
+      "source_url": "https://weworkremotely.com/remote-jobs/heritage-behavioral-health-center-rcm-specialist-i",
+      "published": "Sat, 26 Dec 2026 13:06:36 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800882396,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/heritage-behavioral-health-center-rcm-specialist-i-b1fb864640/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "fb381d5e26b089d9cd4c": {
+      "id": "fb381d5e26b089d9cd4c",
+      "source_url": "https://weworkremotely.com/remote-jobs/hi-rasmus-senior-product-manager-integrations",
+      "published": "Fri, 18 Dec 2026 18:20:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800210005,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/hi-rasmus-senior-product-manager-integrations-fb381d5e26/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "b4c76016eb0fae9ff680": {
+      "id": "b4c76016eb0fae9ff680",
+      "source_url": "https://weworkremotely.com/remote-jobs/highlevel-sr-litigation-ip-counsel",
+      "published": "Mon, 21 Dec 2026 16:20:06 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800462005,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/highlevel-sr-litigation-ip-counsel-b4c76016eb/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d7bbb08b16adda0283ac": {
+      "id": "d7bbb08b16adda0283ac",
+      "source_url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
+      "published": "Tue, 27 Oct 2026 03:42:29 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800848549,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/ignition-inc-msp-mac-help-desk-guru-work-from-home-d7bbb08b16/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "9665dbca2c60c5a32c85": {
+      "id": "9665dbca2c60c5a32c85",
+      "source_url": "https://weworkremotely.com/remote-jobs/james-nutt-farmers-insurance-commercial-insurance-specialist",
+      "published": "Mon, 28 Dec 2026 16:07:41 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801066061,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/james-nutt-farmers-insurance-commercial-insurance-sp-9665dbca2c/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "9001d3576eb4aff5b2ee": {
+      "id": "9001d3576eb4aff5b2ee",
+      "source_url": "https://weworkremotely.com/remote-jobs/keeper-security-vice-president-public-sector",
+      "published": "Mon, 21 Dec 2026 23:00:07 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800486005,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/keeper-security-vice-president-public-sector-9001d3576e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "556b755a26cbf9938767": {
+      "id": "556b755a26cbf9938767",
+      "source_url": "https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist",
+      "published": "Mon, 28 Dec 2026 00:40:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801010419,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/lc-group-remote-event-operations-specialist-556b755a26/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "22dddac18eb0430a3b5d": {
+      "id": "22dddac18eb0430a3b5d",
+      "source_url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer",
+      "published": "Fri, 04 Dec 2026 12:49:47 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1798980587,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/lemon-io-senior-net-developer-22dddac18e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "fcc013874e879ebd4e12": {
+      "id": "fcc013874e879ebd4e12",
+      "source_url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
+      "published": "Tue, 22 Dec 2026 18:58:07 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800557887,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/lemon-io-senior-react-full-stack-developer-fcc013874e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "1a4e7c71fd98953490b5": {
+      "id": "1a4e7c71fd98953490b5",
+      "source_url": "https://weworkremotely.com/remote-jobs/lessonface-pbc-marketing-contractor",
+      "published": "Tue, 29 Dec 2026 00:19:38 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801095578,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/lessonface-pbc-marketing-contractor-1a4e7c71fd/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "4792ea4a58dd4ac41128": {
+      "id": "4792ea4a58dd4ac41128",
+      "source_url": "https://weworkremotely.com/remote-jobs/livekit-senior-data-engineer",
+      "published": "Wed, 23 Dec 2026 12:40:20 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800621619,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/livekit-senior-data-engineer-4792ea4a58/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "5ff6f988b021c97dbb6d": {
+      "id": "5ff6f988b021c97dbb6d",
+      "source_url": "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote",
+      "published": "Wed, 09 Dec 2026 21:40:54 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801144856,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/local-maryland-title-company-senior-title-processor-5ff6f988b0/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d0656703464b8e2c0790": {
+      "id": "d0656703464b8e2c0790",
+      "source_url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped",
+      "published": "Thu, 17 Dec 2026 14:02:13 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800108133,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-d065670346/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "82c145733df75443d10d": {
+      "id": "82c145733df75443d10d",
+      "source_url": "https://weworkremotely.com/remote-jobs/mailerlite-senior-technical-recruiter",
+      "published": "Mon, 21 Dec 2026 19:44:37 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800474277,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/mailerlite-senior-technical-recruiter-82c145733d/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "876f13cf2dcbd3148dc4": {
+      "id": "876f13cf2dcbd3148dc4",
+      "source_url": "https://weworkremotely.com/remote-jobs/maverick-currencies-remote-forex-crypto-trader-firm-capital-1-1-coaching-profit-share",
+      "published": "Tue, 08 Dec 2026 21:09:52 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799356192,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/maverick-currencies-remote-forex-crypto-trader-firm-876f13cf2d/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "57bd53c95b29b3de27ff": {
+      "id": "57bd53c95b29b3de27ff",
+      "source_url": "https://weworkremotely.com/remote-jobs/maverick-trading-remote-stock-options-trader-firm-funded-account-coaching-profit-share",
+      "published": "Tue, 08 Dec 2026 21:12:32 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799356352,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/maverick-trading-remote-stock-options-trader-firm-fu-57bd53c95b/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "e8981f9cee3bb8ba288f": {
+      "id": "e8981f9cee3bb8ba288f",
+      "source_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote",
+      "published": "Tue, 01 Dec 2026 19:47:17 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799005020,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/meowtel-community-specialist-support-social-media-re-e8981f9cee/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "98288a6635ff4df7ad3f": {
+      "id": "98288a6635ff4df7ad3f",
+      "source_url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing",
+      "published": "Wed, 09 Dec 2026 06:02:01 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799388121,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/mercury-senior-product-designer-invoicing-98288a6635/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d8ae76680ecf565afd89": {
+      "id": "d8ae76680ecf565afd89",
+      "source_url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking",
+      "published": "Sat, 12 Dec 2026 18:32:55 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799692375,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/mercury-senior-product-designer-personal-banking-d8ae76680e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "4a6770b8fca8b1db7916": {
+      "id": "4a6770b8fca8b1db7916",
+      "source_url": "https://weworkremotely.com/remote-jobs/model-n-sr-product-manager",
+      "published": "Wed, 23 Dec 2026 22:00:30 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800655219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/model-n-sr-product-manager-4a6770b8fc/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "7e8e30ab14fceb7af94b": {
+      "id": "7e8e30ab14fceb7af94b",
+      "source_url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote",
+      "published": "Thu, 17 Dec 2026 08:01:13 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801148437,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/mortgage-and-beyond-mortgage-originator-team-leader-7e8e30ab14/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "f2443fb680659ddafbed": {
+      "id": "f2443fb680659ddafbed",
+      "source_url": "https://weworkremotely.com/remote-jobs/mutual-of-omaha-mortgage-mortgage-underwriter-reverse",
+      "published": "Wed, 23 Dec 2026 13:01:12 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800622872,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/mutual-of-omaha-mortgage-mortgage-underwriter-revers-f2443fb680/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d300a2f72c727d2f1526": {
+      "id": "d300a2f72c727d2f1526",
+      "source_url": "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37",
+      "published": "Thu, 29 Oct 2026 14:41:01 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801060861,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/native-camp-online-english-teacher/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "cc7818dceba6d75afdbf": {
+      "id": "cc7818dceba6d75afdbf",
+      "source_url": "https://weworkremotely.com/remote-jobs/naztec-staffing-payroll-administrator",
+      "published": "Sat, 19 Dec 2026 04:00:57 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800777633,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/naztec-staffing-payroll-administrator-cc7818dceb/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "98c3e671642e68e311e7": {
+      "id": "98c3e671642e68e311e7",
+      "source_url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract",
+      "published": "Tue, 22 Dec 2026 04:09:26 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800504566,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/networktigers-inc-senior-php-developer-ai-assisted-p-98c3e67164/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "66a00153b135bd3b16d9": {
+      "id": "66a00153b135bd3b16d9",
+      "source_url": "https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4",
+      "published": "Wed, 20 May 2026 10:55:57 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800010557,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nogigiddy-entry-level-account-manager-66a00153b1/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "e8ed0611059d2a25a595": {
+      "id": "e8ed0611059d2a25a595",
+      "source_url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7",
+      "published": "Tue, 11 Nov 2025 00:58:24 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799110704,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nogigiddy-remote-data-entry-clerk-e8ed061105/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "dfeaa8f09edf0f705cf4": {
+      "id": "dfeaa8f09edf0f705cf4",
+      "source_url": "https://weworkremotely.com/remote-jobs/nooks-gtm-engineer-customer-success",
+      "published": "Tue, 22 Dec 2026 18:00:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800554419,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nooks-gtm-engineer-customer-success-dfeaa8f09e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "038289f8d4156ccd8a26": {
+      "id": "038289f8d4156ccd8a26",
+      "source_url": "https://weworkremotely.com/remote-jobs/norbeck-technologies-inc-auto-transport-dispatcher-operations-coordinator-remote",
+      "published": "Mon, 21 Dec 2026 11:05:28 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800443126,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/norbeck-technologies-inc-auto-transport-dispatcher-o-038289f8d4/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "e340ddee2760a9251347": {
+      "id": "e340ddee2760a9251347",
+      "source_url": "https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure",
+      "published": "Mon, 28 Dec 2026 19:00:15 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801076413,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nvidia-engineering-manager-eda-infrastructure-e340ddee27/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "16b33a31cff4d44e5b7c": {
+      "id": "16b33a31cff4d44e5b7c",
+      "source_url": "https://weworkremotely.com/remote-jobs/nvidia-global-account-manager-developer-relations-google",
+      "published": "Tue, 22 Dec 2026 13:40:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800538805,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nvidia-global-account-manager-developer-relations-go-16b33a31cf/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "908b04481b5672901846": {
+      "id": "908b04481b5672901846",
+      "source_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud",
+      "published": "Thu, 24 Dec 2026 17:00:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800723619,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nvidia-senior-distributed-software-engineer-golang-d-908b04481b/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "e3c5c72c1e79f8870d72": {
+      "id": "e3c5c72c1e79f8870d72",
+      "source_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud",
+      "published": "Thu, 24 Dec 2026 17:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800724819,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nvidia-senior-production-engineer-object-store-dgx-c-e3c5c72c1e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "abd69058054d8045d408": {
+      "id": "abd69058054d8045d408",
+      "source_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-security-software-engineer-vulnerability-operations",
+      "published": "Tue, 22 Dec 2026 13:20:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800537605,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nvidia-senior-security-software-engineer-vulnerabili-abd6905805/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "fdebe002ae8389a5859f": {
+      "id": "fdebe002ae8389a5859f",
+      "source_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-agent-infrastructure",
+      "published": "Mon, 21 Dec 2026 11:24:13 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800444253,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nvidia-senior-software-engineer-agent-infrastructure-fdebe002ae/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "e38953085b811198167f": {
+      "id": "e38953085b811198167f",
+      "source_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-solutions-architect-deployment-readiness-engineering-dsx-os",
+      "published": "Wed, 23 Dec 2026 21:00:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800651619,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nvidia-senior-solutions-architect-deployment-readine-e38953085b/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "0fbaaebec031b7b8cafd": {
+      "id": "0fbaaebec031b7b8cafd",
+      "source_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai",
+      "published": "Thu, 24 Dec 2026 16:40:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800722419,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nvidia-senior-systems-engineer-agentic-ai-0fbaaebec0/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "72d63fddbe71bf986941": {
+      "id": "72d63fddbe71bf986941",
+      "source_url": "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist",
+      "published": "Tue, 15 Dec 2026 16:00:29 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799942429,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/oasis-marketing-solutions-healthcare-sales-specialis-72d63fddbe/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "f404e80c8a6f10bf8e5b": {
+      "id": "f404e80c8a6f10bf8e5b",
+      "source_url": "https://weworkremotely.com/remote-jobs/okx-institution-growth-business-management-manager",
+      "published": "Mon, 07 Dec 2026 18:34:26 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799260466,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/okx-institution-growth-business-management-manager-f404e80c8a/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "0e521a1d94ba7f807380": {
+      "id": "0e521a1d94ba7f807380",
+      "source_url": "https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia",
+      "published": "Thu, 10 Dec 2026 18:31:24 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799519484,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/okx-vip-lead-northeast-asia-0e521a1d94/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "dc3d02569e4d0f7d8736": {
+      "id": "dc3d02569e4d0f7d8736",
+      "source_url": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia",
+      "published": "Mon, 07 Dec 2026 18:34:31 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799260471,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/okx-vip-relationship-manager-northeast-asia-dc3d02569e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "8a4ea5dd0936dd736854": {
+      "id": "8a4ea5dd0936dd736854",
+      "source_url": "https://weworkremotely.com/remote-jobs/oura-business-manager-product-pricing-forecasting",
+      "published": "Tue, 22 Dec 2026 06:40:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800513605,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/oura-business-manager-product-pricing-forecasting-8a4ea5dd09/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "7302661a303f490a05ed": {
+      "id": "7302661a303f490a05ed",
+      "source_url": "https://weworkremotely.com/remote-jobs/oura-staff-solutions-architect",
+      "published": "Tue, 22 Dec 2026 13:07:01 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800536820,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/oura-staff-solutions-architect-7302661a30/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "1e7de710b242cbfb393b": {
+      "id": "1e7de710b242cbfb393b",
+      "source_url": "https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent",
+      "published": "Wed, 23 Dec 2026 13:02:49 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800622969,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/percheron-llc-mineral-title-agent-1e7de710b2/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "b297ff5ad8854d1348f8": {
+      "id": "b297ff5ad8854d1348f8",
+      "source_url": "https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent-wv",
+      "published": "Wed, 23 Dec 2026 13:04:57 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800623097,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/percheron-llc-mineral-title-agent-wv-b297ff5ad8/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "a12f6c711ec295620e88": {
+      "id": "a12f6c711ec295620e88",
+      "source_url": "https://weworkremotely.com/remote-jobs/ping-identity-contract-support-analyst",
+      "published": "Tue, 22 Dec 2026 07:00:09 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800514805,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/ping-identity-contract-support-analyst-a12f6c711e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "ec5c8cb18b2fc1188247": {
+      "id": "ec5c8cb18b2fc1188247",
+      "source_url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-site-reliability-engineer",
+      "published": "Tue, 22 Dec 2026 04:00:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800504005,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/ping-identity-staff-site-reliability-engineer-ec5c8cb18b/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "a4865c5b0e8eaa392926": {
+      "id": "a4865c5b0e8eaa392926",
+      "source_url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer",
+      "published": "Fri, 25 Dec 2026 09:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800782419,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/ping-identity-technical-trainer-a4865c5b0e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "e22b01b7911cee0544de": {
+      "id": "e22b01b7911cee0544de",
+      "source_url": "https://weworkremotely.com/remote-jobs/podcasthub-podcast-distribution-growth-manager",
+      "published": "Mon, 19 Oct 2026 14:45:59 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800197159,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/podcasthub-podcast-distribution-growth-manager-e22b01b791/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "a4cf610736e55321cb01": {
+      "id": "a4cf610736e55321cb01",
+      "source_url": "https://weworkremotely.com/remote-jobs/prestige-veteran-medical-consulting-client-relations-support-coordinator-crsc-temp-to-permanent",
+      "published": "Fri, 25 Dec 2026 08:00:24 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800777619,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/prestige-veteran-medical-consulting-client-relations-a4cf610736/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "0b0e05185ca9067d6cfc": {
+      "id": "0b0e05185ca9067d6cfc",
+      "source_url": "https://weworkremotely.com/remote-jobs/priority-technology-holdings-llc-sr-underwriter",
+      "published": "Sat, 26 Dec 2026 13:03:51 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800882231,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/priority-technology-holdings-llc-sr-underwriter-0b0e05185c/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "de60cbd88d4a46c70eb0": {
+      "id": "de60cbd88d4a46c70eb0",
+      "source_url": "https://weworkremotely.com/remote-jobs/rackspace-network-security-architect-in",
+      "published": "Mon, 21 Dec 2026 14:20:13 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800454805,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/rackspace-network-security-architect-in-de60cbd88d/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "c0a99e32d44881f2f8f1": {
+      "id": "c0a99e32d44881f2f8f1",
+      "source_url": "https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable",
+      "published": "Tue, 22 Dec 2026 20:00:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800561619,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/red-hat-ai-sales-specialist-telco-cable-c0a99e32d4/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d4712e6221e19ee8457f": {
+      "id": "d4712e6221e19ee8457f",
+      "source_url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager",
+      "published": "Mon, 28 Dec 2026 18:20:16 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801074013,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/red-hat-sales-account-manager-d4712e6221/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "ca31da814ef7344a4d43": {
+      "id": "ca31da814ef7344a4d43",
+      "source_url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2",
+      "published": "Sat, 26 Dec 2026 14:20:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800886819,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/red-hat-sales-account-manager-2-ca31da814e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "45b5ece6b10efd6c7877": {
+      "id": "45b5ece6b10efd6c7877",
+      "source_url": "https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer",
+      "published": "Mon, 21 Dec 2026 12:07:41 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800446860,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/red-hat-site-reliability-engineer-45b5ece6b1/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d8bd653e65e247f086ff": {
+      "id": "d8bd653e65e247f086ff",
+      "source_url": "https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager",
+      "published": "Tue, 22 Dec 2026 20:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800562819,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/red-hat-strategic-accounts-manager-d8bd653e65/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "b4fb2794c20c4aaa4007": {
+      "id": "b4fb2794c20c4aaa4007",
+      "source_url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering",
+      "published": "Fri, 04 Dec 2026 18:31:55 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799001115,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/reddit-front-end-software-engineer-consumer-engineer-b4fb2794c2/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "157a3a4bd219c230fd64": {
+      "id": "157a3a4bd219c230fd64",
+      "source_url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer",
+      "published": "Fri, 25 Dec 2026 10:40:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800787219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/reddit-machine-learning-platform-engineer-157a3a4bd2/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "6a840202e4331ee5707c": {
+      "id": "6a840202e4331ee5707c",
+      "source_url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering",
+      "published": "Mon, 07 Dec 2026 06:03:41 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799215421,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/reddit-senior-frontend-software-engineer-consumer-en-6a840202e4/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "b473d7af62264b8778e7": {
+      "id": "b473d7af62264b8778e7",
+      "source_url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer",
+      "published": "Fri, 25 Dec 2026 10:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800786019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/reddit-senior-machine-learning-platform-engineer-b473d7af62/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "c0b500dc1974f06071e2": {
+      "id": "c0b500dc1974f06071e2",
+      "source_url": "https://weworkremotely.com/remote-jobs/reddit-staff-machine-learning-engineer-ads",
+      "published": "Tue, 22 Dec 2026 12:00:09 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800532805,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/reddit-staff-machine-learning-engineer-ads-c0b500dc19/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "7f1720ee3e20b8888413": {
+      "id": "7f1720ee3e20b8888413",
+      "source_url": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1",
+      "published": "Mon, 16 Nov 2026 15:09:29 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800025769,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/sanctuary-computer-head-of-technology-7f1720ee3e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "c505dffc2c513b8f751d": {
+      "id": "c505dffc2c513b8f751d",
+      "source_url": "https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer",
+      "published": "Wed, 30 Sep 2026 15:13:43 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801149223,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/seat-geek-senior-ux-designer-c505dffc2c/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "71c1d97acb48eebb38b2": {
+      "id": "71c1d97acb48eebb38b2",
+      "source_url": "https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads",
+      "published": "Mon, 28 Dec 2026 12:40:32 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801053632,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/serpnames-com-marketing-partner-facebook-google-ads-71c1d97acb/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "dcc9fe76f67b774223cf": {
+      "id": "dcc9fe76f67b774223cf",
+      "source_url": "https://weworkremotely.com/remote-jobs/sgs-senior-product-manager-iatf-16949",
+      "published": "Wed, 23 Dec 2026 20:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800649219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/sgs-senior-product-manager-iatf-16949-dcc9fe76f6/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "c5c8f8b12d78f5864cfb": {
+      "id": "c5c8f8b12d78f5864cfb",
+      "source_url": "https://weworkremotely.com/remote-jobs/snowflake-principal-program-manager-migrations",
+      "published": "Wed, 23 Dec 2026 13:00:53 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800622819,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/snowflake-principal-program-manager-migrations-c5c8f8b12d/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "dd6a5023bcbb629c4e12": {
+      "id": "dd6a5023bcbb629c4e12",
+      "source_url": "https://weworkremotely.com/remote-jobs/socket-manager-smb",
+      "published": "Wed, 23 Dec 2026 13:20:26 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800624019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/socket-manager-smb-dd6a5023bc/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "6a2a0aae418301ca78a9": {
+      "id": "6a2a0aae418301ca78a9",
+      "source_url": "https://weworkremotely.com/remote-jobs/sonatype-senior-sales-operations-analyst",
+      "published": "Wed, 23 Dec 2026 19:20:20 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800645619,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/sonatype-senior-sales-operations-analyst-6a2a0aae41/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "b321b567aa532c5f39fd": {
+      "id": "b321b567aa532c5f39fd",
+      "source_url": "https://weworkremotely.com/remote-jobs/ssi-fire-safety-holdings-llc-cash-application-specialist-contract-to-perm",
+      "published": "Wed, 23 Dec 2026 13:02:37 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800622957,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/ssi-fire-safety-holdings-llc-cash-application-specia-b321b567aa/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "644addd59da084a8e847": {
+      "id": "644addd59da084a8e847",
+      "source_url": "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators",
+      "published": "Wed, 09 Dec 2026 21:41:02 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801144856,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/standard-mortgage-group-llc-mortgage-loan-originator-644addd59d/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "7c222fb099eae3e7e1e1": {
+      "id": "7c222fb099eae3e7e1e1",
+      "source_url": "https://weworkremotely.com/remote-jobs/stellar-remote-customer-success-manager",
+      "published": "Sat, 26 Dec 2026 01:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800840019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/stellar-remote-customer-success-manager-7c222fb099/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "47c37adf3bf0ab32f153": {
+      "id": "47c37adf3bf0ab32f153",
+      "source_url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
+      "published": "Mon, 13 May 2024 03:14:30 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801106070,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/storetasker-senior-shopify-developer-remote-flexible-47c37adf3b/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "ef2b5138708809914fe8": {
+      "id": "ef2b5138708809914fe8",
+      "source_url": "https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist",
+      "published": "Tue, 08 Dec 2026 18:31:14 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799346674,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/stripe-people-process-optimization-specialist-ef2b513870/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "8140a4019c6c810cf405": {
+      "id": "8140a4019c6c810cf405",
+      "source_url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal",
+      "published": "Sun, 13 Dec 2026 18:33:13 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799778793,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/stripe-product-designer-terminal-8140a4019c/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "cb6c314369d4526c852a": {
+      "id": "cb6c314369d4526c852a",
+      "source_url": "https://weworkremotely.com/remote-jobs/sumo-logic-regional-sales-director-west",
+      "published": "Tue, 22 Dec 2026 07:40:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800517205,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/sumo-logic-regional-sales-director-west-cb6c314369/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "8ad1b5ae042f6e9535c7": {
+      "id": "8ad1b5ae042f6e9535c7",
+      "source_url": "https://weworkremotely.com/remote-jobs/symmetry-financial-group-loan-officers-create-income-beyond-the-loan-closing",
+      "published": "Wed, 23 Dec 2026 13:03:45 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800623025,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/symmetry-financial-group-loan-officers-create-income-8ad1b5ae04/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "458cdae74bc6f6bbd0e2": {
+      "id": "458cdae74bc6f6bbd0e2",
+      "source_url": "https://weworkremotely.com/remote-jobs/syneos-health-regulatory-labelling-product-lead-regulatory-consultant-in-argentina",
+      "published": "Mon, 21 Dec 2026 11:12:34 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800443553,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/syneos-health-regulatory-labelling-product-lead-regu-458cdae74b/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "e7292395abb4c03d6b37": {
+      "id": "e7292395abb4c03d6b37",
+      "source_url": "https://weworkremotely.com/remote-jobs/syneos-health-sr-regulatory-associate",
+      "published": "Thu, 24 Dec 2026 14:40:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800715219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/syneos-health-sr-regulatory-associate-e7292395ab/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "c1c295e68650c7468f18": {
+      "id": "c1c295e68650c7468f18",
+      "source_url": "https://weworkremotely.com/remote-jobs/system-one-practice-group-administrator-hr-payroll-specialist-remote",
+      "published": "Mon, 28 Dec 2026 16:08:31 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801066111,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/system-one-practice-group-administrator-hr-payroll-s-c1c295e686/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "93d3cb38fd1a2c3c0cbb": {
+      "id": "93d3cb38fd1a2c3c0cbb",
+      "source_url": "https://weworkremotely.com/remote-jobs/system-one-senior-mainframe-assembler-programmer",
+      "published": "Mon, 28 Dec 2026 16:06:15 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801065975,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/system-one-senior-mainframe-assembler-programmer-93d3cb38fd/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "648f4a7a9ff145f82e10": {
+      "id": "648f4a7a9ff145f82e10",
+      "source_url": "https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote",
+      "published": "Mon, 28 Dec 2026 16:08:03 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801066083,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/system-one-software-qa-test-automation-engineer-2-po-648f4a7a9f/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "462addf777b9f08f534e": {
+      "id": "462addf777b9f08f534e",
+      "source_url": "https://weworkremotely.com/remote-jobs/tailscale-head-of-communications",
+      "published": "Mon, 26 Oct 2026 20:09:42 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800821382,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/tailscale-head-of-communications-462addf777/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d1541b6379392c19e116": {
+      "id": "d1541b6379392c19e116",
+      "source_url": "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation",
+      "published": "Wed, 09 Dec 2026 21:40:46 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801144856,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/tambridge-financial-group-llc-tax-preparation-d1541b6379/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "a74d2373dffe4e2000f6": {
+      "id": "a74d2373dffe4e2000f6",
+      "source_url": "https://weworkremotely.com/remote-jobs/tax-alchemy-tax-pro",
+      "published": "Tue, 29 Dec 2026 14:01:02 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801144862,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/tax-alchemy-tax-pro-a74d2373df/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "4d85d6da2388367cb934": {
+      "id": "4d85d6da2388367cb934",
+      "source_url": "https://weworkremotely.com/remote-jobs/tax-staffing-solutions-corporate-tax-specialists-remote",
+      "published": "Mon, 28 Dec 2026 16:07:32 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801066052,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/tax-staffing-solutions-corporate-tax-specialists-rem-4d85d6da23/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "fe0874f7cc61c2cf3e87": {
+      "id": "fe0874f7cc61c2cf3e87",
+      "source_url": "https://weworkremotely.com/remote-jobs/tax-staffing-solutions-director-of-tax-provisions-fully-remote",
+      "published": "Mon, 28 Dec 2026 16:08:31 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801066111,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/tax-staffing-solutions-director-of-tax-provisions-fu-fe0874f7cc/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "ef207c67e130fe77fe7b": {
+      "id": "ef207c67e130fe77fe7b",
+      "source_url": "https://weworkremotely.com/remote-jobs/tax-staffing-solutions-tax-seniors-reit-remote",
+      "published": "Mon, 28 Dec 2026 16:07:38 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801066058,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/tax-staffing-solutions-tax-seniors-reit-remote-ef207c67e1/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "eb8310a5250e54b79a08": {
+      "id": "eb8310a5250e54b79a08",
+      "source_url": "https://weworkremotely.com/remote-jobs/teamcivx-design-coordinator-temporary-seasonal-remote",
+      "published": "Sun, 27 Dec 2026 09:00:29 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800954019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/teamcivx-design-coordinator-temporary-seasonal-remot-eb8310a525/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "04d01a2cd7fb10d3823c": {
+      "id": "04d01a2cd7fb10d3823c",
+      "source_url": "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer",
+      "published": "Tue, 15 Dec 2026 14:02:13 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1799935333,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/the-copper-river-family-of-companies-rice-object-dev-04d01a2cd7/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "f8876cfe39403a2bc430": {
+      "id": "f8876cfe39403a2bc430",
+      "source_url": "https://weworkremotely.com/remote-jobs/the-judge-group-seasonal-tax-reviewer-signer",
+      "published": "Wed, 09 Dec 2026 22:04:31 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800518464,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/the-judge-group-seasonal-tax-reviewer-signer-f8876cfe39/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "6b960dccd092ecaac917": {
+      "id": "6b960dccd092ecaac917",
+      "source_url": "https://weworkremotely.com/remote-jobs/the-nielsen-company-senior-product-manager-gracenote-sports",
+      "published": "Fri, 18 Dec 2026 16:20:07 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800202805,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/the-nielsen-company-senior-product-manager-gracenote-6b960dccd0/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "105c9dc967a62759772d": {
+      "id": "105c9dc967a62759772d",
+      "source_url": "https://weworkremotely.com/remote-jobs/think-ahead-security-analyst-vulnerability-management",
+      "published": "Tue, 22 Dec 2026 19:40:26 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800560419,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/think-ahead-security-analyst-vulnerability-managemen-105c9dc967/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "9a4b5c58e9e9fc1cb892": {
+      "id": "9a4b5c58e9e9fc1cb892",
+      "source_url": "https://weworkremotely.com/remote-jobs/thomson-reuters-ai-solutions-architect",
+      "published": "Tue, 22 Dec 2026 15:00:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800543619,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/thomson-reuters-ai-solutions-architect-9a4b5c58e9/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "595397b5273059d0010d": {
+      "id": "595397b5273059d0010d",
+      "source_url": "https://weworkremotely.com/remote-jobs/thomson-reuters-director-technology-partner-architecture-solutions-legal",
+      "published": "Mon, 21 Dec 2026 11:46:37 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800445596,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/thomson-reuters-director-technology-partner-architec-595397b527/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "982ea8a3693e6d8ef503": {
+      "id": "982ea8a3693e6d8ef503",
+      "source_url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist",
+      "published": "Tue, 22 Dec 2026 23:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800573619,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/thomson-reuters-tax-advisory-ai-solutions-specialist-982ea8a369/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "0d054d123f8327791ba2": {
+      "id": "0d054d123f8327791ba2",
+      "source_url": "https://weworkremotely.com/remote-jobs/tilt-agentic-training-engineer",
+      "published": "Thu, 24 Dec 2026 12:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800706819,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/tilt-agentic-training-engineer-0d054d123f/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "3f0e922e3ae0ab4886b8": {
+      "id": "3f0e922e3ae0ab4886b8",
+      "source_url": "https://weworkremotely.com/remote-jobs/toptal-enterprise-sales-development-representative",
+      "published": "Wed, 30 Sep 2026 15:20:47 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801149647,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/toptal-enterprise-sales-development-representative-3f0e922e3a/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "44ad517c582b825858e1": {
+      "id": "44ad517c582b825858e1",
+      "source_url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-staff-threat-intelligence-analyst-hacks",
+      "published": "Wed, 21 Oct 2026 18:51:52 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800384712,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/trm-labs-senior-staff-threat-intelligence-analyst-ha-44ad517c58/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "6b6905adf50f18cc757e": {
+      "id": "6b6905adf50f18cc757e",
+      "source_url": "https://weworkremotely.com/remote-jobs/trm-labs-software-engineer-marketing-ai-automation",
+      "published": "Thu, 24 Dec 2026 12:40:20 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800708019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/trm-labs-software-engineer-marketing-ai-automation-6b6905adf5/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d77c1aa74b5b9eecae56": {
+      "id": "d77c1aa74b5b9eecae56",
+      "source_url": "https://weworkremotely.com/remote-jobs/ttec-digital-senior-manager-data-engineering",
+      "published": "Tue, 22 Dec 2026 21:40:30 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800567619,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/ttec-digital-senior-manager-data-engineering-d77c1aa74b/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "4b187850f496214b3492": {
+      "id": "4b187850f496214b3492",
+      "source_url": "https://weworkremotely.com/remote-jobs/turtles-customer-happiness-advocate-remote-canada",
+      "published": "Tue, 03 Nov 2026 18:34:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1798914848,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/turtles-customer-happiness-advocate-remote-canada-4b187850f4/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "659e8559e25e0e91a386": {
+      "id": "659e8559e25e0e91a386",
+      "source_url": "https://weworkremotely.com/remote-jobs/turtles-live-show-producer-remote-canada",
+      "published": "Tue, 29 Dec 2026 13:46:06 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1801143966,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/turtles-live-show-producer-remote-canada-659e8559e2/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "d5828591613e2a52e278": {
+      "id": "d5828591613e2a52e278",
+      "source_url": "https://weworkremotely.com/remote-jobs/twilio-senior-director-gtm-enablement",
+      "published": "Mon, 21 Dec 2026 22:00:07 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800482405,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/twilio-senior-director-gtm-enablement-d582859161/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "5fb957a17eadc97ac092": {
+      "id": "5fb957a17eadc97ac092",
+      "source_url": "https://weworkremotely.com/remote-jobs/unisys-assoc-eng-syst-admin-incident-response-support-team",
+      "published": "Mon, 21 Dec 2026 11:14:19 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800443657,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/unisys-assoc-eng-syst-admin-incident-response-suppor-5fb957a17e/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "2d765dc5551c89d5b7f3": {
+      "id": "2d765dc5551c89d5b7f3",
+      "source_url": "https://weworkremotely.com/remote-jobs/unisys-cloud-architect",
+      "published": "Mon, 21 Dec 2026 11:11:59 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800443518,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/unisys-cloud-architect-2d765dc555/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "6f39ea181c5d21160ec7": {
+      "id": "6f39ea181c5d21160ec7",
+      "source_url": "https://weworkremotely.com/remote-jobs/unisys-senior-delivery-manager-cloud-and-infra-managed-services-operations",
+      "published": "Mon, 21 Dec 2026 11:53:41 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800446020,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/unisys-senior-delivery-manager-cloud-and-infra-manag-6f39ea181c/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "4e500214a7999b72bd62": {
+      "id": "4e500214a7999b72bd62",
+      "source_url": "https://weworkremotely.com/remote-jobs/unisys-system-engineer-incident-response-support-team",
+      "published": "Tue, 22 Dec 2026 21:20:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800566419,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/unisys-system-engineer-incident-response-support-tea-4e500214a7/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "c634e168e7dc9b42e0e0": {
+      "id": "c634e168e7dc9b42e0e0",
+      "source_url": "https://weworkremotely.com/remote-jobs/unisys-systems-engineer-incident-response-support-team-overnight-shift",
+      "published": "Tue, 22 Dec 2026 23:00:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800572419,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/unisys-systems-engineer-incident-response-support-te-c634e168e7/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "2c8eac09fca258652782": {
+      "id": "2c8eac09fca258652782",
+      "source_url": "https://weworkremotely.com/remote-jobs/veeva-systems-content-partner-manager",
+      "published": "Wed, 23 Dec 2026 20:00:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800648019,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/veeva-systems-content-partner-manager-2c8eac09fc/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "5297526ee1858d7f6085": {
+      "id": "5297526ee1858d7f6085",
+      "source_url": "https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content",
+      "published": "Wed, 23 Dec 2026 19:40:26 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800646819,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/veeva-systems-technical-product-manager-ai-promomats-5297526ee1/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "b8807fc88c04a5099fa1": {
+      "id": "b8807fc88c04a5099fa1",
+      "source_url": "https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan",
+      "published": "Tue, 22 Dec 2026 07:20:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800516005,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/vercel-solutions-architect-lead-japan-b8807fc88c/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "4cb9d13b924806da8aba": {
+      "id": "4cb9d13b924806da8aba",
+      "source_url": "https://weworkremotely.com/remote-jobs/vetsez-software-product-engineer-remote-opportunity",
+      "published": "Fri, 18 Dec 2026 17:00:07 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800205205,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/vetsez-software-product-engineer-remote-opportunity-4cb9d13b92/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "12d02d3893ce3dd1adc0": {
+      "id": "12d02d3893ce3dd1adc0",
+      "source_url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-3rd-shift",
+      "published": "Thu, 24 Dec 2026 13:00:21 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800709219,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/vultr-senior-network-engineer-3rd-shift-12d02d3893/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "2f68c2dec828b8719d55": {
+      "id": "2f68c2dec828b8719d55",
+      "source_url": "https://weworkremotely.com/remote-jobs/wilson-language-training-professional-learning-instructional-designer-spanish-literacy-curriculum-contractor-position",
+      "published": "Tue, 22 Dec 2026 08:40:08 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800520805,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/wilson-language-training-professional-learning-instr-2f68c2dec8/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "788f8e92b18c9183f3ad": {
+      "id": "788f8e92b18c9183f3ad",
+      "source_url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote",
+      "published": "Thu, 17 Dec 2026 00:32:23 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800059540,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/working-solutions-intuit-turbotax-customer-support-r-788f8e92b1/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "384c7a9383153b2872ba": {
+      "id": "384c7a9383153b2872ba",
+      "source_url": "https://weworkremotely.com/remote-jobs/worldvia-customer-support-representative",
+      "published": "Mon, 21 Dec 2026 11:04:36 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800443075,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/worldvia-customer-support-representative-384c7a9383/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "24899f43953c7af10c65": {
+      "id": "24899f43953c7af10c65",
+      "source_url": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1",
+      "published": "Wed, 05 Aug 2026 05:52:46 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1798869166,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/yooli-full-time-software-engineer-position-react-and-24899f4395/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "636081301af1ef87f138": {
+      "id": "636081301af1ef87f138",
+      "source_url": "https://weworkremotely.com/remote-jobs/your-resource-group-llc-remote-inside-sales-1",
+      "published": "Wed, 06 May 2026 18:04:24 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1798826664,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/your-resource-group-llc-remote-inside-sales-636081301a/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "ea7013396097cd53cb42": {
+      "id": "ea7013396097cd53cb42",
+      "source_url": "https://weworkremotely.com/remote-jobs/zoom-renewals-manager-federal",
+      "published": "Wed, 23 Dec 2026 14:40:22 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800628819,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/zoom-renewals-manager-federal-ea70133960/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "2e40e4e5edc0bcfb5e2d": {
+      "id": "2e40e4e5edc0bcfb5e2d",
+      "source_url": "https://weworkremotely.com/remote-jobs/zoom-staff-product-security-engineer",
+      "published": "Mon, 21 Dec 2026 11:58:15 +0000",
+      "created_at": "2026-12-29T15:03:35.493136+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T15:03:35.493136+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "end": 1800446295,
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/zoom-staff-product-security-engineer-2e40e4e5ed/"
+      },
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "927c221993c154c03350": {
+      "id": "927c221993c154c03350",
+      "source_url": "https://weworkremotely.com/remote-jobs/stellar-customer-success-manager",
+      "published": "Mon, 28 Dec 2026 08:00:22 +0000",
+      "created_at": "2026-12-29T21:46:44.913797+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T21:46:44.913797+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/stellar-customer-success-manager-927c221993/"
+      },
+      "end": 1801036819,
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": false
+    },
+    "931d3f04eb27decf6a70": {
+      "id": "931d3f04eb27decf6a70",
+      "source_url": "https://weworkremotely.com/remote-jobs/nielseniq-associate-client-manager-retail",
+      "published": "Tue, 29 Dec 2026 19:45:02 +0000",
+      "created_at": "2026-12-29T21:49:16.485242+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T21:49:16.485242+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nielseniq-associate-client-manager-retail-931d3f04eb/"
+      },
+      "end": 1801165501,
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "6e4b649b69fdeb9e9d4d": {
+      "id": "6e4b649b69fdeb9e9d4d",
+      "source_url": "https://weworkremotely.com/remote-jobs/uv-cyber-splunk-engineer",
+      "published": "Tue, 29 Dec 2026 18:15:06 +0000",
+      "created_at": "2026-12-29T21:49:16.485242+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T21:49:16.485242+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/uv-cyber-splunk-engineer-6e4b649b69/"
+      },
+      "end": 1801160101,
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    },
+    "918f470dd8337b51126a": {
+      "id": "918f470dd8337b51126a",
+      "source_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer",
+      "published": "Tue, 29 Dec 2026 16:00:04 +0000",
+      "created_at": "2026-12-29T21:49:16.485242+00:00",
+      "status": "ACTIVE",
+      "reason": "verified_feed",
+      "status_at": "2026-12-29T21:49:16.485242+00:00",
+      "rights": "WWR-RSS-minimal-2026-12-29",
+      "history": [],
+      "locales": {
+        "hr-HR": "/hr/poslovi/remote/nvidia-senior-system-software-engineer-918f470dd8/"
+      },
+      "end": 1801152001,
+      "last_verified_at": "2026-12-29T21:49:16.485242+00:00",
+      "source_health": "recent",
+      "publishable": true
+    }
+  },
+  "updated_at": "2026-12-29T21:51:03.532919+00:00"
+}

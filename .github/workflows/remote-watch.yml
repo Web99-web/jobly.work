@@ -26,6 +26,7 @@ jobs:
           path: _remote/runtime.json
           key: jobly-collector-monitor-${{ github.run_id }}
           restore-keys: jobly-collector-
+      - run: python -m pip install 'Pillow==12.0.0'
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |

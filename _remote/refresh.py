@@ -147,14 +147,20 @@ def esc(v):
     return html.escape(v).replace("&#x27;","'").replace('{','&#123;').replace('}','&#125;')
 
 
-def card(row):
+def card(row,routes=None):
     x={k:esc(row[k]) for k in ('title','region','employer','category','type','note','source','url')}
+    target=(routes or {}).get(row['url'],row['url'])
+    internal=target.startswith('/')
+    x['target']=esc(target)
+    linkattrs='' if internal else ' target="_blank" rel="noopener"'
+    label='Detalji oglasa' if internal else 'Oglas i prijava ↗'
+    arrow='' if internal else '&nbsp;↗'
     attrs=' '.join(f'data-{k}="{x[k]}"' for k in ('title','region','employer','category','type'))
     details=' · '.join(filter(None,['Remote',x['region'],x['type'],x['note'],'Izvor: '+x['source']]))
     attrs+=' data-places="'+','.join(row.get('places',[]))+'"'
     return (f'<article class="vacancy" {attrs}><div><strong>{x["employer"]} · {x["category"]}</strong>'
-            f'<h3><a lang="en" href="{x["url"]}" target="_blank" rel="noopener">{x["title"]}&nbsp;↗</a></h3><small>{details}</small></div>'
-            f'<a class="apply" href="{x["url"]}" target="_blank" rel="noopener" aria-label="Oglas za {x["title"]} na {x["source"]}">Oglas i prijava ↗</a></article>')
+            f'<h3><a lang="en" href="{x["target"]}"{linkattrs}>{x["title"]}{arrow}</a></h3><small>{details}</small></div>'
+            f'<a class="apply" href="{x["target"]}"{linkattrs} aria-label="Oglas za {x["title"]} na {x["source"]}">{label}</a></article>')
 
 
 def replace(pattern,content,text):
@@ -164,9 +170,11 @@ def replace(pattern,content,text):
     return result
 
 
-def render(state,now):
-    rows=visible(state,now)
-    if len(rows)>10000 or not rows:
+def render(state,now,registry=None):
+    from lifecycle import active_routes
+    routes=active_routes(registry) if registry else {}
+    rows=[r for r in visible(state,now) if not registry or r["source"]!=WWR or r["url"] in routes]
+    if len(rows)>10000:
         raise ValueError('capacity review or empty listing')
     checked=min(dt.datetime.fromisoformat(v['checked']) for v in state.values())
     dates=json.dumps([r['end']*1000 if r['end'] else None for r in rows],separators=(',',':'))
@@ -188,7 +196,10 @@ def render(state,now):
         text=replace(r'(?<=class="job-total">)\d+',str(len(rows)),text)
         text=replace(r'(?<=const dates=)\[[\d,null]*\]',dates,text)
         if path==REMOTE:
-            text=replace(r'<article class="vacancy".*?(?=</section><script>)','\n'.join(map(card,rows[:size])),text)
+            feedback='<p id="share-status" role="status" aria-live="polite"></p><input id="share-fallback" aria-label="Poveznica za dijeljenje" readonly hidden style="width:100%">'
+            marker=re.search(r'<p id="no-jobs"[^>]*>.*?</p>',text,re.S)
+            if not marker:raise ValueError('missing empty state')
+            text=replace(r'<p id="no-jobs"[^>]*>.*?(?=</section><script>)',marker[0]+'\n'.join(card(row,routes) for row in rows[:size])+feedback,text)
             prev=re.search(r'data-offers="([a-f0-9]+)"[^>]*>Provjereno [\d. ]+ · Promjena ponude [^<]+',text)
             changed=prev[0].split(' · Promjena ponude ')[1] if prev and prev[1]==signature else localdate(now)
             text=replace(r'<span(?: data-offers="[^"]+")?>Provjereno [^<]+</span>',
@@ -202,8 +213,10 @@ def render(state,now):
             scope=sorted({k for row in rows for k in row['places']})
             geo={k:regions.get(k,[k]) for k in scope}
             cfg=json.dumps([geo,{k:areas[k] for k in scope if k in areas}],separators=(',',':'),ensure_ascii=False)
-            script=Path(__file__).with_name('more.js').read_text('utf8').replace('__PARTS__',json.dumps(parts)).replace('__HOSTS__',json.dumps([v['host'] for v in CONFIG.values()])).replace('__GEO__',cfg).replace('__DATES__',dates)
+            script=Path(__file__).with_name('more.js').read_text('utf8').replace('__PARTS__',json.dumps(parts)).replace('__HOSTS__',json.dumps([v['host'] for v in CONFIG.values()])).replace('__GEO__',cfg).replace('__DATES__',dates).replace('__ROUTES__',json.dumps(routes)).replace('__SHARE_JS__',Path('_remote/share.js').read_text('utf8')).replace('__SHARE_CONFIG__',Path('_remote/share-config.json').read_text('utf8'))
             text=replace(r'(?<=</section><script>).*?(?=</main>)',script.strip()+'</script>',text)
+        if path==REMOTE and 'id="share-link"' not in text:
+            text=re.sub(r'<button\b[^>]*\bid="clear"',lambda m:'<button id="share-link" type="button">Kopiraj poveznicu</button>'+m[0],text,count=1)
         pages[path]=text
     return pages
 
@@ -230,7 +243,7 @@ def main():
         state.setdefault(name,dict(checked='1970-01-01T00:00:00+00:00',received=0,jobs={},excluded=[]))
     saved=restore(state)
     old={url:row for name in FEEDS for url,row in state[name]['jobs'].items()}
-    oldurls=set(re.findall(r'<a lang="en" href="([^"]+)"',REMOTE.read_text('utf8')))
+    oldurls={u for d in state.values() for u in d['jobs']}
     for p in REMOTE.parent.glob('batch-*.json'):
         oldurls.update(x[7] for x in json.loads(p.read_text('utf8')))
     runtime={'sources':{},'history':saved.get('history',[])[-59:],'closed':saved.get('closed',[])[-500:]}
@@ -282,14 +295,26 @@ def main():
             reason='confirmed_absence'
         runtime['closed'].append([NOW.date().isoformat(),fingerprint(url)[:20],reason])
     changed=False
-    if len(failed)<len(FEEDS):
-        pages=render(state,NOW)
+    # Even during a total outage, only time-based closure/staleness may change.
+    # The source records are retained; no failure is interpreted as source closure.
+    if True:
+        from lifecycle import sync
+        from details import REGISTRY, artifacts
+        previous=json.loads(REGISTRY.read_text('utf8')) if REGISTRY.exists() else None
+        registry=sync(state,previous,NOW,runtime['sources'][WWR],{r['url'] for r in visible(state,NOW) if r['source']==WWR})
+        pages=render(state,NOW,registry)
+        details,removed=artifacts(state,registry)
+        pages.update(details)
         def stable(s):
             return re.sub(r'Provjereno [0-9. ]+', 'Provjereno ', s)
-        changed=any(not p.exists() or stable(text)!=stable(p.read_text('utf8')) for p,text in pages.items())
+        changed=any(not p.exists() or (text!=p.read_bytes() if isinstance(text,bytes) else stable(text)!=stable(p.read_text('utf8'))) for p,text in pages.items()) or any(p.exists() for p in removed)
         if changed:
             for p,text in pages.items():
-                p.write_text(text,encoding='utf8',newline='\n')
+                p.parent.mkdir(parents=True,exist_ok=True)
+                if isinstance(text,bytes):p.write_bytes(text)
+                else:p.write_text(text,encoding='utf8',newline='\n')
+            for path in removed:
+                if path.exists():path.unlink()
             for p in REMOTE.parent.glob('batch-*.json'):
                 if p not in pages and re.fullmatch(r'batch-[0-9a-f]{20}\.json',p.name):
                     p.unlink()
@@ -306,7 +331,7 @@ def main():
     if failed:
         Path('_remote/degraded').touch()
     if len(failed)==len(FEEDS):
-        sys.exit('Both feeds unavailable, no publication')
+        print('Both feeds unavailable: retained source data; only verified deadlines and stale visibility processed')
 
 
 if __name__=='__main__':

@@ -24,12 +24,15 @@ jobs:
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v5
+      - name: Install existing image renderer dependency
+        run: python -m pip install 'Pillow==12.0.0'
       - name: Confirm baseline and run regression tests
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           python _remote/test_refresh.py
+          python _remote/test_lifecycle.py
           for i in {1..22}; do
             if bash _remote/live.sh "$GITHUB_SHA"; then exit 0; fi
             test "$i" -lt 22
@@ -56,7 +59,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          git add -- _data/remote.json hr/poslovi/index.html hr/poslovi/remote/index.html
+          git add -A -- _data/remote.json _data/remote-pages.json hr/poslovi/index.html hr/poslovi/remote assets/remote sitemap.xml
           if git ls-files 'hr/poslovi/remote/batch-*.json' | grep -q . || compgen -G 'hr/poslovi/remote/batch-*.json' >/dev/null; then
             git add -A -- 'hr/poslovi/remote/batch-*.json'
           fi

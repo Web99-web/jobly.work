@@ -34,6 +34,7 @@ def verify(sha,changes=False):
         if changes:
             previous=subprocess.check_output(['git','show','HEAD:'+path]).decode().replace('\r\n','\n')
             def fixed(s):
+                s=re.sub(r'<button id="share-link".*?</button>|<p id="share-status".*?</p>|<input id="share-fallback"[^>]*>','',s,flags=re.S)
                 s=re.sub(r'const dates=\[[^]]+\]|class="job-total">\d+|data-offers="[^"]+">Provjereno [^<]+','',s)
                 s=re.sub(r'<option>.*?</option>','',s)
                 return re.sub(r'<article class="vacancy".*?</main>','',s,flags=re.S)
@@ -46,6 +47,9 @@ def verify(sha,changes=False):
     check('ne jamče mogućnost rada iz Hrvatske' in remote and 'JobPosting' not in remote,'warning')
     catalog=json.loads(Path(__file__).with_name('sources.json').read_text('utf8'))
     allowed={c['host']:c['name'] for c in catalog if c['active']}
+    registry=json.loads(Path('_data/remote-pages.json').read_text('utf8')) if Path('_data/remote-pages.json').exists() else {'jobs':{}}
+    by_route={r['locales']['hr-HR']:r['source_url'] for r in registry['jobs'].values()}
+    by_url={r['source_url']:r['locales']['hr-HR'] for r in registry['jobs'].values() if r['status']=='ACTIVE' and r.get('publishable')}
     urls=[]
     keys=set()
     counts={}
@@ -53,8 +57,9 @@ def verify(sha,changes=False):
         card=segment.split('</article>')[0]
         links=re.findall('href="([^"]+)"',card)
         check(len(links)==2 and links[0]==links[1],'apply URL')
-        check(card.count('target="_blank" rel="noopener"')==2,'protected new tabs')
-        url=links[0]
+        internal=links[0].startswith('/')
+        check(card.count('target="_blank" rel="noopener"')==(0 if internal else 2),'protected new tabs')
+        url=by_route.get(links[0],links[0])
         match=re.fullmatch(r'https://([a-z0-9.-]+)/remote-jobs/[-a-zA-Z0-9_/]+',url)
         check(match and match[1] in allowed,'host')
         source=allowed[match[1]]
@@ -65,7 +70,7 @@ def verify(sha,changes=False):
         keys.add(pair)
         urls.append(url)
         counts[source]=counts.get(source,0)+1
-    check(0<len(urls)<=40 and len(urls)==len(re.findall('<article class="vacancy"',remote)),'empty')
+    check(0<=len(urls)<=40 and len(urls)==len(re.findall('<article class="vacancy"',remote)),'empty')
     first=set(urls)
     for filename in re.findall(r'"(batch-[a-f0-9]{20}\.json)"',remote):
         content=get('hr/poslovi/remote/'+filename,sha)
@@ -93,24 +98,29 @@ def verify(sha,changes=False):
     categories=[html.unescape(v) for v in re.findall('<option>([^<]+)</option>',options)]
     check(len(categories)==len(set(categories)) and set(categories)=={expected[u]['category'] for u in urls},'category filter')
     for segment in remote.split('<article class="vacancy"')[1:]:
-        u=re.search('href="([^"]+)"',segment)[1]
+        target=re.search('href="([^"]+)"',segment)[1]
+        u=by_route.get(target,target)
         check(html.unescape(re.search('data-category="([^"]+)"',segment)[1])==expected[u]['category'],'card category')
     for filename in re.findall(r'"(batch-[a-f0-9]{20}\.json)"',remote):
         for entry in json.loads((Path(b).parent/filename).read_text('utf8')):
             check(entry[2]==expected[entry[7]]['category'],'batch category')
     for src,data in state.items():
-        check(all('Izvor: '+src in remote.split('href="'+u+'"',1)[1].split('</article>')[0]
+        check(all('Izvor: '+src in remote.split('href="'+by_url.get(u,u)+'"',1)[1].split('</article>')[0]
                   for u in first if u in data['jobs']),'source')
     check('SVE DRŽAVE' in remote and 'aktualnih oglasa' in remote,'filters')
     expected_urls={u for d in state.values() for u in d['jobs'] if hashlib.sha256(u.encode()).hexdigest()[:20] not in {x[0] for x in d.get('duplicates',[])}}
-    if changes:check(set(urls)==expected_urls,'dropped listings')
+    if changes:
+        expected_urls={u for u in expected_urls if (not expected[u].get('end') or expected[u]['end']>dt.datetime.now().timestamp()) and (not u.startswith('https://weworkremotely.com') or u in by_url)}
+        check(set(urls)==expected_urls,'dropped listings')
     check(set(urls)<=set().union(*(s['jobs'] for s in state.values())),'unknown vacancy')
     for text in [hr,remote]:
         check(f'class="job-total">{len(urls)}</span>' in text,'badge')
-        dates=json.loads(re.search(r'const dates=(\[[^]]+\])',text)[1])
+        dates=json.loads(re.search(r'const dates=(\[[^]]*\])',text)[1])
         check(len(dates)==len(urls),'dates')
         if changes:
             check(all(d is None or d>dt.datetime.now().timestamp()*1000 for d in dates),'expired')
+    from check_details import verify as details_verify
+    details_verify(sha)
     print('PASS',sha,counts,'total',len(urls),'sha256',hashlib.sha256(remote.encode()).hexdigest())
 
 

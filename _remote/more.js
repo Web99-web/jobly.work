@@ -1,5 +1,7 @@
+__SHARE_JS__
 // First page is server-rendered. Additional pages are loaded on demand.
 {
+ const routes=__ROUTES__;
  const dates=__DATES__,now=Date.now()
  const pages=__PARTS__,total=dates.filter(end=>!end||end>now).length
  document.querySelector('.job-total').textContent=total
@@ -29,7 +31,8 @@
  const clear=document.querySelector('#clear'),empty=document.querySelector('#no-jobs')
  const counter=document.querySelector('#count')
  const first=[...root.querySelectorAll('.vacancy')]
- const template=first[0].cloneNode(true)
+ const template=first[0]?.cloneNode(true)||document.createElement('article')
+ if(!first.length){template.className='vacancy';template.innerHTML='<div><strong></strong><h3><a lang="en"></a></h3><small></small></div><a class="apply"></a>'}
  first.forEach((card,i)=>{if(dates[i]&&dates[i]<=now)card.remove()})
  function available(value,places){
    const list=places?places.split(','):[]
@@ -52,7 +55,8 @@
   e.querySelector('strong').textContent=employer+' · '+category
   e.querySelector('h3 a').textContent=title+'\u00a0↗'
   e.querySelector('small').textContent=['Remote',region,type,note,'Izvor: '+source].filter(Boolean).join(' · ')
-  e.querySelectorAll('a').forEach(a=>a.href=url)
+  e.querySelectorAll('a').forEach(a=>{a.href=routes[url]||url;if(routes[url])a.removeAttribute('target');else{a.target='_blank';a.rel='noopener'}})
+  if(routes[url]){e.querySelector('h3 a').textContent=title;e.querySelector('.apply').textContent='Detalji oglasa'}
   e.querySelector('.apply').setAttribute('aria-label','Oglas za '+title+' na '+source)
   return e
  }
@@ -102,6 +106,7 @@
  }
  addEventListener('scroll',()=>{if(root.getBoundingClientRect().bottom<innerHeight+400)load()},{passive:true})
  clear.onclick=()=>{fields.forEach(f=>f.value='');filter();fields[0].focus()}
- fields.forEach(f=>f.addEventListener('input',filter))
+ attach(fields,filter,__SHARE_CONFIG__)
+ if(location.search)document.querySelector('meta[name=robots]').content='noindex,follow'
  filter()
 }
