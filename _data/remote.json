@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-28T16:43:11.298640+00:00",
+    "checked": "2026-12-29T01:06:39.350600+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -241,7 +241,7 @@
         "employer": "garden3d",
         "title": "Motion Designer",
         "geo": "Anywhere in the World",
-        "revision": "09c01f42252854a47267f02e5f6e5b942ae8103d5818883e4cd88844e1541307",
+        "revision": "5f09860e2967a36d5ef37de62a04e64766f5b2320a23b46254e3cd6592533dfa",
         "categoryId": "creative",
         "category": "Dizajn i kreativni marketing",
         "categoryReview": false,
@@ -330,7 +330,7 @@
         "employer": "garden3d",
         "title": "Head of Marketing & Communications",
         "geo": "Anywhere in the World",
-        "revision": "971363daefdcd857f7684c9fcf1a7f3edd37b24b4699584ad6ec8cf3a229f4d9",
+        "revision": "0b08874a86d6fe2acbc906c7510105466c628f64187c63ded125ec94b6eaad51",
         "categoryId": "marketing",
         "category": "Marketing i CRM",
         "categoryReview": false,
@@ -475,7 +475,7 @@
         "employer": "Sanctuary Computer",
         "title": "Head of Technology",
         "geo": "Anywhere in the World",
-        "revision": "c9ecc34131f9cceb99de67a716d7a8a00eaa2187bf406c5fd8bc96e6bc1b5819",
+        "revision": "802d3824599909320bfa4a11db4425d21b3253324d8f9ddb0cf72388562cb78a",
         "categoryId": "tech_lead",
         "category": "Vođenje IT timova",
         "categoryReview": false,
@@ -770,7 +770,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 17 Dec 2026 14:02:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800108133
+        "end": 1800108133,
+        "missing": "2026-12-29T01:06:39.350600+00:00"
       },
       "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote": {
         "region": "SAD",
@@ -1230,8 +1231,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800993647,
-        "missing": "2026-12-28T16:43:11.298640+00:00"
+        "end": 1801083651
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -2762,7 +2762,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 12:00:09 +0000",
         "firstSeen": "2026-12-22T14:05:20.868039+00:00",
-        "end": 1800532805
+        "end": 1800532805,
+        "missing": "2026-12-29T01:06:39.350600+00:00"
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -3351,7 +3352,7 @@
         "employer": "Awe Inspired",
         "title": "Full-Time Video Editor (Remote, Overseas)",
         "geo": "Anywhere in the World",
-        "revision": "33bbe5f53c20aa9c3e612a55f59d456a01d2cb2976efec8b47ade3899f0eb549",
+        "revision": "528dd35115f8c6332a250612b5f1fd35dba11f1d8ad31afb0a2b95a96309e842",
         "categoryId": "review",
         "category": "Za provjeru",
         "categoryReview": true,
@@ -4565,7 +4566,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 16:40:22 +0000",
         "firstSeen": "2026-12-24T21:59:53.639158+00:00",
-        "end": 1800722419
+        "end": 1800722419,
+        "missing": "2026-12-29T01:06:39.350600+00:00"
       },
       "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant": {
         "region": "Azija",
@@ -4593,7 +4595,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 16:20:22 +0000",
         "firstSeen": "2026-12-24T21:59:53.639158+00:00",
-        "end": 1800721219
+        "end": 1800721219,
+        "missing": "2026-12-29T01:06:39.350600+00:00"
       },
       "https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote": {
         "region": "SAD",
@@ -4819,7 +4822,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Fri, 25 Dec 2026 08:00:24 +0000",
         "firstSeen": "2026-12-25T13:50:57.971645+00:00",
-        "end": 1800777619
+        "end": 1800777619,
+        "missing": "2026-12-29T01:06:39.350600+00:00"
       },
       "https://weworkremotely.com/remote-jobs/comfrt-senior-designer-denim": {
         "region": "SAD",
@@ -5392,7 +5396,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 28 Dec 2026 16:07:12 +0000",
         "firstSeen": "2026-12-28T16:43:11.298640+00:00",
-        "end": 1801066032
+        "end": 1801066032,
+        "missing": "2026-12-29T01:06:39.350600+00:00"
       },
       "https://weworkremotely.com/remote-jobs/system-one-senior-mainframe-assembler-programmer": {
         "region": "SAD",
@@ -5477,6 +5482,146 @@
         "lastPublished": "Mon, 28 Dec 2026 00:40:22 +0000",
         "firstSeen": "2026-12-28T16:43:11.298640+00:00",
         "end": 1801010419
+      },
+      "https://weworkremotely.com/remote-jobs/lessonface-pbc-marketing-contractor": {
+        "region": "Svijet",
+        "places": [
+          "Worldwide"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Sales and Marketing",
+        "employer": "Lessonface, PBC",
+        "title": "Marketing Contractor",
+        "geo": "Anywhere in the World",
+        "revision": "0c1a995e3b0d524be3f4a7fecac979ed377332cccc9c22b5855a437bc12e402e",
+        "categoryId": "marketing",
+        "category": "Marketing i CRM",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Ugovorni rad",
+        "lastPublished": "Tue, 29 Dec 2026 00:19:38 +0000",
+        "firstSeen": "2026-12-29T01:06:39.350600+00:00",
+        "end": 1801095578
+      },
+      "https://weworkremotely.com/remote-jobs/diaconia-llc-help-desk-analyst": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": "US",
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Customer Support",
+        "employer": "Diaconia LLC",
+        "title": "Help Desk Analyst",
+        "geo": "USA Only",
+        "revision": "59996e089f24f4af31f195aa32d9414ce2d61823def81a80e650feb2bd707043",
+        "categoryId": "it_support",
+        "category": "IT podrška",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Tue, 29 Dec 2026 00:20:15 +0000",
+        "firstSeen": "2026-12-29T01:06:39.350600+00:00",
+        "end": 1801095613
+      },
+      "https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "NVIDIA",
+        "title": "Engineering Manager – EDA Infrastructure",
+        "geo": "USA Only",
+        "revision": "b0d39861d619fc044b753f77179288ad330057be71ca1484118d3d7ee567cd4a",
+        "categoryId": "tech_lead",
+        "category": "Vođenje IT timova",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Mon, 28 Dec 2026 19:00:15 +0000",
+        "firstSeen": "2026-12-29T01:06:39.350600+00:00",
+        "end": 1801076413
+      },
+      "https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": true,
+        "availability": "source",
+        "note": "provjerite radnu dozvolu · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Product",
+        "employer": "CrowdStrike",
+        "title": "Sr. Data Governance Product Manager (Remote)",
+        "geo": "USA Only",
+        "revision": "6c91c64d34bdb035180e89da7a2658ddf9cb6b4039f9cef8a998be93831170d5",
+        "categoryId": "product",
+        "category": "Upravljanje proizvodima",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Mon, 28 Dec 2026 18:40:15 +0000",
+        "firstSeen": "2026-12-29T01:06:39.350600+00:00",
+        "end": 1801075213
+      },
+      "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "Red Hat",
+        "title": "Sales Account Manager",
+        "geo": "USA Only",
+        "revision": "e9adf7a8d8f1ac5da1fdf7cfe5cb3caa0b42aa9220d243e520834c98d424ce4e",
+        "categoryId": "sales",
+        "category": "Prodaja i poslovni razvoj",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Mon, 28 Dec 2026 18:20:16 +0000",
+        "firstSeen": "2026-12-29T01:06:39.350600+00:00",
+        "end": 1801074013
       }
     },
     "raw": 100,
@@ -5527,7 +5672,7 @@
     ]
   },
   "Remotive": {
-    "checked": "2026-12-28T16:43:11.298640+00:00",
+    "checked": "2026-12-29T01:06:39.350600+00:00",
     "received": 10,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
