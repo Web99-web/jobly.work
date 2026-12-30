@@ -33,6 +33,7 @@ jobs:
           set -euo pipefail
           python _remote/test_refresh.py
           python _remote/test_lifecycle.py
+          python _remote/test_publication.py
           for i in {1..22}; do
             if bash _remote/live.sh "$GITHUB_SHA"; then exit 0; fi
             test "$i" -lt 22

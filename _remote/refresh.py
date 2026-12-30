@@ -237,6 +237,33 @@ def restore(state):
     return saved
 
 
+def publication_changed(pages, removed):
+    """Only public output or durable identity/lifecycle changes require a build.
+
+    Source verification times/health remain available in runtime/status metadata.
+    Never discard identity, status, deadlines, rights, history or visibility.
+    """
+    from details import REGISTRY
+    def comparable(path, value):
+        if isinstance(value, bytes):
+            return value
+        if path == REGISTRY:
+            data = json.loads(value)
+            data.pop('updated_at', None)
+            for record in data['jobs'].values():
+                record.pop('last_verified_at', None)
+                record.pop('source_health', None)
+            return data
+        return re.sub(r'Provjereno [0-9. ]+', 'Provjereno ', value)
+    for path, value in pages.items():
+        if not path.exists():
+            return True
+        prior = path.read_bytes() if isinstance(value, bytes) else path.read_text('utf8')
+        if comparable(path, value) != comparable(path, prior):
+            return True
+    return any(path.exists() for path in removed)
+
+
 def main():
     state=json.loads(STATE.read_text('utf8'))
     for name in FEEDS:
@@ -305,9 +332,7 @@ def main():
         pages=render(state,NOW,registry)
         details,removed=artifacts(state,registry)
         pages.update(details)
-        def stable(s):
-            return re.sub(r'Provjereno [0-9. ]+', 'Provjereno ', s)
-        changed=any(not p.exists() or (text!=p.read_bytes() if isinstance(text,bytes) else stable(text)!=stable(p.read_text('utf8'))) for p,text in pages.items()) or any(p.exists() for p in removed)
+        changed=publication_changed(pages,removed)
         if changed:
             for p,text in pages.items():
                 p.parent.mkdir(parents=True,exist_ok=True)
