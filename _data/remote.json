@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-30T05:56:41.850199+00:00",
+    "checked": "2026-12-30T14:22:52.017238+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -281,7 +281,8 @@
         "type": "Ugovorni rad",
         "lastPublished": "Sat, 19 Dec 2026 19:09:12 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800299352
+        "end": 1800299352,
+        "missing": "2026-12-30T14:22:52.017238+00:00"
       },
       "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4": {
         "region": "Sjeverna Amerika",
@@ -398,7 +399,8 @@
         "type": "Ugovorni rad",
         "lastPublished": "Tue, 15 Dec 2026 16:00:29 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799942429
+        "end": 1799942429,
+        "missing": "2026-12-30T14:22:52.017238+00:00"
       },
       "https://weworkremotely.com/remote-jobs/acera-defi-trader": {
         "region": "Svijet",
@@ -541,7 +543,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 21 Oct 2026 18:51:52 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1800384712
+        "end": 1800384712,
+        "missing": "2026-12-30T14:22:52.017238+00:00"
       },
       "https://weworkremotely.com/remote-jobs/podcasthub-podcast-distribution-growth-manager": {
         "region": "SAD / Ujedinjeno Kraljevstvo",
@@ -715,7 +718,8 @@
         "type": "Ugovorni rad",
         "lastPublished": "Tue, 11 Nov 2025 00:58:24 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1799110704
+        "end": 1799110704,
+        "missing": "2026-12-30T14:22:52.017238+00:00"
       },
       "https://weworkremotely.com/remote-jobs/dataannotation-tech-ft-pt-remote-ai-prompt-engineering-evaluation-will-train": {
         "region": "SAD",
@@ -743,7 +747,8 @@
         "type": "Ugovorni rad",
         "lastPublished": "Wed, 21 Jun 2023 14:22:59 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1798813379
+        "end": 1798813379,
+        "missing": "2026-12-30T14:22:52.017238+00:00"
       },
       "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped": {
         "region": "Svijet",
@@ -1288,7 +1293,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:02 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801144856
+        "end": 1801144856,
+        "missing": "2026-12-30T14:22:52.017238+00:00"
       },
       "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote": {
         "region": "SAD",
@@ -1316,8 +1322,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:54 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801144856,
-        "missing": "2026-12-30T05:56:41.850199+00:00"
+        "end": 1801144856
       },
       "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation": {
         "region": "SAD",
@@ -4768,7 +4773,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Fri, 25 Dec 2026 10:20:21 +0000",
         "firstSeen": "2026-12-25T13:50:57.971645+00:00",
-        "end": 1800786019
+        "end": 1800786019,
+        "missing": "2026-12-30T14:22:52.017238+00:00"
       },
       "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer": {
         "region": "SAD",
@@ -5658,7 +5664,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 29 Dec 2026 13:46:06 +0000",
         "firstSeen": "2026-12-29T15:03:35.493136+00:00",
-        "end": 1801143966
+        "end": 1801143966,
+        "missing": "2026-12-30T14:22:52.017238+00:00"
       },
       "https://weworkremotely.com/remote-jobs/bright-tax-client-engagement-specialist-expat-tax": {
         "region": "Svijet",
@@ -5912,19 +5919,305 @@
         "lastPublished": "Wed, 30 Dec 2026 02:15:03 +0000",
         "firstSeen": "2026-12-30T05:56:41.850199+00:00",
         "end": 1801188901
+      },
+      "https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer": {
+        "region": "Europa",
+        "places": [
+          "Europe"
+        ],
+        "employerCountry": "SE",
+        "zones": [
+          "CET"
+        ],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "CET · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "All Other Remote",
+        "employer": "Proxify AB",
+        "title": "Senior Cybersecurity Engineer",
+        "geo": "Anywhere in the World",
+        "revision": "26cdff87c4f0823bbceb1f5d8e09fd988540e55103443359b68694179800c8c2",
+        "categoryId": "security",
+        "category": "Sigurnost i zaštita",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 12:05:00 +0000",
+        "firstSeen": "2026-12-30T14:22:52.017238+00:00",
+        "end": 1801224300
+      },
+      "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devsecops-engineer-cloud-application-security": {
+        "region": "Europa",
+        "places": [
+          "Europe"
+        ],
+        "employerCountry": "SE",
+        "zones": [
+          "CET"
+        ],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "CET · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "All Other Remote",
+        "employer": "Proxify AB",
+        "title": "Senior DevSecOps Engineer (Cloud & Application Security)",
+        "geo": "Anywhere in the World",
+        "revision": "bb04a478e50bcf5720c64113e37ecd756e5db56d8f7cf3250b362d610ef08845",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 12:02:24 +0000",
+        "firstSeen": "2026-12-30T14:22:52.017238+00:00",
+        "end": 1801224144
+      },
+      "https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-dynamics-365-developer-1": {
+        "region": "Europa",
+        "places": [
+          "Europe"
+        ],
+        "employerCountry": "SE",
+        "zones": [
+          "CET"
+        ],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "CET · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "All Other Remote",
+        "employer": "Proxify AB",
+        "title": "Senior Microsoft Dynamics 365 Developer",
+        "geo": "Anywhere in the World",
+        "revision": "df7ad637bf2c733e3e190acf7ce067353539c7717150c92f0616cd35b2819a91",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 11:59:27 +0000",
+        "firstSeen": "2026-12-30T14:22:52.017238+00:00",
+        "end": 1801223967
+      },
+      "https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12": {
+        "region": "Svijet",
+        "places": [
+          "Worldwide"
+        ],
+        "employerCountry": "SE",
+        "zones": [
+          "CET"
+        ],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "CET · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Back-End Programming",
+        "employer": "Proxify AB",
+        "title": "Senior Backend Developer (Python)",
+        "geo": "Anywhere in the World",
+        "revision": "4b270b115544f4997878a2ef0efc0fc2721463d6f648f9f11c4065d48aa85b6f",
+        "categoryId": "software",
+        "category": "Programiranje",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 11:57:29 +0000",
+        "firstSeen": "2026-12-30T14:22:52.017238+00:00",
+        "end": 1801223849
+      },
+      "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11": {
+        "region": "Svijet",
+        "places": [
+          "Worldwide"
+        ],
+        "employerCountry": "SE",
+        "zones": [
+          "CET"
+        ],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "CET · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "Proxify AB",
+        "title": "Senior DevOps Engineer (Azure)",
+        "geo": "Anywhere in the World",
+        "revision": "68fb45dd523c849841786d8894f07d655eee7d73a4b0133072566bef445a4879",
+        "categoryId": "infra",
+        "category": "IT infrastruktura i DevOps",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 11:55:44 +0000",
+        "firstSeen": "2026-12-30T14:22:52.017238+00:00",
+        "end": 1801223744
+      },
+      "https://weworkremotely.com/remote-jobs/proxify-ab-senior-snowflake-developer-data-architect": {
+        "region": "Svijet",
+        "places": [
+          "Worldwide"
+        ],
+        "employerCountry": "SE",
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "All Other Remote",
+        "employer": "Proxify AB",
+        "title": "Senior Snowflake Developer (Data Architect)",
+        "geo": "Anywhere in the World",
+        "revision": "0c00cb2897a9d4613786852198078f51a3aecbe61bc6219f5a506e52359fe8a8",
+        "categoryId": "ai",
+        "category": "Podaci i umjetna inteligencija",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 11:54:03 +0000",
+        "firstSeen": "2026-12-30T14:22:52.017238+00:00",
+        "end": 1801223643
+      },
+      "https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-pyspark-cloud-data-platforms": {
+        "region": "Svijet",
+        "places": [
+          "Worldwide"
+        ],
+        "employerCountry": "SE",
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "All Other Remote",
+        "employer": "Proxify AB",
+        "title": "Senior Data Engineer (PySpark & Cloud Data Platforms)",
+        "geo": "Anywhere in the World",
+        "revision": "a8fcf2fdfb97c9af1ce7738eb41583094e88bb2149548ee83e9a409b4ed8b776",
+        "categoryId": "ai",
+        "category": "Podaci i umjetna inteligencija",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 11:45:50 +0000",
+        "firstSeen": "2026-12-30T14:22:52.017238+00:00",
+        "end": 1801223150
+      },
+      "https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-7": {
+        "region": "Svijet",
+        "places": [
+          "Worldwide"
+        ],
+        "employerCountry": "SE",
+        "zones": [
+          "CET"
+        ],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "CET · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "All Other Remote",
+        "employer": "Proxify AB",
+        "title": "Senior Microsoft Power BI Developer",
+        "geo": "Anywhere in the World",
+        "revision": "4558b70b9116568d5bc1e7496b5ee8be264b417655b978583468de47a402a116",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 11:36:12 +0000",
+        "firstSeen": "2026-12-30T14:22:52.017238+00:00",
+        "end": 1801222572
+      },
+      "https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-6": {
+        "region": "Europa",
+        "places": [
+          "Europe"
+        ],
+        "employerCountry": "SE",
+        "zones": [
+          "CET"
+        ],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "CET · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "All Other Remote",
+        "employer": "Proxify AB",
+        "title": "Senior Machine Learning Engineer",
+        "geo": "Anywhere in the World",
+        "revision": "8969d84d1e71b5d28325e310b16e34fd6842e9de407ee3d32da3e642f2309c3a",
+        "categoryId": "ai",
+        "category": "Podaci i umjetna inteligencija",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 11:34:12 +0000",
+        "firstSeen": "2026-12-30T14:22:52.017238+00:00",
+        "end": 1801222452
+      },
+      "https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2": {
+        "region": "Svijet",
+        "places": [
+          "Worldwide"
+        ],
+        "employerCountry": "SE",
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "All Other Remote",
+        "employer": "Proxify AB",
+        "title": "Senior dbt Developer (Analytics Engineer)",
+        "geo": "Anywhere in the World",
+        "revision": "2c9c25134d59223993d95c69aa7ba7c4275d66e2ac80e36796cd821b8853cf66",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 11:30:12 +0000",
+        "firstSeen": "2026-12-30T14:22:52.017238+00:00",
+        "end": 1801222212
       }
     },
     "raw": 100,
     "policy": 2,
     "rejected": [
-      [
-        "837ebe7c1893e3d74988",
-        "pool"
-      ],
-      [
-        "2cadd88dbd766c61fe7c",
-        "pool"
-      ],
       [
         "0aec90aad463764f520a",
         "presence"
@@ -5946,10 +6239,6 @@
         "presence"
       ],
       [
-        "43c1e25d22392f7e7143",
-        "hybrid"
-      ],
-      [
         "4de26a9b63558db30ee5",
         "presence"
       ]
@@ -5962,7 +6251,7 @@
     ]
   },
   "Remotive": {
-    "checked": "2026-12-30T05:56:41.850199+00:00",
+    "checked": "2026-12-30T14:22:52.017238+00:00",
     "received": 10,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
