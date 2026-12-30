@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-29T21:49:16.485242+00:00",
+    "checked": "2026-12-30T05:56:41.850199+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -1259,7 +1259,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:48 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801144856
+        "end": 1801144856,
+        "missing": "2026-12-30T05:56:41.850199+00:00"
       },
       "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators": {
         "region": "SAD",
@@ -1315,7 +1316,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:54 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801144856
+        "end": 1801144856,
+        "missing": "2026-12-30T05:56:41.850199+00:00"
       },
       "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation": {
         "region": "SAD",
@@ -1343,8 +1345,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:46 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801144856,
-        "missing": "2026-12-29T21:49:16.485242+00:00"
+        "end": 1801144856
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -2760,7 +2761,7 @@
         "lastPublished": "Tue, 22 Dec 2026 12:00:09 +0000",
         "firstSeen": "2026-12-22T14:05:20.868039+00:00",
         "end": 1800532805,
-        "missing": "2026-12-29T21:49:16.485242+00:00"
+        "missing": "2026-12-29T22:43:04.536546+00:00"
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -3185,7 +3186,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 22 Dec 2026 20:00:21 +0000",
         "firstSeen": "2026-12-22T21:59:23.706768+00:00",
-        "end": 1800561619
+        "end": 1800561619,
+        "missing": "2026-12-30T05:56:41.850199+00:00"
       },
       "https://weworkremotely.com/remote-jobs/think-ahead-security-analyst-vulnerability-management": {
         "region": "SAD",
@@ -4508,7 +4510,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 17:20:21 +0000",
         "firstSeen": "2026-12-24T21:59:53.639158+00:00",
-        "end": 1800724819
+        "end": 1800724819,
+        "missing": "2026-12-30T05:56:41.850199+00:00"
       },
       "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud": {
         "region": "SAD",
@@ -4537,7 +4540,7 @@
         "lastPublished": "Thu, 24 Dec 2026 17:00:22 +0000",
         "firstSeen": "2026-12-24T21:59:53.639158+00:00",
         "end": 1800723619,
-        "missing": "2026-12-29T21:49:16.485242+00:00"
+        "missing": "2026-12-29T22:43:04.536546+00:00"
       },
       "https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai": {
         "region": "SAD",
@@ -4793,7 +4796,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Fri, 25 Dec 2026 09:20:21 +0000",
         "firstSeen": "2026-12-25T13:50:57.971645+00:00",
-        "end": 1800782419
+        "end": 1800782419,
+        "missing": "2026-12-30T05:56:41.850199+00:00"
       },
       "https://weworkremotely.com/remote-jobs/prestige-veteran-medical-consulting-client-relations-support-coordinator-crsc-temp-to-permanent": {
         "region": "SAD",
@@ -4968,7 +4972,7 @@
         "lastPublished": "Sat, 26 Dec 2026 01:20:21 +0000",
         "firstSeen": "2026-12-26T13:07:59.753214+00:00",
         "end": 1800840019,
-        "missing": "2026-12-29T21:49:16.485242+00:00"
+        "missing": "2026-12-29T22:43:04.536546+00:00"
       },
       "https://weworkremotely.com/remote-jobs/heritage-behavioral-health-center-rcm-specialist-i": {
         "region": "SAD",
@@ -5113,8 +5117,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 02:00:49 +0000",
         "firstSeen": "2026-12-27T13:21:40.500928+00:00",
-        "end": 1800932451,
-        "missing": "2026-12-27T21:27:23.616033+00:00"
+        "end": 1801198837
       },
       "https://weworkremotely.com/remote-jobs/teamcivx-design-coordinator-temporary-seasonal-remote": {
         "region": "SAD",
@@ -5740,7 +5743,7 @@
         "lastPublished": "Tue, 29 Dec 2026 07:00:58 +0000",
         "firstSeen": "2026-12-29T15:03:35.493136+00:00",
         "end": 1801119658,
-        "missing": "2026-12-29T21:49:16.485242+00:00"
+        "missing": "2026-12-29T22:43:04.536546+00:00"
       },
       "https://weworkremotely.com/remote-jobs/nielseniq-associate-client-manager-retail": {
         "region": "SAD",
@@ -5767,7 +5770,7 @@
         "taxonomyVersion": 1,
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 29 Dec 2026 19:45:02 +0000",
-        "firstSeen": "2026-12-29T21:49:16.485242+00:00",
+        "firstSeen": "2026-12-29T22:43:04.536546+00:00",
         "end": 1801165501
       },
       "https://weworkremotely.com/remote-jobs/uv-cyber-splunk-engineer": {
@@ -5795,7 +5798,7 @@
         "taxonomyVersion": 1,
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 29 Dec 2026 18:15:06 +0000",
-        "firstSeen": "2026-12-29T21:49:16.485242+00:00",
+        "firstSeen": "2026-12-29T22:43:04.536546+00:00",
         "end": 1801160101
       },
       "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer": {
@@ -5823,8 +5826,92 @@
         "taxonomyVersion": 1,
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 29 Dec 2026 16:00:04 +0000",
-        "firstSeen": "2026-12-29T21:49:16.485242+00:00",
+        "firstSeen": "2026-12-29T22:43:04.536546+00:00",
         "end": 1801152001
+      },
+      "https://weworkremotely.com/remote-jobs/keeper-security-community-manager": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "Keeper Security",
+        "title": "Community Manager",
+        "geo": "USA Only",
+        "revision": "ad6fdeddf49775b23d7fd53c4dad8ba65207b323129a7bc49139d873777b5a76",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 05:22:02 +0000",
+        "firstSeen": "2026-12-30T05:56:41.850199+00:00",
+        "end": 1801200121
+      },
+      "https://weworkremotely.com/remote-jobs/zscaler-transformation-architect-northern-europe": {
+        "region": "Europa",
+        "places": [
+          "Europe"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "Zscaler",
+        "title": "Transformation Architect - Northern Europe",
+        "geo": "Europe Only",
+        "revision": "776ce1fdaf9375191256407642c2c3006f216da566a71983dd454d15d730c73c",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 05:21:59 +0000",
+        "firstSeen": "2026-12-30T05:56:41.850199+00:00",
+        "end": 1801200118
+      },
+      "https://weworkremotely.com/remote-jobs/bybit-eu-product-operations-expert-assets-liquidity": {
+        "region": "Europa",
+        "places": [
+          "Europe"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Product",
+        "employer": "Bybit",
+        "title": "EU Product Operations Expert - Assets & Liquidity",
+        "geo": "Europe Only",
+        "revision": "00b360e6e7ecba3318ddcdfa129a1412fda1bc8a98dccf5c7237c8a0134f4916",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Wed, 30 Dec 2026 02:15:03 +0000",
+        "firstSeen": "2026-12-30T05:56:41.850199+00:00",
+        "end": 1801188901
       }
     },
     "raw": 100,
@@ -5875,7 +5962,7 @@
     ]
   },
   "Remotive": {
-    "checked": "2026-12-29T21:49:16.485242+00:00",
+    "checked": "2026-12-30T05:56:41.850199+00:00",
     "received": 10,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
@@ -6093,10 +6180,6 @@
       [
         "987e0637599d42aae5ba",
         "payment"
-      ],
-      [
-        "c49c64587e33aebba67d",
-        "confirmed_absence"
       ]
     ],
     "duplicates": []

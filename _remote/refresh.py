@@ -330,6 +330,8 @@ def main():
     print(json.dumps(report))
     if failed:
         Path('_remote/degraded').touch()
+    else:
+        Path('_remote/degraded').unlink(missing_ok=True)
     if len(failed)==len(FEEDS):
         print('Both feeds unavailable: retained source data; only verified deadlines and stale visibility processed')
 
