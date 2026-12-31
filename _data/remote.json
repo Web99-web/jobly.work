@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-31T14:35:20.340223+00:00",
+    "checked": "2026-12-31T22:40:41.346721+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -1179,7 +1179,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 17 Dec 2026 08:01:13 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801234850
+        "end": 1801321273
       },
       "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer": {
         "region": "SAD",
@@ -1236,7 +1236,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Sat, 12 Dec 2026 10:00:56 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801260056
+        "end": 1801346459
       },
       "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
         "region": "SAD",
@@ -1264,8 +1264,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:48 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801234849,
-        "missing": "2026-12-31T14:35:20.340223+00:00"
+        "end": 1801321272
       },
       "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators": {
         "region": "SAD",
@@ -1293,8 +1292,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:02 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801234849,
-        "missing": "2026-12-31T14:35:20.340223+00:00"
+        "end": 1801321272
       },
       "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote": {
         "region": "SAD",
@@ -1322,7 +1320,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:54 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801234849
+        "end": 1801321272
       },
       "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation": {
         "region": "SAD",
@@ -1350,7 +1348,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:40:46 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801234849
+        "end": 1801321272
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle": {
         "region": "Ujedinjeno Kraljevstvo",
@@ -4748,7 +4746,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Fri, 25 Dec 2026 10:40:21 +0000",
         "firstSeen": "2026-12-25T13:50:57.971645+00:00",
-        "end": 1800787219
+        "end": 1800787219,
+        "missing": "2026-12-31T22:40:41.346721+00:00"
       },
       "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer": {
         "region": "SAD",
@@ -4776,7 +4775,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Fri, 25 Dec 2026 10:20:21 +0000",
         "firstSeen": "2026-12-25T13:50:57.971645+00:00",
-        "end": 1800786019
+        "end": 1800786019,
+        "missing": "2026-12-31T22:40:41.346721+00:00"
       },
       "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer": {
         "region": "SAD",
@@ -5126,7 +5126,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 02:00:49 +0000",
         "firstSeen": "2026-12-27T13:21:40.500928+00:00",
-        "end": 1801288874
+        "end": 1801288874,
+        "missing": "2026-12-31T22:40:41.346721+00:00"
       },
       "https://weworkremotely.com/remote-jobs/teamcivx-design-coordinator-temporary-seasonal-remote": {
         "region": "SAD",
@@ -6305,7 +6306,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 31 Dec 2026 02:00:47 +0000",
         "firstSeen": "2026-12-31T14:35:20.340223+00:00",
-        "end": 1801274447
+        "end": 1801274447,
+        "missing": "2026-12-31T22:40:41.346721+00:00"
       },
       "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-asset-tags-product-specialists": {
         "region": "SAD",
@@ -6475,7 +6477,92 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 31 Dec 2026 00:15:02 +0000",
         "firstSeen": "2026-12-31T14:35:20.340223+00:00",
-        "end": 1801268101
+        "end": 1801268101,
+        "missing": "2026-12-31T22:40:41.346721+00:00"
+      },
+      "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst": {
+        "region": "Svijet",
+        "places": [
+          "Worldwide"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "verify",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Customer Support",
+        "employer": "POS+",
+        "title": "Customer Implementation Analyst",
+        "geo": "Anywhere in the World",
+        "revision": "113d1e1878ba738b80369a5df36172e1245fb175b45cccf341230a40e790ca3d",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Ugovorni rad",
+        "lastPublished": "Thu, 31 Dec 2026 22:23:37 +0000",
+        "firstSeen": "2026-12-31T22:40:41.346721+00:00",
+        "end": 1801347817
+      },
+      "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation": {
+        "region": "Kanada",
+        "places": [
+          "CA"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "NVIDIA",
+        "title": "Senior DevOps Engineer - Robotics Simulation",
+        "geo": "Canada Only",
+        "revision": "f7078ee9f8195baafe948c49df8aed2450fefd144762bc79a8b8e8f3485cb0c1",
+        "categoryId": "infra",
+        "category": "IT infrastruktura i DevOps",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 31 Dec 2026 15:15:03 +0000",
+        "firstSeen": "2026-12-31T22:40:41.346721+00:00",
+        "end": 1801322101
+      },
+      "https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "NVIDIA",
+        "title": "Senior Infrastructure Engineer, Kubernetes Platform – EDA",
+        "geo": "USA Only",
+        "revision": "7a1315c4281c12ee3e99d88b71f6bf12adfde8aac8e7d1503a255af61949f673",
+        "categoryId": "software",
+        "category": "Programiranje",
+        "categoryReview": false,
+        "categoryBasis": "duties",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 31 Dec 2026 15:00:04 +0000",
+        "firstSeen": "2026-12-31T22:40:41.346721+00:00",
+        "end": 1801321201
       }
     },
     "raw": 100,
@@ -6514,7 +6601,7 @@
     ]
   },
   "Remotive": {
-    "checked": "2026-12-31T14:35:20.340223+00:00",
+    "checked": "2026-12-31T22:40:41.346721+00:00",
     "received": 9,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
