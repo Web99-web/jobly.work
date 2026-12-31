@@ -1,6 +1,6 @@
 {
   "We Work Remotely": {
-    "checked": "2026-12-30T22:08:58.402884+00:00",
+    "checked": "2026-12-31T14:35:20.340223+00:00",
     "received": 99,
     "jobs": {
       "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
@@ -1264,7 +1264,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:48 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801234849
+        "end": 1801234849,
+        "missing": "2026-12-31T14:35:20.340223+00:00"
       },
       "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators": {
         "region": "SAD",
@@ -1292,7 +1293,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 09 Dec 2026 21:41:02 +0000",
         "firstSeen": "2026-12-21T20:36:25.681158+00:00",
-        "end": 1801234849
+        "end": 1801234849,
+        "missing": "2026-12-31T14:35:20.340223+00:00"
       },
       "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote": {
         "region": "SAD",
@@ -3654,7 +3656,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 13:00:53 +0000",
         "firstSeen": "2026-12-23T13:52:02.742044+00:00",
-        "end": 1800622819
+        "end": 1800622819,
+        "missing": "2026-12-31T14:35:20.340223+00:00"
       },
       "https://weworkremotely.com/remote-jobs/livekit-senior-data-engineer": {
         "region": "SAD",
@@ -3711,7 +3714,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Wed, 23 Dec 2026 12:20:21 +0000",
         "firstSeen": "2026-12-23T13:52:02.742044+00:00",
-        "end": 1800620419
+        "end": 1800620419,
+        "missing": "2026-12-31T14:35:20.340223+00:00"
       },
       "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events": {
         "region": "EMEA",
@@ -5122,8 +5126,7 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Thu, 24 Dec 2026 02:00:49 +0000",
         "firstSeen": "2026-12-27T13:21:40.500928+00:00",
-        "end": 1801198837,
-        "missing": "2026-12-30T22:08:58.402884+00:00"
+        "end": 1801288874
       },
       "https://weworkremotely.com/remote-jobs/teamcivx-design-coordinator-temporary-seasonal-remote": {
         "region": "SAD",
@@ -5468,7 +5471,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 28 Dec 2026 08:00:22 +0000",
         "firstSeen": "2026-12-28T16:43:11.298640+00:00",
-        "end": 1801036819
+        "end": 1801036819,
+        "missing": "2026-12-31T14:35:20.340223+00:00"
       },
       "https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist": {
         "region": "Svijet",
@@ -5553,7 +5557,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 29 Dec 2026 00:20:15 +0000",
         "firstSeen": "2026-12-29T01:06:39.350600+00:00",
-        "end": 1801095613
+        "end": 1801095613,
+        "missing": "2026-12-31T14:35:20.340223+00:00"
       },
       "https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure": {
         "region": "SAD",
@@ -5637,7 +5642,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Mon, 28 Dec 2026 18:20:16 +0000",
         "firstSeen": "2026-12-29T01:06:39.350600+00:00",
-        "end": 1801074013
+        "end": 1801074013,
+        "missing": "2026-12-31T14:35:20.340223+00:00"
       },
       "https://weworkremotely.com/remote-jobs/turtles-live-show-producer-remote-canada": {
         "region": "Kanada",
@@ -5780,7 +5786,8 @@
         "type": "Puno radno vrijeme",
         "lastPublished": "Tue, 29 Dec 2026 19:45:02 +0000",
         "firstSeen": "2026-12-29T22:43:04.536546+00:00",
-        "end": 1801165501
+        "end": 1801165501,
+        "missing": "2026-12-31T14:35:20.340223+00:00"
       },
       "https://weworkremotely.com/remote-jobs/uv-cyber-splunk-engineer": {
         "region": "SAD",
@@ -6271,6 +6278,204 @@
         "lastPublished": "Wed, 30 Dec 2026 15:45:02 +0000",
         "firstSeen": "2026-12-30T22:08:58.402884+00:00",
         "end": 1801237501
+      },
+      "https://weworkremotely.com/remote-jobs/lattitude-recruiting-llc-mortgage-loan-officer": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Management and Finance",
+        "employer": "Lattitude Recruiting LLC",
+        "title": "Mortgage Loan Officer",
+        "geo": "USA Only",
+        "revision": "43a5297a81b69558ca706af5c7c9c2827c8e83ed99c4f2c2be4e3994b66347ef",
+        "categoryId": "finance",
+        "category": "Financije i računovodstvo",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 31 Dec 2026 02:00:47 +0000",
+        "firstSeen": "2026-12-31T14:35:20.340223+00:00",
+        "end": 1801274447
+      },
+      "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-asset-tags-product-specialists": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": true,
+        "availability": "source",
+        "note": "provjerite radnu dozvolu · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Product",
+        "employer": "Samsara",
+        "title": "Regional Sales Director, Asset Tags, Product Specialists",
+        "geo": "USA Only",
+        "revision": "7f866e9804cc9b5c75b247e30220b28860766bc22f9a501bb20a2eeb2e6d9a6a",
+        "categoryId": "sales",
+        "category": "Prodaja i poslovni razvoj",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 31 Dec 2026 14:08:38 +0000",
+        "firstSeen": "2026-12-31T14:35:20.340223+00:00",
+        "end": 1801318118
+      },
+      "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-connected-asset-maintenance-product-specialists": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": true,
+        "availability": "source",
+        "note": "provjerite radnu dozvolu · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Product",
+        "employer": "Samsara",
+        "title": "Regional Sales Director, Connected Asset Maintenance, Product Specialists",
+        "geo": "USA Only",
+        "revision": "f330de4e5186248775ebf278145ca40a762ef65972bc9ab63aa9618180be91f4",
+        "categoryId": "sales",
+        "category": "Prodaja i poslovni razvoj",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 31 Dec 2026 14:08:36 +0000",
+        "firstSeen": "2026-12-31T14:35:20.340223+00:00",
+        "end": 1801318115
+      },
+      "https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Customer Support",
+        "employer": "Hiver",
+        "title": "Onboarding & Implementation Specialist",
+        "geo": "USA Only",
+        "revision": "c04c7a8909686830eee3ecd7da5860ffd941f9b450859135a042b64cab10b7a8",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 31 Dec 2026 07:30:05 +0000",
+        "firstSeen": "2026-12-31T14:35:20.340223+00:00",
+        "end": 1801294201
+      },
+      "https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "DevOps and Sysadmin",
+        "employer": "Keeper Security",
+        "title": "Technical Implementation Specialist",
+        "geo": "USA Only",
+        "revision": "6caa44f13dd9060181a5eb75c8684acfde5dcf0c7bead0333dec743d46ec6ef2",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 31 Dec 2026 05:32:12 +0000",
+        "firstSeen": "2026-12-31T14:35:20.340223+00:00",
+        "end": 1801287131
+      },
+      "https://weworkremotely.com/remote-jobs/medical-guardian-member-support-specialist": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": "US",
+        "zones": [
+          "EST"
+        ],
+        "languages": [],
+        "hours": "",
+        "permitCheck": true,
+        "availability": "source",
+        "note": "EST · provjerite radnu dozvolu · provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Customer Support",
+        "employer": "Medical Guardian",
+        "title": "Member Support Specialist",
+        "geo": "USA Only",
+        "revision": "b86018a5bab30f6560e294c4c90f268837ac87609eb8b50469f2765c2a1f0ce2",
+        "categoryId": "review",
+        "category": "Za provjeru",
+        "categoryReview": true,
+        "categoryBasis": "review",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 31 Dec 2026 00:30:03 +0000",
+        "firstSeen": "2026-12-31T14:35:20.340223+00:00",
+        "end": 1801269001
+      },
+      "https://weworkremotely.com/remote-jobs/halo-collar-customer-support-agent": {
+        "region": "SAD",
+        "places": [
+          "US"
+        ],
+        "employerCountry": null,
+        "zones": [],
+        "languages": [],
+        "hours": "",
+        "permitCheck": false,
+        "availability": "source",
+        "note": "provjerite uvjete poslodavca",
+        "policy": 2,
+        "sourceCategory": "Customer Support",
+        "employer": "Halo Collar",
+        "title": "Customer Support Agent",
+        "geo": "USA Only",
+        "revision": "72c09f87b006e6a6bf84a0b5dc12105138670e549f9df0b89369b191ed26cadb",
+        "categoryId": "support",
+        "category": "Korisnička podrška",
+        "categoryReview": false,
+        "categoryBasis": "title",
+        "taxonomyVersion": 1,
+        "type": "Puno radno vrijeme",
+        "lastPublished": "Thu, 31 Dec 2026 00:15:02 +0000",
+        "firstSeen": "2026-12-31T14:35:20.340223+00:00",
+        "end": 1801268101
       }
     },
     "raw": 100,
@@ -6309,8 +6514,8 @@
     ]
   },
   "Remotive": {
-    "checked": "2026-12-30T22:08:58.402884+00:00",
-    "received": 10,
+    "checked": "2026-12-31T14:35:20.340223+00:00",
+    "received": 9,
     "jobs": {
       "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495": {
         "region": "Svijet",
@@ -6426,7 +6631,8 @@
         "type": "Ugovorni rad",
         "lastPublished": "2026-11-29T18:56:57",
         "firstSeen": "2026-12-19T14:50:01.118931+00:00",
-        "end": null
+        "end": null,
+        "missing": "2026-12-31T14:35:20.340223+00:00"
       },
       "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220": {
         "region": "SAD",
@@ -6513,7 +6719,7 @@
         "end": null
       }
     },
-    "raw": 10,
+    "raw": 9,
     "policy": 2,
     "rejected": [
       [
